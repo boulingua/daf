@@ -12,14 +12,14 @@
     "width": 1000
   },
   "static/downloads/a1/unit02_meine-familie_exam-teacher.pdf": {
-    "pdf_sha256": "b7d2420275861f566b9338e60616fe85e3f135f884b2b3b5a80bfa4367e5d893",
-    "png_sha256": "5f952e0c8ee9dd868ebc0e8bdab1ba0a141ed50b6184956b84386e4706c45eea",
+    "pdf_sha256": "67ba96e8c84a5ab5d79fdf0c3b37caacd54255a6bfd40033ee9a51e2a0342468",
+    "png_sha256": "e0354312badc84f7beeaf936dcfe81f7134af8e3b66fc9bb03902bd6100217d2",
     "standard": "1000px",
     "width": 1000
   },
   "static/downloads/a1/unit02_meine-familie_exam.pdf": {
-    "pdf_sha256": "da39086f9503cd5feb05c6d56f8f4d4a4cdb377e8970d942e10fd534457a1c9f",
-    "png_sha256": "a045d485b570ca510feaa962ba9c1df02994886b36fe74e23640cb3db41e4ea9",
+    "pdf_sha256": "fa2bb47f3d12133505468fe95c5c6678aa63c79214028064594a9d8094d75dec",
+    "png_sha256": "73d82b3854ed60436016a101775ae97a24e76f9fa9c03215567f0feecbfbc0ec",
     "standard": "1000px",
     "width": 1000
   },
@@ -132,14 +132,14 @@
     "width": 1000
   },
   "static/downloads/a1/unit12_reisen-und-unterwegs_exam-teacher.pdf": {
-    "pdf_sha256": "8b53e19f166c56ce8224fb664dc8ba640b0b24fb3bf1ad85cc3617e21e1681c9",
-    "png_sha256": "4bf7b3819a9eebb8cb6d5c3553fce50045ada56b7231998b5a7315b133f73cdd",
+    "pdf_sha256": "26a35b16131a358b8672c86ca113685679c33adfa0f77949b6fdc013854e58e6",
+    "png_sha256": "0921e5d30cfdd5c35a7e6dae642c49c88aa0df5323e6260e7561722546df8830",
     "standard": "1000px",
     "width": 1000
   },
   "static/downloads/a1/unit12_reisen-und-unterwegs_exam.pdf": {
-    "pdf_sha256": "0c77880de360287139a5ed2dc3bc06c94841987c64f236ba9a628f17367fdac4",
-    "png_sha256": "b4bc436a667122160df5f55bbcf0ebd2fa52ef4a787f5dfe12b48412d999ba87",
+    "pdf_sha256": "4f9c66d7e13aa0c85a09fa7d3e855318bae1b5289499a1d219a6f50fd75bed36",
+    "png_sha256": "ac3afcb9876284a67e493bd92d34f18d8fc955173922413cbbe99f4fdac9e0a8",
     "standard": "1000px",
     "width": 1000
   },
@@ -756,8 +756,8 @@
     "width": 1000
   },
   "static/materials/presentations/unit02_meine-familie.pdf": {
-    "pdf_sha256": "130adb3b64128acd43263c08b07aa92f8b378afc430a9f9f0e9651cc9bdfe5a7",
-    "png_sha256": "6365f5b87d6add05113dec8239bca2b01f944990bac699656092edd0f0050d58",
+    "pdf_sha256": "a8e384c5d6a74cdfb9b8731e742110aa99176567075b9d0b4d007ea17b9f8fdc",
+    "png_sha256": "5da921dde3399efefd73b873147612d2a60a9ffe52427a44cb7c1ff16e4fd2f0",
     "standard": "1000px",
     "width": 1000
   },
@@ -1068,8 +1068,8 @@
     "width": 1000
   },
   "static/materials/presentations/unit12_reisen-und-unterwegs.pdf": {
-    "pdf_sha256": "e592f23eb80ad365bff6da724b36fd9fd35707a5889db8cce760fde873c97e7b",
-    "png_sha256": "355eaad5d2cdd08bc3cb572fb1411f04595a2f51adfe2feca528c4cd0e10dd1c",
+    "pdf_sha256": "06be95a8146f8f69cf0ecea76f21372f7a26dcd1f7bf337d6fdc28515ecd9e48",
+    "png_sha256": "9c56a06e85b010a3a5a8fd6dfc12965c841a3e25993d97b3aca7924153149bcb",
     "standard": "1000px",
     "width": 1000
   },
@@ -1152,14 +1152,14 @@
     "width": 1000
   },
   "static/materials/worksheets/unit02_meine-familie-teacher.pdf": {
-    "pdf_sha256": "24c527b16a65b34aea6b13976380c7d9305a5790c014d89aab779c0ee236db6f",
-    "png_sha256": "228e1ad3767debab365dedbe5693348eb0437f6c92a928d5aeeb50f3159796fd",
+    "pdf_sha256": "e929098a188bc028f3ab9b4815f43288e95f0b4c95d6b6882f897c6cea623a07",
+    "png_sha256": "b37b8708ab62c3d18a977f0a48a7938b72f244230c26b1d984655040eca0c4fb",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/unit02_meine-familie.pdf": {
-    "pdf_sha256": "6fddecf0d8cc1e9f73922c0bc3d95033d8710847f43b6ca67bd8a169d9c0881f",
-    "png_sha256": "6f88f4dfa45e620237e5984531d5a8a2ac99fb8178fbe661828988891ed514b0",
+    "pdf_sha256": "783c49d40822e04e88f6d9d74668cf435d652cba7d4f0697480d509fda072e17",
+    "png_sha256": "78e574b65414631d297c487982341d375e6f7dabb4bc2e4d314e67fac79f59c4",
     "standard": "1000px",
     "width": 1000
   },
@@ -1776,14 +1776,14 @@
     "width": 1000
   },
   "static/materials/worksheets/unit12_reisen-und-unterwegs-teacher.pdf": {
-    "pdf_sha256": "aa82f61a0f04e545478b8d556f9bd6db2a9b3f860cf01649c94ab81eedae86a1",
-    "png_sha256": "8ee040c59ee11b686fcf268f12ca7b06a8364ce69fb81b16d9e15e507d339889",
+    "pdf_sha256": "ab0fcb4eae406931708628324ef05ee6d8193abf8e0c79ad792b75ca75d54cdb",
+    "png_sha256": "27eed8a7a202771c844061acb160360ce52ff735d4141c0ee4209465289cd495",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/unit12_reisen-und-unterwegs.pdf": {
-    "pdf_sha256": "f8691572420fdff2fb45c6ea9d23cce97cd66a271b0648fc6cc726c6bbca263f",
-    "png_sha256": "397e8c7797d90caa1f161cf254c3f985ad120b091d8580ee20f427c84a87e146",
+    "pdf_sha256": "5eb792a662db27919c61ac816c0f5261f738b997eb8e6a1be87e63713bbd7588",
+    "png_sha256": "f6291a01380a637e706150ae06b298df42538b278347df37e7714e242d4ea736",
     "standard": "1000px",
     "width": 1000
   },
