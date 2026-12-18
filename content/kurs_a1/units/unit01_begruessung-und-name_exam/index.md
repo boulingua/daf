@@ -67,6 +67,15 @@ Hausnummer).
 > alt. Ich spreche Portugiesisch und ein bisschen Deutsch. Mein
 > Name: A – N – A. Meine Postleitzahl ist 1010.
 
+**So wenden Sie das Raster an**
+
+- **Vorstellung.** Vier verständliche Angaben ergeben drei Punkte, drei Angaben zwei Punkte, eine oder zwei Angaben einen Punkt. Ohne verständliche Angabe gibt es null Punkte.
+- **Buchstabieren.** Ein Punkt, wenn der gewählte Vorname anhand der genannten Buchstaben vollständig rekonstruierbar ist. Eine Selbstkorrektur zählt.
+- **Zahl.** Ein Punkt, wenn die genannte Ziffernfolge verständlich ist. Eine erfundene Nummer genügt. Die Angaben werden nicht überprüft oder gespeichert.
+- **Verständlichkeit.** Ein Punkt, wenn die Vorstellung im Ganzen ohne Hilfe verständlich ist. Ein hörbarer Akzent allein führt zu keinem Abzug.
+
+**Beispiel für die Rückmeldung.** „Ich heiße Sam. Ich spreche Arabisch. S – A – M. Hausnummer zwölf.“ Wenn die Äußerung ohne Hilfe verständlich ist, ergeben sich 1 + 1 + 1 + 1 = 4 Punkte. „Sie haben Ihren Namen klar buchstabiert. Ergänzen Sie im zweiten Versuch Herkunft und Alter. Beides dürfen Sie erfinden.“
+
 {{< /details >}}
 
 **Bewertung (Rubrik, 6 Punkte):**
@@ -79,4 +88,4 @@ Hausnummer).
 | Aussprache verständlich          | 0–1    |
 | **Summe**                        | **6**  |
 
-*Bestanden ab 4 von 6 Punkten.*
+*Übungsziel ab 4 von 6 Punkten. Der Wert gilt nur für diese Aufgabe.*
