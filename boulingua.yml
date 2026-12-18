@@ -81,3 +81,4 @@ templates:
   local:
   - _default/material-discovery.html
   - _default/materials-list.html
+  - _default/practice.html

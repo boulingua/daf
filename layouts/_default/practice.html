@@ -1,0 +1,15 @@
+{{ define "title" }}{{ .Title }} · {{ .Site.Title }}{{ end }}
+{{ define "content" }}
+  <div style="width:100%;min-width:0">
+  {{ if eq .Params.page_type "exam" }}
+  <aside class="container practice-notice" aria-label="Offenes Übungsmaterial" data-pagefind-ignore="all">
+    <strong>Offenes Übungsmaterial</strong>
+    <p>Bearbeiten Sie zuerst die Aufgaben. Lösungen und Hinweise sind öffentlich. Die Punktzahl gilt für diese Übung. Sie belegt keine GER-Stufe. Lehrkräfte sollten Zeitbedarf und Bewertung vorab prüfen.</p>
+  </aside>
+  {{ end }}
+  {{/* Exclude answer text even from search result excerpts. */}}
+  {{ $page := partial "page.html" . }}
+  {{ replace $page `data-role="key"` `data-role="key" data-pagefind-ignore="all"` | safeHTML }}
+  {{ partial "posts/math.html" . }}
+  </div>
+{{ end }}

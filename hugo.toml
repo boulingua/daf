@@ -253,3 +253,10 @@ enableRobotsTXT = true
   name = "Haftungsausschluss"
   url = "/haftungsausschluss/"
   weight = 3
+
+# Keep the practice notice outside the assessed text and the search index.
+[[cascade]]
+  layout = "practice"
+  [cascade.target]
+    kind = "page"
+    path = "/**/units/*exam"

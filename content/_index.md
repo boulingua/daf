@@ -18,12 +18,9 @@ DaF · GER A1–C1 · Prüfungsformate
 
 <div class="lead">
 
-Ein vollständiges DaF-Kurscurriculum entlang des Gemeinsamen
-Europäischen Referenzrahmens („GER“). Fünf GER-Stufen zu je zwölf
-Einheiten — 60 Einheiten insgesamt, jede mit
-GER-Modellprüfung, Foliensatz und Arbeitsblatt. Geschrieben
-für erwachsene und jugendliche Lernende, aus der Feder einer
-Lehrenden, nicht eines Lehrwerkverlags.
+**60 Einheiten für Jugendliche und Erwachsene.** Wählen Sie eine der fünf
+Stufen von A1 bis C1. Die Stufen dienen der Orientierung bei der Auswahl.
+Die Zuordnung der Aufgaben zum GER wird noch fachlich geprüft.
 
 </div>
 
@@ -35,27 +32,18 @@ Diese Seite versammelt die DaF-Arbeit einer einzigen Lehrenden —
 **S. Le Boulanger** — in einer Form, die sich mit anderen Lehrenden
 und Lernenden teilen lässt. Jede Einheit folgt demselben
 fünfstufigen Modell
-(**Einstieg → Input → Üben → Anwenden → Reflexion**) und wird aus
-einer einzigen Quelle zweimal gerendert: einmal als HTML-Artikel
-zum Lesen, einmal als Reveal.js-Foliensatz zum Präsentieren.
-Zusätzlich gibt es pro Einheit ein Prüfungsbeispiel im
-Prüfungsformat und ein Arbeitsblatt (vorerst Platzhalter).
+(**Einstieg → Input → Üben → Anwenden → Reflexion**).
+Zu jeder Einheit gibt es Folien, ein Arbeitsblatt und eine Prüfungsübung.
 
-Die Metasprache ist durchgängig Deutsch, immersiv — auf A1 mit
-starkem gestütztem Lernen („Scaffolding“) (Bilder, kurze Sätze, optionale
-Fremdsprachen-Klappelemente), ab B1 ohne
-Scaffolding-Unterstützung. Das Ziel: Sprache im Gebrauch, nicht
-Sprache als Liste.
+## So üben Sie
 
-## Für wen
+Bearbeiten Sie zuerst die Aufgaben ohne Lösung. Vergleichen Sie dann
+Ihre Antwort mit dem Beispiel oder dem Bewertungsraster. Markieren Sie
+eine Stelle, die Sie beim nächsten Versuch verbessern möchten.
 
-Die Seite richtet sich an DaF-Lehrende weltweit — Sprachinstitute,
-Volkshochschulen, Universitäten, Integrationskurse, private
-Sprachschulen — und an Lernende, die sich auf die
-GER-Prüfungen A1, A2, B1, B2 oder C1 vorbereiten. Der Aufbau
-ist modular: ein ganzer Kurs (12 Einheiten) füllt ein Semester
-oder ein Schuljahr im Ausland, einzelne Einheiten funktionieren
-als eigenständige Doppelstunden.
+Die Aufgaben sind offen zugänglich. Sie eignen sich zum Üben und zur
+Rückmeldung. Für eine benotete Arbeit müssen Lehrkräfte Aufgaben,
+Zeitbedarf, Hilfsmittel und Bewertungsraster für die Lerngruppe prüfen.
 
 ## Die fünf GER-Stufen
 
@@ -67,8 +55,7 @@ als eigenständige Doppelstunden.
 <span class="cefr-badge a1">A1</span>
 
 Absoluter Einstieg. Alltagsphrasen, einfache Gegenwart („Präsens“), Ich/Du-
-Grundlagen. Zielprüfung: GER-Prüfung A1, ca. 80 Min, Bestehen
-bei 60 %.
+Grundlagen.
 
 </div>
 
@@ -77,8 +64,7 @@ bei 60 %.
 ### [A2 — Grundlegende Kenntnisse](/kurs_a2/)
 <span class="cefr-badge a2">A2</span>
 
-Vertraute Themen, zusammengesetzte Vergangenheit („Perfekt“), Hilfsverben der Möglichkeit/Notwendigkeit („Modalverben“). Zielprüfung:
-GER-Prüfung A2, 105 Min, 4 Module.
+Vertraute Themen, zusammengesetzte Vergangenheit („Perfekt“), Hilfsverben der Möglichkeit/Notwendigkeit („Modalverben“).
 
 </div>
 
@@ -88,7 +74,6 @@ GER-Prüfung A2, 105 Min, 4 Module.
 <span class="cefr-badge b1">B1</span>
 
 Zusammenhängende Äußerungen, einfache Vergangenheit („Präteritum“), Möglichkeitsform („Konjunktiv II“).
-Zielprüfung: Zertifikat B1 (modular, je Modul 100 Punkte).
 
 </div>
 
@@ -98,7 +83,6 @@ Zielprüfung: Zertifikat B1 (modular, je Modul 100 Punkte).
 <span class="cefr-badge b2">B2</span>
 
 Differenzierte Meinungen, Leideform („Passiv“), komplexes Satzgefüge mit Nebensätzen („Hypotaxe“).
-Zielprüfung: GER-Prüfung B2 (modular).
 
 </div>
 
@@ -107,8 +91,7 @@ Zielprüfung: GER-Prüfung B2 (modular).
 ### [C1 — Kompetent](/kurs_c1/)
 <span class="cefr-badge c1">C1</span>
 
-Nuancierte Argumentation, Sprachebene („Register“), Stilistik. Zielprüfung:
-GER-Prüfung C1 (modular).
+Nuancierte Argumentation, Sprachebene („Register“), Stilistik.
 
 </div>
 
@@ -132,24 +115,17 @@ planbar, für Lernende erwartbar:
 Bei Prüfungsvorbereitungs-Einheiten verschiebt sich das Modell zu
 **Aufgabe → Modell → Strategie → Versuch → Feedback**.
 
-## Eine Quelle, zwei Formate
+## Materialien für den Unterricht
 
-Jede `.qmd`-Datei rendert zwei Ausgaben: den HTML-Artikel zum
-Vor- und Nachbereiten und den Reveal.js-Foliensatz zum
-Präsentieren. Zusätzlich wird das Prüfungsbeispiel einer jeden
-Einheit als eigenständiges PDF produziert, damit Lehrende
-Klausuren und Übungen als Ausdruck verwenden können. Das
-Arbeitsblatt-PDF existiert als Platzhalter — echte Inhalte folgen
-iterativ.
+Folien, Arbeitsblätter und Prüfungsübungen stehen als PDF zur Verfügung.
+Verteilen Sie bei Arbeitsblättern und Prüfungsübungen nur die Lernfassung.
+Die Fassung für Lehrkräfte kann Hinweise, Lösungen oder Vorlesetexte enthalten.
 
-## GER-Modellprüfungen
+## Was sagen die Punkte aus?
 
-Pro Einheit eine Prüfungsaufgabe, die sich **strikt am
-Prüfungsformat der entsprechenden Stufe orientiert** — Anzahl der
-Aufgaben, Aufgabentypen, Zeitvorgaben, Bewertungskriterien — aber
-mit **original von der Autorin verfassten Aufgaben-Impuls-Texten („Stimulus“)**. Keine
-Reproduktion echter Modellsätze. Details zu den fünf
-Formaten siehe [Prüfungsformate](/formate/).
+Die Punkte beschreiben die Leistung bei einer bestimmten Aufgabe. Die
+Übungen sind keine offiziellen Prüfungen und erlauben keine Einstufung.
+[Hinweise zu Prüfungsformaten](/formate/) helfen bei der Vorbereitung.
 
 ## Weiter
 
