@@ -1,0 +1,67 @@
+/* a7-allow: Boulingua worksheet design 1.1, German accent and light palette. */
+:root {
+  --daf-rule: #4680F6;
+  --daf-ink: #1058E9;
+  /* a7-allow: Boulingua worksheet design 1.1, German panel and dark palette. */
+  --daf-paper: #E9F0FE;
+  --daf-night: #192E4C;
+  --daf-bright: #99BFFF;
+}
+
+html body[class*="colorscheme-"] {
+  --boulingua-accent: var(--daf-ink);
+  --boulingua-accent-hover: var(--boulingua-fg);
+  --daf-panel: var(--daf-paper);
+  --network-rail-bg: var(--daf-panel);
+  --boulingua-network-rail-bg: var(--daf-panel);
+}
+
+html body.colorscheme-dark {
+  --boulingua-accent: var(--daf-bright);
+  --daf-panel: var(--daf-night);
+}
+
+@media (prefers-color-scheme: dark) {
+  html body.colorscheme-auto {
+    --boulingua-accent: var(--daf-bright);
+    --daf-panel: var(--daf-night);
+  }
+}
+
+body[class] .navigation .navigation-title,
+body[class] .content :is(.hero-kicker, summary, a:not(.download-btn, .skip-link)) {
+  color: var(--boulingua-accent);
+}
+
+body[class] .content a:not(.download-btn):hover {
+  color: var(--boulingua-accent-hover);
+  text-decoration: underline;
+}
+
+body[class] .content h2 {
+  border-block-end-color: var(--daf-rule);
+}
+
+body[class] .content :is(.callout-note, .hero-block, table thead th) {
+  background: var(--daf-panel);
+  color: var(--boulingua-fg);
+}
+
+body[class] .content :is(.callout-note, .hero-block) {
+  border-inline-start: .35rem solid var(--daf-rule);
+  padding-block: 1.1rem;
+  padding-inline: 1.6rem;
+}
+
+body[class] .materials-hub .tag-chip.active,
+body[class] .facet-chip[aria-pressed="true"] {
+  color: var(--boulingua-accent);
+  background: var(--daf-panel);
+  border-color: var(--daf-rule);
+}
+
+@media (min-width: 769px) {
+  .navigation-list > .navigation-item.has-children {
+    margin-inline-end: 1.2rem;
+  }
+}
