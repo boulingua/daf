@@ -27,7 +27,7 @@ enableRobotsTXT = true
   license = "CC BY-SA 4.0"
   navTitle = "DaF"
   author = "S. Le Boulanger"
-  description = "Ein DaF-Kursangebot entlang des Gemeinsamen Europäischen Referenzrahmens, A1 bis C1, mit GER-Modellprüfung pro Einheit."
+  description = "Deutsch als Fremdsprache in 20 Kursen mit 240 Einheiten von A1 bis C1 sowie für die Klassen 5–10 G+M und 5–13 E."
   keywords = "DaF,Deutsch als Fremdsprache,GER,CEFR,A1,A2,B1,B2,C1,Curriculum,OER"
   dateFormat = "2006-01-02"
   hideFooter = false
@@ -71,9 +71,21 @@ enableRobotsTXT = true
 
 # ── Stufen ────────────────────────────────────────────────
 [[menu.main]]
-  name = "Stufen"
+  name = "Kurse"
   weight = 2
   identifier = "stufen"
+
+[[menu.main]]
+  parent = "stufen"
+  weight = 19
+  name = "Schule · G+M · Klassen 5–10"
+  url = "/track_gm/"
+
+[[menu.main]]
+  parent = "stufen"
+  weight = 20
+  name = "Schule · E · Klassen 5–13"
+  url = "/track_e/"
 
 [[menu.main]]
   parent = "stufen"

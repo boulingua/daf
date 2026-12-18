@@ -16,7 +16,7 @@
   {{ .Content }}
 
   <div class="materials-controls">
-    <input type="search" id="materials-search" class="materials-search" placeholder="Suchen (Titel, Tag, Stufe)…" data-pagefind-search>
+    <input type="search" id="materials-search" class="materials-search" aria-label="Material suchen" placeholder="Suchen (Titel, Klasse, Stufe)…" data-pagefind-search>
     <div class="materials-tags" id="materials-tags">
       {{- $allTags := slice -}}
       {{- range $pages -}}
@@ -36,7 +36,7 @@
       {{- $material := index .Params $kind -}}
       {{- if $material -}}
         {{- $tags := delimit (.Params.tags | default slice) " " -}}
-        <li class="material-tile" data-tags="{{ $tags }}" data-title="{{ .Title }}">
+        <li class="material-tile" data-tags="{{ $tags }}" data-title="{{ .Title }} {{ .Params.description }}">
           <a class="material-tile-link" href="{{ .RelPermalink }}">
             {{- with index $material "thumbnail" }}<img src="{{ . | relURL }}" alt="" loading="lazy">{{ end -}}
             <div class="material-tile-body">

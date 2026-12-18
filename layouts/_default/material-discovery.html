@@ -28,7 +28,7 @@
 
       {{/* Compute facet sources from unit pages (server-side so first
            paint matches URL state without flash). */}}
-      {{- $units := where (where .Site.RegularPages "Section" "in" (slice "kurs_a1" "kurs_a2" "kurs_b1" "kurs_b2" "kurs_c1")) "Params.presentation" "ne" nil -}}
+      {{- $units := where (where .Site.RegularPages "Params.page_type" "unit") "Params.presentation" "ne" nil -}}
       {{- $courses := slice -}}
       {{- $topics := slice -}}
       {{- $tags := slice -}}
@@ -66,7 +66,7 @@
             <h4>Kurs</h4>
             <div class="facet-chips">
               {{- range $courses }}
-              <button class="facet-chip" type="button" data-facet="course" data-value="{{ . }}" aria-pressed="false">{{ upper (replace . "kurs_" "") }} <span class="count">0</span></button>
+              <button class="facet-chip" type="button" data-facet="course" data-value="{{ . }}" aria-pressed="false">{{ upper (replace (replace (replace . "kurs_" "") "track_gm_kl" "G+M · ") "track_e_kl" "E · ") }} <span class="count">0</span></button>
               {{- end }}
             </div>
           </div>
@@ -135,7 +135,7 @@
     {{ else }}
       {{/* Build the list of unit pages that have the relevant material. */}}
       {{- $field := cond $isPresentation "presentation" "worksheet" -}}
-      {{- $items := where (where .Site.RegularPages "Section" "in" (slice "kurs_a1" "kurs_a2" "kurs_b1" "kurs_b2" "kurs_c1")) (printf "Params.%s" $field) "ne" nil -}}
+      {{- $items := where (where .Site.RegularPages "Params.page_type" "unit") (printf "Params.%s" $field) "ne" nil -}}
 
       {{/* Collect unique CEFR levels and modules for the filter chips. */}}
       {{- $levels := slice -}}

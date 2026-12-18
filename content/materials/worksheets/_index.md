@@ -1,8 +1,7 @@
 ---
 page_type: section
 title: Arbeitsblätter
-description: Alle 60 DaF-Arbeitsblätter (Platzhalter), filterbar nach GER-Stufe und
-  Modul.
+description: Alle 240 DaF-Arbeitsblätter, mit Suche nach Titel, Klasse und Stufe.
 material_kind: worksheet
 layout: materials-list
 author: S. Le Boulanger

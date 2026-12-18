@@ -25,7 +25,11 @@ Prüfungsanbieter — bibliografische Angaben siehe
 
 {{< /callout >}}
 
-## Die fünf Prüfungsformate
+## Prüfungsübungen in den Schulzweigen
+
+In [G+M](/track_gm/) und [E](/track_e/) arbeiten Sie mit zwei kurzen Texten. Für die Textarbeit und das Fragenstellen gibt es jeweils drei Punkte. Der eigene Beitrag zählt vier Punkte. Das Raster auf der Prüfungsseite erklärt die Kriterien. Diese zehn Übungspunkte beziehen sich ausschließlich auf das jeweilige Aufgabenblatt.
+
+## Die fünf Prüfungsformate der GER-Kurse
 
 ### A1 <span class="cefr-badge a1">A1</span>
 
@@ -108,5 +112,5 @@ Prüfungsanbieter — bibliografische Angaben siehe
 - [Lernstrategien](/anhaenge/lernstrategien/)
 - [Bewertungsraster](/anhaenge/bewertungsraster/)
 - [Typische Fehler](/anhaenge/typische_fehler/)
-- [Übersicht aller 60 Einheiten](/uebersicht/)
+- [Übersicht aller 240 Einheiten](/uebersicht/)
 - [Literaturverzeichnis und Prüfungsquellen](/literatur/)

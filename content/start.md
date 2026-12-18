@@ -13,50 +13,26 @@ DAF · ERSTE SCHRITTE
 
 </div>
 
-Diese Seite richtet sich an zwei Gruppen gleichzeitig: Lehrende,
-die nach Material für ihre Lerngruppen suchen, und Lernende, die
-sich auf die Prüfungen des Gemeinsamen europäischen Referenzrahmens („GER“) A1–C1 vorbereiten. Der Aufbau
-funktioniert für beide.
+## Kurs wählen
+
+Sie können nach [Sprachstand von A1 bis C1](/uebersicht/) oder nach Schuljahr beginnen.
+Der [G+M-Zweig](/track_gm/) führt durch die Klassen 5 bis 10,
+der [E-Zweig](/track_e/) durch die Klassen 5 bis 13. Alle 20 Kurse
+umfassen jeweils zwölf Einheiten.
 
 ## Für Lehrende
 
-1. **GER-Stufe wählen.** Im Navbar-Menü oben die passende Stufe
-   (A1–C1). Jede Stufe ist ein eigener Kurs mit 12 Einheiten, die
-   aufeinander aufbauen, aber auch einzeln funktionieren.
-2. **Pro Einheit zwei Ausgaben nutzen.** Jede Einheit rendert als
-   HTML-Artikel (zum Vor-/Nachbereiten und als Tafelbild) und als
-   Reveal.js-Foliensatz (zum Präsentieren). Links auf beide
-   Versionen stehen oben in der Einheit.
-3. **Prüfungsbeispiel als PDF ausdrucken.** Jede Einheit enthält
-   eine GER-Modellprüfungsaufgabe, die als eigenständiges PDF
-   mit Bewertungsraster mit Musterantworten („Erwartungshorizont“) und Bewertungsraster bereitsteht.
-4. **Arbeitsblatt-PDF** ist vorerst ein Platzhalter — echte
-   Inhalte folgen iterativ. Die Dateipfade sind kanonisch, damit
-   Aktualisierungen keine Linkbrüche erzeugen.
+1. **Einheit wählen.** Vergleichen Sie die Lernziele, die Sprachwerkstatt und den Arbeitsauftrag mit dem Bedarf Ihrer Gruppe.
+2. **Szene einführen.** Zeigen Sie die Folien oder lesen Sie den Text gemeinsam. Lassen Sie Zeit für eigene Fragen.
+3. **Aufgaben verteilen.** Drucken Sie das Lernblatt für die Gruppe aus. In der Ausgabe für Lehrkräfte stehen die Lösungen. In [boulinguaLab](https://github.com/boulingua/boulinguaLab) können Lernende digital arbeiten.
+4. **Prüfungsübung planen.** Öffnen Sie die eigene Seite der Prüfungsübung. Sie finden dort ein Aufgabenblatt und eine Fassung mit Auswertung. Die Schulpapiere haben ein eigenes Raster mit zehn Punkten für drei Aufgaben.
 
 ## Für Lernende
 
-1. **Selbsttest mit der GER-Globalskala.** Auf jeder Kurs-
-   Startseite (z. B. [A1](/kurs_a1/)) die
-   „Ich kann“-Aussagen lesen. Passen drei von fünf? Dann ist das
-   die richtige Stufe.
-2. **Einheit 1 versuchen.** Wenn die Einstiegsgeschichte zu leicht
-   ist, eine Stufe höher; wenn sie schwierig ist, eine Stufe
-   tiefer.
-3. **Schritte durchlaufen.** Einstieg → Input → Üben → Anwenden →
-   Reflexion. Die Lösungen zum Üben-Abschnitt stehen in einem
-   Klappblock.
-4. **Prüfung simulieren.** Jedes Prüfungsbeispiel am Ende einer
-   Einheit lässt sich wie ein echtes Prüfungsmodul ablegen
-   (Zeit stoppen, Hilfsmittel beiseite). Vergleich mit dem
-   Bewertungsraster folgt.
-
-## Was die Symbole bedeuten
-
-- 📄 Artikel der Einheit (HTML).
-- 🎞 Foliensatz (Reveal.js, HTML).
-- 📋 Arbeitsblatt (PDF, Platzhalter).
-- 📝 Prüfungsbeispiel (PDF).
+1. **Ziele ansehen.** Welche Handlung möchtest du üben? Wähle eine passende Einheit.
+2. **Lesen und ausprobieren.** Arbeite mit dem Wortschatz und den Beispielen. Schau dir die Lösungen erst nach deinem eigenen Versuch an.
+3. **Etwas Eigenes verfassen.** Prüfe, ob dein Text den Auftrag erfüllt. Notiere, was du für den nächsten Versuch ändern willst.
+4. **Prüfung simulieren.** Stell die Zeit ein, die auf dem Aufgabenblatt steht. Vergleiche dein Ergebnis anschließend mit dem Raster. Die Punktzahl gilt für diese Übung und ersetzt keine Einstufung.
 
 ## Zeitbudget pro Einheit
 
@@ -69,7 +45,7 @@ funktioniert für beide.
 
 ## Nächste Schritte
 
-- [Vollständige Übersicht aller 60 Einheiten](/uebersicht/)
+- [Vollständige Übersicht aller 240 Einheiten](/uebersicht/)
 - [Details zu den Prüfungsformaten A1–C1](/formate/)
 - [Lernstrategien (Anhang)](/anhaenge/lernstrategien/)
 - [Glossar](/anhaenge/glossar/)

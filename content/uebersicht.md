@@ -9,14 +9,42 @@ date: '2026-05-04T19:53:22+02:00'
 
 <div class="hero-kicker">
 
-DAF · 60 EINHEITEN · 5 GER-STUFEN
+DAF · 240 EINHEITEN · 20 KURSE
 
 </div>
 
-Diese Tabelle wird automatisch aus
-[`_resources/curriculum_outline.yml`](https://github.com/boulingua/daf/blob/main/_resources/curriculum_outline.yml)
-generiert (siehe `_scripts/generate_uebersicht.py`). Jede Zeile
-verlinkt direkt auf die Einheit.
+## Schule
+
+In den beiden Schulzweigen gibt es 180 Einheiten mit eigenen Aufgaben und Prüfungsübungen. Die Jahrgangsseiten führen direkt zur jeweiligen Einheit.
+
+### [Deutsch · G+M · Klassen 5–10](/track_gm/)
+
+| Klasse | Thema | GER als Orientierung | Einheiten |
+| --- | --- | --- | --- |
+| [5 · G+M](/track_gm_kl05/) | Ankommen und mitmachen | A1 | 12 |
+| [6 · G+M](/track_gm_kl06/) | Mein Viertel entdecken | A1 | 12 |
+| [7 · G+M](/track_gm_kl07/) | Gemeinsam unterwegs | A2 | 12 |
+| [8 · G+M](/track_gm_kl08/) | Schule selbst gestalten | A2 | 12 |
+| [9 · G+M](/track_gm_kl09/) | Praktikum und Arbeitswelt | B1 | 12 |
+| [10 · G+M](/track_gm_kl10/) | Mitreden und entscheiden | B1 | 12 |
+
+### [Deutsch · E · Klassen 5–13](/track_e/)
+
+| Klasse | Thema | GER als Orientierung | Einheiten |
+| --- | --- | --- | --- |
+| [5 · E](/track_e_kl05/) | Mein kleines Wörterbuch | A1 | 12 |
+| [6 · E](/track_e_kl06/) | Eine Stadt voller Geschichten | A2 | 12 |
+| [7 · E](/track_e_kl07/) | Von Stimmen und Bildern | A2 | 12 |
+| [8 · E](/track_e_kl08/) | Ein Labor für Sprache | B1 | 12 |
+| [9 · E](/track_e_kl09/) | Ein Jahr in der Redaktion | B1 | 12 |
+| [10 · E](/track_e_kl10/) | Geschichten und ihre Wirkung | B2 | 12 |
+| [11 · E](/track_e_kl11/) | Sprache in öffentlichen Debatten | B2 | 12 |
+| [12 · E](/track_e_kl12/) | Erinnerung und literarische Form | C1 | 12 |
+| [13 · E](/track_e_kl13/) | Argument, Forschung und Prüfung | C1 | 12 |
+
+## GER-Kurse von A1 bis C1
+
+Die 60 Einheiten der fünf GER-Kurse richten sich an Jugendliche und Erwachsene.
 
 | Kurs | Nr | Einheit | Modul | Skills | Thematik |
 |------|---:|---------|-------|--------|----------|
@@ -99,9 +127,9 @@ verlinkt direkt auf die Einheit.
   [B2 — Selbstständig (obere Stufe)](/kurs_b2/) ·
   [C1 — Kompetent](/kurs_c1/)
 
-## Modul-Verteilung gesamt
+## Modul-Verteilung in den fünf GER-Kursen
 
-Jeder Kurs hat 3 Einheiten pro Modul; insgesamt:
+In den fünf GER-Kursen entfallen jeweils drei Einheiten auf jedes Modul.
 
 | Modul     | Einheiten gesamt |
 |-----------|------------------:|

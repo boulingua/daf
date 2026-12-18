@@ -1,0 +1,180 @@
+---
+page_type: unit
+title: Einheit 2 — Der rote Ranzen
+cefr_level: A1
+track: gm
+klassenstufe: 5
+cartoon: '013'
+unit_nr: 2
+unit_slug: der-rote-ranzen
+cefr_can_do:
+- Ich kann im Text „Der rote Ranzen“ eine falsche Angabe verbessern.
+- Ich kann die Regel „Farben“ an einem Beispiel zeigen.
+- Ich kann einen eigenen Beitrag zum Thema „Der rote Ranzen“ verfassen.
+skills_focus:
+- lesen
+- schreiben
+- sprechen
+pruefungs_module:
+- lesen
+- schreiben
+topic: arbeit
+tags:
+- level-a1
+- klasse-5
+- topic-arbeit
+materials_status: ready
+author: S. Le Boulanger
+date: '2026-12-18T12:00:00+01:00'
+description: Deutsch · G+M · Klasse 5 · Ankommen und mitmachen · Farben
+curriculum:
+  framework: boulingua-curriculum
+  level: A1
+  implements:
+  - A1.REC.overall-reading-comprehension.01
+  - A1.INT.notes-messages-and-forms.01
+  implements_basis: proposed
+steps:
+- activate
+- input
+- practise
+- apply
+- reflect
+material_slug: track_gm_kl05_unit02_der-rote-ranzen
+worksheet:
+  file: /daf/materials/worksheets/track_gm_kl05_unit02_der-rote-ranzen.pdf
+  thumbnail: /daf/materials/worksheets/track_gm_kl05_unit02_der-rote-ranzen.png
+worksheet_teacher:
+  file: /daf/materials/worksheets/track_gm_kl05_unit02_der-rote-ranzen-teacher.pdf
+  thumbnail: /daf/materials/worksheets/track_gm_kl05_unit02_der-rote-ranzen-teacher.png
+presentation:
+  file: /daf/materials/presentations/track_gm_kl05_unit02_der-rote-ranzen.pdf
+  thumbnail: /daf/materials/presentations/track_gm_kl05_unit02_der-rote-ranzen.png
+exam:
+  page: track_gm_kl05/units/unit02_der-rote-ranzen_exam
+  format: module-practice
+  duration_minutes: 20
+  points: 10
+  skills:
+  - lesen
+  - schreiben
+---
+
+**Deutsch · Klasse 5 · G+M · A1** — Ankommen und mitmachen
+
+## Lernziele
+
+- Ich kann im Text „Der rote Ranzen“ eine falsche Angabe verbessern.
+- Ich kann die Regel „Farben“ an einem Beispiel zeigen.
+- Ich kann einen eigenen Beitrag zum Thema „Der rote Ranzen“ verfassen.
+
+## Aktivieren {#activate}
+
+Was fällt dir zu „Der rote Ranzen“ ein? Schreibe ein Wort auf eine Karte. Zeige es kurz und drehe die Karte um. Buchstabiere das Wort aus dem Kopf. Wo musst du noch einmal nachsehen?
+
+Sieh dir das Bild „Neuer Schulranzen“ auf dem Arbeitsblatt an. Ohne Bild kannst du mit dem Bildtitel arbeiten. Was passt schon zum Thema? Was könnte im Text anders sein? Schreibe ein Wort auf, das du im Text erwartest. Vergleiche deine Vermutung erst nach dem Lesen mit dem Text.
+
+**Dein Ziel für heute** — Beschreibe eine Schultasche für das Fundbüro. Wer könnte deinen Beitrag lesen oder hören? Überlege zuerst, was diese Person schon weiß. Was musst du dafür wissen? Stelle schon jetzt eine Frage. Hebe sie für den Schluss auf.
+
+## Input {#input}
+
+### Der rote Ranzen
+
+Mein Ranzen ist rot. Ich suche den Ranzen in der Pause. Wer hilft mir? Vorn ist ein Stern.
+
+**Wortschatz**
+
+*Ranzen, rot, suche, Pause.*
+
+Lies den Text einmal leise. Lege dann einen Finger auf die Stelle, an der du zum ersten Mal etwas über eine Person erfährst. Wenn keine Person genannt wird, suche einen Gegenstand. Schreibe einen passenden Namen oder ein Nomen auf eine Karte. Was weißt du jetzt darüber?
+
+Lies die vier Wörter einzeln. Zeige auf die Stelle, an der jedes Wort im Text steht. Schreibe zu „Ranzen“ ein Wort in einer anderen Sprache, eine Erklärung oder ein Zeichen. Mache das auch für „Pause“. Welches der vier Wörter hilft dir besonders, den Text zu verstehen? Schreibe ein Beispiel mit diesem Wort. Decke in deinem Beispiel das Wort ab und bitte eine andere Person, die Lücke zu ergänzen. Allein probierst du das später selbst aus.
+
+### Sprachwerkstatt — Farben
+
+Direkt nach „ist“ bleibt das Farbwort kurz. Es passt zu einem oder mehreren Dingen. Bei mehreren Dingen ändert sich das Verb.
+
+Lies die Regel zu zweit oder allein. Schreibe ein kurzes Beispiel auf die Rückseite deiner Wortkarte. Markiere die Stelle, die du dir merken willst. Decke die Regel ab und sage mit eigenen Worten, was du prüfen musst.
+
+## Üben {#practise}
+
+### Aufgabe 1 — Eine Angabe prüfen
+
+Jemand hat sich diese Zeile gemerkt. „Vorn ist ein Mond.“ Welche Stelle stimmt nicht? Lies noch einmal den letzten Satz im Text. Schreibe die ganze Zeile richtig auf. Markiere nur die Wörter, die du ändern musstest. Lies erst die falsche und dann die richtige Fassung vor.
+
+### Aufgabe 2 — Die Szene verstehen
+
+Zwei rote Taschen liegen da. Eine hat einen Stern. Welche nimmst du?
+
+### Aufgabe 3 — Wörter finden
+
+Zwischen „Ranzen“ und „Pause“ fehlen zwei Wörter aus der Liste. Schreibe beide in der Reihenfolge des Textes auf. Nimm das zweite der beiden Wörter und bilde damit einen neuen Satz. Du darfst dazu eine Person, eine Zeit oder einen Ort erfinden. Zeichne einen kleinen Stern neben die neue Information.
+
+### Aufgabe 4 — Farben
+
+Die Mappe ist gelb. Die Mappen … gelb.
+
+Arbeite zuerst ohne Hilfe. Vergleiche dann deine Lösung mit der Regel. Lies deine Antwort leise vor. Welche Stelle musst du beim Sprechen besonders beachten? Kreise diese Stelle ein. Schreibe eine zweite Fassung mit einem anderen passenden Wort.
+
+### Aufgabe 5 — Ein Gespräch beginnen
+
+Eine Person kennt nur die Überschrift „Der rote Ranzen“. Die andere kennt den ganzen Text. Beginne mit einer Frage zum Wort „rot“. Antworte mit einer Information aus dem Text. Frage danach etwas, das der Text offenlässt. Gib zu, wenn du die Antwort noch nicht kennst. Wechselt die Rollen oder schreibe beide Rollen mit verschiedenen Zeichen auf.
+
+### Aufgabe 6 — Den Text weitergeben
+
+Schreibe einen kurzen Beitrag für die Klasse. Dein Format für diese Aufgabe ist „Nachricht“. Beginne mit einer kurzen Anrede. Geht es um eine Person, einen Ort oder eine Sache? Nenne das gleich im ersten Satz. Stelle zum Schluss eine Frage, auf die die andere Person direkt antworten kann. Verwende eine genaue Angabe aus dem Text. Lies deinen Beitrag einer anderen Person vor oder nimm beide Rollen selbst ein. Was versteht man schon ohne den Ausgangstext?
+
+## Anwenden {#apply}
+
+### Dein Auftrag
+
+Beschreibe eine Schultasche für das Fundbüro. Schreibe als Orientierung zwei bis drei Sätze. Du kannst eine kleine Skizze daneben setzen. Verwende zwei Wörter aus der Liste. Baue eine passende Form aus der Sprachwerkstatt ein. Entscheide vor dem Schreiben, an wen sich dein Text richtet.
+
+**G · Mit Hilfe** — Beginne mit „Es geht um …“. Benutze dafür ein Wort aus der Liste. Lies die richtige Zeile aus Aufgabe 1 und formuliere sie noch einmal. Für deine Frage kannst du „Wer“, „Was“ oder „Wo“ wählen.
+
+**M · Selbstständig weiter** — Schreibe zwei Wörter aus deiner Antwort auf einzelne Karten. Ändere eines davon. Was passt jetzt im zweiten Satz noch? Lies beide Fassungen laut und zeige auf das neue Wort.
+
+**Probe** — Lies zuerst nur den Anfang vor. Kann eine andere Person schon sagen, worum es geht? Lies den Rest vor. Bitte um eine kurze Rückmeldung mit diesen Satzanfängen. „Ich verstehe …“ und „Ich möchte noch wissen …“. Wenn du allein bist, lege den Text kurz weg. Lies ihn dann wie jemand, der das Thema gerade erst kennenlernt.
+
+**Überarbeiten** — Beantworte die offene Frage in einer zweiten Fassung oder zeige, wo die Antwort fehlt. Prüfe danach, ob die Angabe aus Aufgabe 1 noch stimmt. Vergleiche die beiden Fassungen. Unterstreiche die Stelle, die deinem Publikum jetzt mehr hilft.
+
+## Reflexion {#reflect}
+
+Gehe zu deiner ersten Frage zurück. Kannst du sie jetzt beantworten? Lege für jeden Punkt, den du ankreuzt, ein Beispiel aus deiner Arbeit daneben.
+
+- [ ] Ich kann die richtige Information im Text „Der rote Ranzen“ zeigen.
+- [ ] Ich kann „suche“ in einem eigenen Satz benutzen.
+- [ ] Ich kann ein Beispiel für „Farben“ erklären.
+- [ ] Ich habe meinen Beitrag für eine bestimmte Person verbessert.
+
+Schreibe zum Schluss einen Merksatz. Was hat dir beim Lesen am meisten geholfen? Vergleiche dein Ergebnis mit deiner ersten Idee zum Bildtitel. Notiere eine Gemeinsamkeit oder einen Unterschied. Markiere ein Wort, das du morgen ohne Hilfe schreiben möchtest. Decke dafür die Wortliste ab. Schreibe das Wort aus dem Kopf und vergleiche Buchstabe für Buchstabe. Notiere eine Frage für die nächste Stunde.
+
+## Prüfung {#exam}
+
+[Prüfungsübung öffnen]({{< relref "track_gm_kl05/units/unit02_der-rote-ranzen_exam" >}}).
+
+## Hinweise für Lehrkräfte {#teacher-notes}
+
+Für zwei Unterrichtsphasen einplanen. Zuerst den Lesetext ohne das Ergebnis von Aufgabe 1 zeigen. Danach die Rollen tauschen. Bei der Auswertung die Texttreue und das sprachliche Ziel „Farben“ getrennt besprechen. Der eigene Beitrag löst diesen Auftrag ein. Beschreibe eine Schultasche für das Fundbüro. Im zweiten Durchgang eine gelungene Stelle und eine konkrete Änderung benennen.
+
+{{< details title="Lösungen" role="key" >}}
+
+1. „ein Mond“ wird durch „ein Stern“ ersetzt. Vorn ist ein Stern.
+
+2. Ich nehme die rote Tasche mit dem Stern.
+
+3. In der Reihenfolge des Textes stehen „rot“ und „suche“. Mit „suche“ soll ein neuer, inhaltlich nachvollziehbarer Satz entstehen.
+
+4. Die Mappen sind gelb.
+
+5. Eine passende Rückfrage wäre „Was steht im Text zu dem Wort rot?“ Als Textbeleg dient die Stelle „Mein Ranzen ist rot.“ Die zweite Frage muss über den Text hinausgehen.
+
+6. Form „Nachricht“. Der Beitrag greift mindestens eine belegte Information auf, etwa „ein Stern“. Die vorgesehene Person kann die Aussage ohne Rückgriff auf das Blatt verstehen.
+
+{{< /details >}}
+
+## Quellen
+
+Eigene Unterrichtsszene und Aufgaben für Boulingua. Die Situation ist erfunden. Illustration „Neuer Schulranzen“, [Tafel 013](https://github.com/boulingua/illustrations/blob/main/plates/013.svg), S. Le Boulanger · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+[Zum Jahrgang G+M · Klasse 5](/track_gm_kl05/)

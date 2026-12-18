@@ -14,18 +14,13 @@ DAF · BOULINGUA
 </div>
 
 Diese Seite ist die **DaF-Arbeit** (Deutsch als Fremdsprache) von
-**S. Le Boulanger**. Sie versammelt didaktische Einheiten und
-Prüfungsbeispiele entlang der Stufen des Gemeinsamen europäischen Referenzrahmens („GER“) A1, A2, B1, B2 und C1 —
-insgesamt 60 Einheiten — und stellt sie anderen Lehrenden und
-Lernenden offen zur Verfügung.
+**S. Le Boulanger**. Sie bietet 60 Einheiten in fünf GER-Kursen von A1 bis C1 und 180 weitere Einheiten für die Schulzweige
+[G+M](/track_gm/) und [E](/track_e/). Alle [240 Einheiten](/uebersicht/) stehen Lehrenden und Lernenden offen zur Verfügung.
 
 ## Autorin
 
-S. Le Boulanger ist Lehrende mit jahrelanger Erfahrung in
-DaF-Unterricht auf allen Stufen des Gemeinsamen europäischen Referenzrahmens („CEFR“). Die Materialien dieser Seite
-sind aus dem Unterricht gewachsen: jede Einheit wurde zuerst in
-einer realen Lerngruppe getestet, dann für die Veröffentlichung
-aufbereitet.
+S. Le Boulanger ist Lehrende mit jahrelanger Erfahrung im DaF-Unterricht auf allen Stufen des Gemeinsamen europäischen Referenzrahmens.
+Die 15 Schulkurse erweitern die bisherige Reihe. Ihre Zuordnung zum GER und die Prüfungsübungen sind zur fachlichen Prüfung vorgemerkt.
 
 Alle Inhalte — Texte, Transkripte, Übungen, Prüfungsaufgaben,
 Lösungen, Bewertungskriterien („Rubrics“) — stammen von S. Le Boulanger und sind

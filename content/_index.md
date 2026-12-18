@@ -12,19 +12,29 @@ date: '2026-05-06T10:44:03+02:00'
 
 <div class="hero-kicker">
 
-DaF · GER A1–C1 · Prüfungsformate
+DaF · A1–C1 · Schule · Prüfungsübungen
 
 </div>
 
 <div class="lead">
 
-**60 Einheiten für Jugendliche und Erwachsene.** Wählen Sie eine der fünf
-Stufen von A1 bis C1. Die Stufen dienen der Orientierung bei der Auswahl.
+**20 Kurse mit 240 Einheiten.** Wählen Sie einen der fünf GER-Kurse
+von A1 bis C1 oder einen der 15 Schulkurse. Jeder Kurs hat zwölf Einheiten.
 Die Zuordnung der Aufgaben zum GER wird noch fachlich geprüft.
 
 </div>
 
 </div>
+
+## Schuljahr auswählen
+
+**[G+M · Klassen 5–10](/track_gm/)** — In 72 Einheiten üben Sie Deutsch in der Schule,
+im Alltag und im Praktikum. Zu jedem Auftrag gibt es Hilfen und eine selbstständige Erweiterung.
+
+**[E · Klassen 5–13](/track_e/)** — In 108 Einheiten arbeiten Sie sich vom ersten
+Wörterbuch bis zur Analyse von Quellen und zur mündlichen Argumentation vor.
+
+[Alle 20 Kurse im Überblick](/uebersicht/) · [Mit der lokalen Lern-App üben](https://github.com/boulingua/boulinguaLab)
 
 ## Was diese Seite ist
 
@@ -131,7 +141,7 @@ Die Punkte beschreiben die Leistung bei einer bestimmten Aufgabe. Die
 
 - [Über diese Seite](/ueber/)
 - [Start für neue Lernende](/start/)
-- [Vollständige Übersicht aller 60 Einheiten](/uebersicht/)
+- [Vollständige Übersicht aller 240 Einheiten](/uebersicht/)
 - [Prüfungsformate A1–C1 im Detail](/formate/)
 - [Literatur und Ressourcen](/literatur/)
 - [Danksagung](/danksagung/)
