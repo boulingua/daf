@@ -1,1802 +1,1802 @@
 {
-  "static/downloads/a1/unit01_begruessung-und-name_exam.pdf": {
-    "pdf_sha256": "ba4b4fa30e19d407a2f845fe39e3b1559c3099c882e55b7f83b2a499707f4ec9",
-    "png_sha256": "4e5ce48f25076d7e11b5db3fd13e29e65985353586d721a2e3540b5dbba46caa",
-    "width": 1000,
-    "standard": "1000px"
-  },
   "static/downloads/a1/unit01_begruessung-und-name_exam-teacher.pdf": {
-    "pdf_sha256": "359ab8629bfea8e831fdbfc6592163e133a5a333d6d6465713c37b4e9a6c0272",
-    "png_sha256": "9adc32fcc7aae9c479d9b316405b55e2da1aa123a5b578c3da94b6b60b1b0690",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "57e12c5f526a4db87fdad3f3d9837e40c44ae13d1f30f77a5d7232247e43b9f1",
+    "png_sha256": "6069d06e37a56eec2fd33b7e2d0c2ddca5141075b823f5be0335ad75c8df6c34",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/a1/unit02_meine-familie_exam.pdf": {
-    "pdf_sha256": "5e4aa1931b75f9ca70f9f726b57ce26b83edeb2d4654034af3284d612fa5b01a",
-    "png_sha256": "f19289ef08f5e387aad1d8fa22277771be7256b4c3e971a6d35edf0d0edc3ef3",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/a1/unit01_begruessung-und-name_exam.pdf": {
+    "pdf_sha256": "f387211d43fc7c620a0117a2b689254af6a1fe7eca14dc0b0fe148012d23d218",
+    "png_sha256": "3077cadd389929e024aeddbffefbbe435f7899478324d095325ee624dbbd9295",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/a1/unit02_meine-familie_exam-teacher.pdf": {
-    "pdf_sha256": "573ddfa8d88c4556d29b29f2568a604d2a1660efbcef7f7ef9b0df1169f06a97",
-    "png_sha256": "f51d0d2407aa145495c6c2688991e6550cacb20bc362264e826040aa59c2dddc",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "b7d2420275861f566b9338e60616fe85e3f135f884b2b3b5a80bfa4367e5d893",
+    "png_sha256": "5f952e0c8ee9dd868ebc0e8bdab1ba0a141ed50b6184956b84386e4706c45eea",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/a1/unit03_woher-kommst-du_exam.pdf": {
-    "pdf_sha256": "2da59b1144c3026066b59366e5b5aef4289f42a274c211e19cffa47c87d95236",
-    "png_sha256": "1134fc8acb4b33a41cd9888936d17f993eedf58bde669a07505d3a60b27e0315",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/a1/unit02_meine-familie_exam.pdf": {
+    "pdf_sha256": "da39086f9503cd5feb05c6d56f8f4d4a4cdb377e8970d942e10fd534457a1c9f",
+    "png_sha256": "a045d485b570ca510feaa962ba9c1df02994886b36fe74e23640cb3db41e4ea9",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/a1/unit03_woher-kommst-du_exam-teacher.pdf": {
-    "pdf_sha256": "77e8fe5702a37dc404ceedd472a90fd5079a772bc51457f849f93547b99fadb6",
-    "png_sha256": "b41e4d86b4112f42350f96c89ad1959a49225c3b6949185de59a86efaaba9b9b",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "aa39f3731a30e3cc612d60da23c8930e104b307f40d2126eb579b793b5033aaa",
+    "png_sha256": "a133e920330f4b0461bbc815b07479d1cb4db6e1c583eb9c00ce6b4148f6ec38",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/a1/unit04_meine-wohnung_exam.pdf": {
-    "pdf_sha256": "266a44ddb6f4df7b24841d7ce10886875f9f98593ab038b815f6171f93b04e1f",
-    "png_sha256": "0533005009545870c13c60c8d9bc3445d7fe1548f837303e690012a692099cf3",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/a1/unit03_woher-kommst-du_exam.pdf": {
+    "pdf_sha256": "7e448dfc64ac0ad48ca11c7e71ca8212d12565a65cc303864cb7f1a7c545c24f",
+    "png_sha256": "9675c9b26d2d6a7ac15f35065000155dec309a92de0dd5e4251ffcf1669f54a1",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/a1/unit04_meine-wohnung_exam-teacher.pdf": {
-    "pdf_sha256": "a9c95322d13a7b28bd2db64ec9637f617b94dcf2a11ff7e18b6e8386e6c2b6a6",
-    "png_sha256": "cbb8ea9d4a20a215822b9f96a83d32d167be48d23c5332aeaa3b2341089ba674",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "3c5fde83b8b4a0212b7072d348ff5851db9f1640714f5c06fde5b4326171f2b5",
+    "png_sha256": "6a16ffac41249beb947f279a773c25aa09b4039fdcc2f9589728017e41eb28ed",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/a1/unit05_essen-und-trinken_exam.pdf": {
-    "pdf_sha256": "9a1bbe1ef98727ed68eece57666e911c54440531d61da73690a3ef4c122df546",
-    "png_sha256": "f030accce16a537fd5af1e25bc7bdb361c93bfb6b8a9fcf01ee22fc34080b7a0",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/a1/unit04_meine-wohnung_exam.pdf": {
+    "pdf_sha256": "e53693de70503ed20d24c9ab332bc3d3e60b9c60454641d91843533b4d3929ea",
+    "png_sha256": "f7c87b7447f5ff82df09fe670a25e96c06fae96d074aa76f12e4fba6765e258d",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/a1/unit05_essen-und-trinken_exam-teacher.pdf": {
-    "pdf_sha256": "ae6c5f10abc006917b1c85fe53d40067276a368b55d6ba1c7bbd9af65a140a14",
-    "png_sha256": "22916f8afbb190238f20eddf2cf44788ca052b07546e8e91089827eb6962181b",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "821d65b23e42b931a73427785839d0eb13b17c48d0a06a45c4f609c3be89ea6c",
+    "png_sha256": "ab5b8bcb0d75b138a1842a76f1694b63811562e97e6146171a391981e2b79ae2",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/a1/unit06_einkaufen-und-preise_exam.pdf": {
-    "pdf_sha256": "f01113edf4315fa8b29bc412d2263af66ee292da7f2dbf160889a8c10c962b37",
-    "png_sha256": "4be018e6f4ed0cb70fda941d89c0c710e3df6a000c37c174d83f1e43c1c2f723",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/a1/unit05_essen-und-trinken_exam.pdf": {
+    "pdf_sha256": "749f20f0d46f0ecb8715a77e5c878bff4a837ad3309ff8ae372e0afd91f62cbd",
+    "png_sha256": "c65630b1cee34141a9247bcd3c3cbc713efb7844f2621ca6ae4696db6d4b5e9e",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/a1/unit06_einkaufen-und-preise_exam-teacher.pdf": {
-    "pdf_sha256": "0cf14f52fc3a5ad40a3e82b91da3fc2b4527f31989701e535d1f1cca12087565",
-    "png_sha256": "3f114ab1c08de37da58e0e44c076929e6a73e8000fe54570bf6626c0bb03f139",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "988f1e63dfd57619f0f799fb51fd735616605b9e69f8070ffdd890345ab20697",
+    "png_sha256": "8608409d0e6340dd6e3948fba24c221c17b42c4acbfc8a66816de7b5b6602836",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/a1/unit07_uhrzeit-und-wochenplan_exam.pdf": {
-    "pdf_sha256": "5e71c36ce198056e15ac21c03a21a578cc5b74522eac0d8e5abe979816547f9b",
-    "png_sha256": "c367bfe913eb11fac2ec8bf64040b98ae41a4fe778949bf6d608dbb19719fcae",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/a1/unit06_einkaufen-und-preise_exam.pdf": {
+    "pdf_sha256": "31e866ac3e8304dd9962435bb761d3ac770f7f7fd43124ac9c0df155ac50c423",
+    "png_sha256": "2ddff11231d7baf864b6f1fb51e34844b5a07f1e2b28f893c383614b8c16b110",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/a1/unit07_uhrzeit-und-wochenplan_exam-teacher.pdf": {
-    "pdf_sha256": "5ebe9b6f1876d3d39ab66b93369e2d6a75be74f5b9fb39a182a42958e09fdb81",
-    "png_sha256": "ad58410b77b3731b9af82b5e3c11d94318ae35dc99426165f25120df39b24639",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "6e543059031d3d37b0ff054e4e2be7d54d9f58ac719c935c4a333701e0442f5d",
+    "png_sha256": "bfec44c90a34adfeab0900520c2afa19fe1eeb8ec3805b7d274bf92bffba31ee",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/a1/unit08_wetter-und-jahreszeiten_exam.pdf": {
-    "pdf_sha256": "e1075473a908897246ddb91c1646df7834eaca001106bd22354e1b35e0eac597",
-    "png_sha256": "ffbeb2a89e9bb2647eacda75045c2efd5228758753ecddc419ad880863c8af0c",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/a1/unit07_uhrzeit-und-wochenplan_exam.pdf": {
+    "pdf_sha256": "962dfc0c8309379ff887d5111fa4f48c430313980f67d362c13000c8cec708b4",
+    "png_sha256": "856d430dde9bcd993234183902713aad513e60aee04e0da56e9c630b607a2e5c",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/a1/unit08_wetter-und-jahreszeiten_exam-teacher.pdf": {
-    "pdf_sha256": "cb8ac750ab03972cdf5402f77a9ba06f842bbcab64fa08700f8af1622d329780",
-    "png_sha256": "c4cd315e2942e5c25ddaa4ba19e91788561ee6697de2b6ec93813b8e3812ae5c",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "515449f4a6d3234fb96a0031a5a566f950dc22f0709705d58e95a8f35bd1c996",
+    "png_sha256": "65c515ba1441140b1bb6f975a30b61dc97262705f097c79b6eb1ddfffcbaf656",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/a1/unit09_koerper-und-gesundheit_exam.pdf": {
-    "pdf_sha256": "7bea89e1025efd2c875e3286c3664403b4c51e5fae4019c652d64e074c20bd8e",
-    "png_sha256": "715ff84ad1d87d4875d60dbe23f28fa47b0b95f9febc5803877290b9b4a8d42d",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/a1/unit08_wetter-und-jahreszeiten_exam.pdf": {
+    "pdf_sha256": "7b2ff060e9c3b09a2b117197ee270efeb7b6804ef3018c3dbc1c6f68f195b299",
+    "png_sha256": "1079c44367219a3fa5d28b9316ce59315ca2470d1e22ca2d75e24f143374a89d",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/a1/unit09_koerper-und-gesundheit_exam-teacher.pdf": {
-    "pdf_sha256": "65f9936976cc75725658f5bec40ad6bf0d67e7584a64e282ce448e06e58a4df8",
-    "png_sha256": "9162e908080e4166c7a1a2ddd5f803e9668de1694e8acd23ef771217a2dcbaed",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "b40d5c846658fed1abf9ae13f9d58086e478a0bc09d3fa481cc559106b27bd41",
+    "png_sha256": "1cc96a8607e083f0152e0346859fdd9d21383b6ae69cb59fc90c6a73a18ee4e3",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/a1/unit10_mein-beruf_exam.pdf": {
-    "pdf_sha256": "d8927643aa9938833169d7a3dc96c95be007c125363d27d71f9818dfcce5f604",
-    "png_sha256": "813a1196100b0ec8227ccee3831d238fa11f8d71df9c47607064b28610b9298c",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/a1/unit09_koerper-und-gesundheit_exam.pdf": {
+    "pdf_sha256": "1d683b749b7b06b021d1ae04e69667c9520c85854ed917e98912f38ecbd69dbc",
+    "png_sha256": "524ad430af328162996baefda3c79d960f9e5ba6b047aa43c68e19ce6fdfd4eb",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/a1/unit10_mein-beruf_exam-teacher.pdf": {
-    "pdf_sha256": "073f970e0b20dcf2f9b4f92eca9a58afe7083cac84a12a3b884ae87911139def",
-    "png_sha256": "2ef8b06dda7ce9f69fcae1451ee805e3c19b7b984ad7b4debf572c521287508a",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "2197fd32605eb4cba702a2d7a8d0f06168f15cfc05e3abac183b265299ec3b1d",
+    "png_sha256": "71cf1840f942c4d174428d22ae25a5f9b417d7d33f2f5f4d16116d513092bb98",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/a1/unit11_meine-freizeit_exam.pdf": {
-    "pdf_sha256": "022020e8e4c8e0d663e84e01ec4f7e7243a9b5a4f26117945f1cfda8c85e8260",
-    "png_sha256": "b26492318972803eaec3930a999bf94af4237d64277e02de6d8491bd50cf8893",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/a1/unit10_mein-beruf_exam.pdf": {
+    "pdf_sha256": "169be61f4eec5763b81863ca9904c3ab6c68b378e820a040d3db92dbbc6723cd",
+    "png_sha256": "0c1d79b4c44060f68dfd2e57720e872b8bff7b3e33e97a059af969c9dfbfb6fb",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/a1/unit11_meine-freizeit_exam-teacher.pdf": {
-    "pdf_sha256": "e3ade19bf6a46c7339f4f54c3d66153fe6cf10b0e3087e5ff1358c7b23c0bcd9",
-    "png_sha256": "b07073a3ca2255f0e500dcfb9d8672b647c37fc37ce5f47a8f9e3c206d089fba",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "303c75a4a9dc4592da828ec669870d9fc28256fb5c583d7b2f8f67b8d58eaefc",
+    "png_sha256": "acf0ddbd94a7bd5f5c3a323c27aa3a1818e278a1f88fff9e8b46dbef1071f119",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/a1/unit12_reisen-und-unterwegs_exam.pdf": {
-    "pdf_sha256": "110ef6b62083caf64e359bd21463a8139fd210473cd96f42d2ca714c17d2bb9a",
-    "png_sha256": "13e65277c2ecf535abbbbb91c8d5cd6cf4adacbb759adb40ff6f38d2a0fd12c4",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/a1/unit11_meine-freizeit_exam.pdf": {
+    "pdf_sha256": "19485bfaceb46c0705a5cc59767ab39b6e5d2e0ce3220db2df9d5079c5728a3e",
+    "png_sha256": "0a9cf29648121a461a0ce463780e2c4d63d94f0f4b2989167080cb4279b66b73",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/a1/unit12_reisen-und-unterwegs_exam-teacher.pdf": {
-    "pdf_sha256": "c111dbb8dfd5a56deccbfdd5e312b8bf78aa073a35a184e66b7601edca47efea",
-    "png_sha256": "c5edef661d6456dd8b86fcb591cb55f5bcf65f5317f480ebf4d61227e3c31d14",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "8b53e19f166c56ce8224fb664dc8ba640b0b24fb3bf1ad85cc3617e21e1681c9",
+    "png_sha256": "4bf7b3819a9eebb8cb6d5c3553fce50045ada56b7231998b5a7315b133f73cdd",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/a2/unit01_arbeitssuche-und-stellenanzeige_exam.pdf": {
-    "pdf_sha256": "feae193a6406f26d984c299419d0fcfa7efa18ae17a957adc4a523b3c5bc78e9",
-    "png_sha256": "bd6beb359e6b7da22a0560371e388d9c187ab6baad9a0828913f4f59b42efa00",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/a1/unit12_reisen-und-unterwegs_exam.pdf": {
+    "pdf_sha256": "0c77880de360287139a5ed2dc3bc06c94841987c64f236ba9a628f17367fdac4",
+    "png_sha256": "b4bc436a667122160df5f55bbcf0ebd2fa52ef4a787f5dfe12b48412d999ba87",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/a2/unit01_arbeitssuche-und-stellenanzeige_exam-teacher.pdf": {
-    "pdf_sha256": "43e15109dfe645e4cd6b19fee834b4fdd9eca3fe40c3e22a976a81705492ff3d",
-    "png_sha256": "60f23749ad93d778086f44f5fb4eb14889c7e6bbe54040700b1462e8d9785f1c",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "ab7423d59411428c6847c2cd410453d3f9a7b01c8ae4bed683f7cdf7ede27bfb",
+    "png_sha256": "cb909fb56bcacfdcb1d6979bd12030b7499d2f2c12ae2f844c510cf8c7f460e8",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/a2/unit02_wohnung-mieten_exam.pdf": {
-    "pdf_sha256": "1808f583eada6ab065984e1b8c5dd7b7dfa8bcd69c7e321598d7a986eab40767",
-    "png_sha256": "8701e0f615e1a91b3b49a840ae2c3d04fa5babbde218b5a8d44e0eb4449989d1",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/a2/unit01_arbeitssuche-und-stellenanzeige_exam.pdf": {
+    "pdf_sha256": "a0cb9b5ca3dc88b611ad1541e6fb6a00486307255f252031bc0ef59c80d5be15",
+    "png_sha256": "80acd4bfac968109a6e5d79a48c445d2e32b420f80fe69ce0981df6a49d926e2",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/a2/unit02_wohnung-mieten_exam-teacher.pdf": {
-    "pdf_sha256": "ebfd113b2f3caaf714c0ae3a48262cd25e5faf8888c7257f3dac233e2f87ff61",
-    "png_sha256": "426a68e8ba1e2421107267953c18a7b6e9c372dcdfa0f960d7b586972b6c8e9c",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "afed1ce11d2021f73b9c501afd6665079404254c7ad66460a25f3f50da0b5cdb",
+    "png_sha256": "36073a17a89d7ea16925fed3076f77d8f0acd2d9f97b794819f4329e0b922e02",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/a2/unit03_beim-arzt_exam.pdf": {
-    "pdf_sha256": "e312bcce42648a8c839ddd285ac3600006a795ab599c29471bfe652b174ddc90",
-    "png_sha256": "c62c302fec19559cc56a789253bb3b994f09cb228117da1e191f86d18ab89ae6",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/a2/unit02_wohnung-mieten_exam.pdf": {
+    "pdf_sha256": "bc3afc2d0b7e383f40a31206af92bbd3866edfdcdd1c31267dcabf15df1371a6",
+    "png_sha256": "03c98749e38560033ca1aaa74ee0449b0369b858dc3d17aab09e4e109bfe8d11",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/a2/unit03_beim-arzt_exam-teacher.pdf": {
-    "pdf_sha256": "4851cd437a0d36e1a45d83c0b63a6caee706a031970dfacabdd1ba54870b9931",
-    "png_sha256": "c32125571dfa3bfdbb1ac6e441132084a3c09052ad3b925fd420dd312209c2e0",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "f7e16c669bb0c1c7591e2fb665a8d3c5211621cc952975c1fdaf88df035b1a66",
+    "png_sha256": "685a7a2153d75e94708b066b38db85f69e9cf10a12cac68a73f4d5f0c8c47075",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/a2/unit04_im-amt_exam.pdf": {
-    "pdf_sha256": "624bcd841b566bc69acd83d3a4d4d5fa5ef1dc91b5ddbcd3c8426ca79ecb48cc",
-    "png_sha256": "7348b4c59d4803be657f82e15bb3d57f22ac2075c5179f2721185d0f2cd85504",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/a2/unit03_beim-arzt_exam.pdf": {
+    "pdf_sha256": "08a23ba838c5f564c796d36852f8852719a3d6ca375e8e34c6a647b1e41437df",
+    "png_sha256": "8145e87d2985aaf346d1d20c1868903e8a720d0334901608370e0792805841a8",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/a2/unit04_im-amt_exam-teacher.pdf": {
-    "pdf_sha256": "32d14910927c0fab97e4c58f019a773dfdd425f1abab8fc07b025d71a236d867",
-    "png_sha256": "e8d0795cd12f54f3bba621538416f3506a9cdce9b23ee7387634e6cc37872b1c",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "f946f4e4e18b609f093b82a0c038c78f6b349f0fb1d595b3f3be20e4c3820ed7",
+    "png_sha256": "63b17a4fa83687791b4d29bfd035e2f15066852955c1a7d365a0e0ef5dff0f1c",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/a2/unit05_reiseplanung_exam.pdf": {
-    "pdf_sha256": "75a7b63f6be7f747df9c869e2edfc83f82ccd9aaabd5a4a3bc2d04c2d6730176",
-    "png_sha256": "719fcdc2bb133bc82294af63f1c7adede3ac43b5ffa497f481cfd5a3f2cc014c",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/a2/unit04_im-amt_exam.pdf": {
+    "pdf_sha256": "99b5e70f09c8015917aaca8ae17ee41c9fa90bf4ed76bcca47a7bb04a4d932aa",
+    "png_sha256": "414a05211b594e7626cf874e3b27e2c87d26b6613486e85d7b5f897f48c81f42",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/a2/unit05_reiseplanung_exam-teacher.pdf": {
-    "pdf_sha256": "7c006af63f91a03def974c1c3876efec056d56f5994546885354756e3b4701c7",
-    "png_sha256": "9e921b9d119d42a41898e08dc4c2e5591d0b7b6eb10e898ae0e6f232c8936ae7",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "11bca94c9f5dd051ec392750a19b8da2c18d4f4025c2f67a5714105216815947",
+    "png_sha256": "08e7c51190ff6a57e0af4e93ef6e4c107dd6d40a5a701f908d43f24768cba3bd",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/a2/unit06_hobbys-und-vereine_exam.pdf": {
-    "pdf_sha256": "96f0d358a7121770b4857d4da473acb59ca4a702372282258b53d3f3c7ceec97",
-    "png_sha256": "077fce20c1830093af560f81bb0b91601b308c299f4aeea7530457e807644773",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/a2/unit05_reiseplanung_exam.pdf": {
+    "pdf_sha256": "36e5fe2686615c1d19c06fc7e2f35275bf54bc2873ca111e5cf40080f687f126",
+    "png_sha256": "7868544a26351e51039d588478a0138103bf9010628eae0e026af468271309a4",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/a2/unit06_hobbys-und-vereine_exam-teacher.pdf": {
-    "pdf_sha256": "639880ac65d7706247dfb46ba4ea3f9a66176f578f9c7d92f70bce32eaf6a9b1",
-    "png_sha256": "741da3332cf0420383b76450e2df1bc04b46d4ae5f51b069e9bd44fe863a8c0b",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "84d4a503c0d0e2aeed9ca4dddc8ea64cbd30e0cecbe7e49d1e3d5501e5990650",
+    "png_sha256": "0d1ccc03cdf4dddb51e1f6c6e076ed1b7d1c77d0750374ea4d9816102cbb9bc0",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/a2/unit07_feste-und-traditionen_exam.pdf": {
-    "pdf_sha256": "cf8989925082ee22344dd6775160e5aeedf82670e1317baa4627542bef717b7f",
-    "png_sha256": "9916e11798a5822b3349a97a17ec61cb52bef6a49bc875d4acb3f28bffc95300",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/a2/unit06_hobbys-und-vereine_exam.pdf": {
+    "pdf_sha256": "53efd94d2c600423518b5a7e1efc90262677bbce7430c2f1de6af584139941a9",
+    "png_sha256": "b98e48b1e9d05d1d4cbcc545d03b8232196a4455dd3b6a3512def996b41e886a",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/a2/unit07_feste-und-traditionen_exam-teacher.pdf": {
-    "pdf_sha256": "6594674a93380f8e128ef40b077184b9a71ae0cda3f504e2669788a90a5eb318",
-    "png_sha256": "e842209cfc168a8fb0cc2e237b23eab5b3eab5bca596636dfdf58b62e6b02543",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "8cedd949a03802cd84aa249590274436a4572c395edbce6723c99e4defe86975",
+    "png_sha256": "22d6df9dccade10aa7dc52a4ec5bbc8e3a5d8e26e6d1fe6040305b12b5de8dcc",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/a2/unit08_gestern-und-vergangenheit_exam.pdf": {
-    "pdf_sha256": "5ece5c588ef30e77535c6758b2f670dd2945c7594f91814113b28bd8df56bd7d",
-    "png_sha256": "4ae14bbd9f7f4fd078c828eb54869c9b2e2bd51e2fd74b904ce1ec587ad690df",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/a2/unit07_feste-und-traditionen_exam.pdf": {
+    "pdf_sha256": "92a87bb0693b9adbcfb1162ee06ce3f9d2864533efabb998ea0aba3285e14fc8",
+    "png_sha256": "fb3427da287d483186afcf332cf0b633abd892b34da0eb84424b83c35974cf74",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/a2/unit08_gestern-und-vergangenheit_exam-teacher.pdf": {
-    "pdf_sha256": "b734aaf368efd870e0010779d8946cfcd3cc2e536505d411cb677af91a010865",
-    "png_sha256": "8d53b7d8fd24d0f4df67a74e37a0e56a02236f70d28c34f5f7fa2b544d82c5be",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "ac7040eae50539f6bc30a9c5148ec283ffaa07d420007eb4ab771e54d97a43e2",
+    "png_sha256": "1fde995715e7204c5563e2d64b2f75a33587a85aff60d1f08ad96ee31f896864",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/a2/unit09_plaene-und-zukunft_exam.pdf": {
-    "pdf_sha256": "bd5644baae4330519f416688948888a1a8c1097d8a5d1abf769327533a7dc404",
-    "png_sha256": "d1947db7c9b1fde48892a8bc15b73d1dd7a4359e79db729e426418285e46710d",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/a2/unit08_gestern-und-vergangenheit_exam.pdf": {
+    "pdf_sha256": "5b32e4c3ad0f7f42ae5c0e2cf5a7949e03c07f2902978d0f01f3417ac2cb5452",
+    "png_sha256": "cbe5af0631c092a681df8a0df782bb702eb6ed04f52d0106130853a1d0c1603b",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/a2/unit09_plaene-und-zukunft_exam-teacher.pdf": {
-    "pdf_sha256": "85c95f15560c03964cffb636aaa743a3ebff659501b3aa701745711011905992",
-    "png_sha256": "2f2c662dace372619dea85aaa41254f34d3c57f04261e37f444bf7479444d52f",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "e070c50ea1991de62e7223cbb249fbe425f4446d297e34ded6d70942308a64a2",
+    "png_sha256": "9de61b1ee595b69ca432c7ff140eb8a00dcc1facddb019601630a8b8ba6be842",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/a2/unit10_medien-im-alltag_exam.pdf": {
-    "pdf_sha256": "8eb5ab23a070add908971a4b3798babeff3cefb8e23836ad338cadb9235041b3",
-    "png_sha256": "80e347d4748e9903ac539e16ada8f635d538a6e6c64e3ee6f2ad21bf14396ab4",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/a2/unit09_plaene-und-zukunft_exam.pdf": {
+    "pdf_sha256": "f49602a3bec4ce8048d5a5d0a9952db2ee2c6006a4697f1df4241aeca7f04800",
+    "png_sha256": "7a0dc073fdd960961e7fcf3efb598faa573e50425093593aa4d3b9c1e5e890f1",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/a2/unit10_medien-im-alltag_exam-teacher.pdf": {
-    "pdf_sha256": "6bc94131dd5faaf330e9fcf6663f79fb1a7bceee925f0796612185dbd906308c",
-    "png_sha256": "c217c1414cdb931d4b5011eac4bb8310bab4d01940956ded6797679816add9e1",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "e73ac0ee6f453cd224f9bedc5eaa3f32ea9d68272fbe189935148c2f00f92619",
+    "png_sha256": "c3a13a2c9f7e014f669c9ed7ec59e0f86f988225eee9f3a1147e2ece61619fe1",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/a2/unit11_umwelt-und-alltag_exam.pdf": {
-    "pdf_sha256": "e4b21c76381b5e3ed63e22e4211f9c10ce32efe349daeeba9d894e61d5de571c",
-    "png_sha256": "e35a4472d89a4f30f7af640222f913c966a9cdf9e8125a67345a819cf13b2c95",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/a2/unit10_medien-im-alltag_exam.pdf": {
+    "pdf_sha256": "cb101c8a7a08892db62951e66c13fcd4f7c138500cd91222a6b6f0da7e3b0f99",
+    "png_sha256": "7414bf1534b9e3cde0cd3c55d09861689b0b34be8b614aeebf645113a03f2c3f",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/a2/unit11_umwelt-und-alltag_exam-teacher.pdf": {
-    "pdf_sha256": "322dd6404d60e5cb22b987808ef0f9b9eeb315a4fecfc19f232b33bbca95f9e9",
-    "png_sha256": "867341733aa1398837bc2684fd1eff592b55ade847f6f76c46ee5b8e2a97756a",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "a3ca587adcc1ad9f18b677082643a4f65a0dfb3db78c900e0303515c5d8a6ce1",
+    "png_sha256": "0f05534cdb59308f0dbbf47c4413fd4c0a45be21050b56cf526e74ad3671c103",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/a2/unit12_freundschaft-und-familiengeschichte_exam.pdf": {
-    "pdf_sha256": "cfc911b0b1d2cb05fac30052b3c38ee04443e3ec77f8d0e21e40f62aa902c1e6",
-    "png_sha256": "3c541230bf7ab34f345d0ba9eb7cfb4954630d435ac0c941475f8d32f93d409d",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/a2/unit11_umwelt-und-alltag_exam.pdf": {
+    "pdf_sha256": "e45e262fc005771d10972f406b95c6cf41c564b0eff8f3d3c74952b1a17b0272",
+    "png_sha256": "4a2f6518bf16ff3f72c2b49eff20d9e89c6632a9adf6ea53b565603f4cb33ca3",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/a2/unit12_freundschaft-und-familiengeschichte_exam-teacher.pdf": {
-    "pdf_sha256": "dc57bab6f8ff0dd7634c0ab9cfba5c21839724f64442eb8662a8df50578b572f",
-    "png_sha256": "f93bf8d1cfcc6120dde76ca5b24994c9bf505480ef5b4888de2840721a4620ff",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "610e5747087f04f70efa9ab522602f7c1593684e5926db69533103026ab3cf86",
+    "png_sha256": "f6fcfcd9427a1cfbfb4009f688ba5612c938a90fb85d0b3184234bed4b4777b0",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/b1/unit01_neuanfang-in-basel_exam.pdf": {
-    "pdf_sha256": "67949336afab042f3eec38fe9808c64e8e24961345a5425c278af736cd4114fa",
-    "png_sha256": "450e028af35e5c42a991a3b6e3e9c645be20a9fd2bc15582ea9ddb4b462beec6",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/a2/unit12_freundschaft-und-familiengeschichte_exam.pdf": {
+    "pdf_sha256": "99b40d82947181d179e11f3ecbc10e733beb85e7ff5a8ce29038d3e41a79e523",
+    "png_sha256": "f96ea515c40e156c008487856409a2b03b236b1abcc89427ee607ce12942b671",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/b1/unit01_neuanfang-in-basel_exam-teacher.pdf": {
-    "pdf_sha256": "43cb5b226f887f4032074b7c2ca4bbad7d03c3592dcf523a69338bca16e8f5ad",
-    "png_sha256": "53e2e234bc5767862dbb1d7ebdac81b06c5e3377c025ca1ce5ed18bc74d46810",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "3bf110a65c50330b322519f3730bc517efacd59dfccae050dba00d9f72d4bfaf",
+    "png_sha256": "e687dfe60c99588713c19dc72d2329335f42a9bd0dc416001ceb6f5432fa727b",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/b1/unit02_der-bewerbungsweg_exam.pdf": {
-    "pdf_sha256": "d8a373ca003ee0ab6818df6cd820f52bcbea3b474212e65e4b032d369087ae8a",
-    "png_sha256": "fa237385fd0ead114a57bbf576c07cdeb626a8c93ea61bc17ba4e59e168313dc",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/b1/unit01_neuanfang-in-basel_exam.pdf": {
+    "pdf_sha256": "8cbbc5cf22022b82d8a0753c3f4a9fcc0a9c1191eef46382feb17c547918cfac",
+    "png_sha256": "50a1fb71584707b36b18bfa4900d6d2d93ad3e4906e96c1d68fb3cb3c475f3da",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/b1/unit02_der-bewerbungsweg_exam-teacher.pdf": {
-    "pdf_sha256": "d80e3603777574b3a78a5845b976f1e2bede9a964a019b8e404c1df10b1eef10",
-    "png_sha256": "be335a9eba97cf96be472498f9384ee6d13415e928e39af9d1d81ea34cc1bb42",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "a0dca34c1a2c5a1c7abc20a485f8bd5a1f52ac55b99041ad8cc1a14aaba7e5ee",
+    "png_sha256": "698c218d1c3455e7b99b83ee4da1959fdf9ad372ad076e574cfefb5c63bd1256",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/b1/unit03_weiterbildung-und-studium_exam.pdf": {
-    "pdf_sha256": "9babefdedd048d3d4373d7dc2a8edaa7ca9cda95f17454e65a711e4c1f39afbf",
-    "png_sha256": "c062a02d93b38aa6f81b1a111a93d9222f3ca086e8a8cee05bb651c401d1612e",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/b1/unit02_der-bewerbungsweg_exam.pdf": {
+    "pdf_sha256": "5ccf137472e6b8341fc7f78621851c03731bd1876a2498692ed022885375327a",
+    "png_sha256": "ec31da3bb2c4e17043442a50ff2a22d4bad270178ccb0fd6656eb06b514277db",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/b1/unit03_weiterbildung-und-studium_exam-teacher.pdf": {
-    "pdf_sha256": "474d59b349beb5b5e5bd35d700d422a90043757a5a6904bfcc37c2d254162c6c",
-    "png_sha256": "27ddc1cbfc7b2c991940678b90503f354ad119c8e7c6481abaa7771dd21285f7",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "ce793501ee88b2fd16724111b4a87f95182984a648adcff89dcec3211cef072f",
+    "png_sha256": "3524d4af9db4bc1c9409884045463df764f4fc39bf93a88436a4ca4758d6c8f4",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/b1/unit04_gesundheitssystem-dach_exam.pdf": {
-    "pdf_sha256": "928c9694e25d6cf247f045eb5620c74af4a4b5758821320cf416959bb69c8cdb",
-    "png_sha256": "f2944bf5db1a000320e89e6301dd69ccaf56f7209f7831120fc719ad8facf965",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/b1/unit03_weiterbildung-und-studium_exam.pdf": {
+    "pdf_sha256": "5c4fd9d31972c34f88fe0a56bf02a0b26c6f8e63b41b158189cd8c29a069528c",
+    "png_sha256": "0d2d6477bbd90741063f3b6463cb53b74e679072bb387861a4fafe01a5879fae",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/b1/unit04_gesundheitssystem-dach_exam-teacher.pdf": {
-    "pdf_sha256": "6ef6be827cbbfcb8ff6abf15c4176b57ae3c49d725c5f05b25cff1b6d5c10e8f",
-    "png_sha256": "ac452b623b9c6ce58e363399f7d00c04d7a767296fe61e665c10c52e9cd4233f",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "21ed42ec24efad23fbc35c2ca4db0061db46a9191ee071585d2d88789ee52570",
+    "png_sha256": "18de6a94c854e900ed5d44a0b812a61c0ec617343ceb67631c952f6e280cb708",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/b1/unit05_digitale-kommunikation_exam.pdf": {
-    "pdf_sha256": "c159b0b6dbe5509098f1dae028046d6cdc283700681df1206d268b669c6768df",
-    "png_sha256": "399d555eaf4c440c7ede3bf26ce78df6cfe93318cd66c5d770529fd673feb821",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/b1/unit04_gesundheitssystem-dach_exam.pdf": {
+    "pdf_sha256": "34d1fda4feb6fcd4ac20f17d1da7f75843528baf0b0ba2ec263727f8cf13abfe",
+    "png_sha256": "0f09abad0ed434dcfda9238025621f2bc23c1a28a6430e334a4b13872c82e6d4",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/b1/unit05_digitale-kommunikation_exam-teacher.pdf": {
-    "pdf_sha256": "53972aed0713723d3c79229cb33420a9fccbf4157516bf4973e994364d519629",
-    "png_sha256": "19c209b6fb13c597edfdc616dbbbb94257c19a28e62125d82255f1b06bf040f1",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "9a55eab2f68f6c6a8a8900dacf643a7683689d427ee23ac6fabeb84b7f06a72e",
+    "png_sha256": "33bdc95ba5bc12620a3e554d997eee266f8f127959ce9e488b2b78a9710aef0e",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/b1/unit06_umwelt-und-mobilitaet_exam.pdf": {
-    "pdf_sha256": "9fb8db43302344cd95898a42e2923f71da45c87c90c53781899af46ac4a8edf6",
-    "png_sha256": "cf5f0507cec7ac273b85e9b68c6b803bd9a72831351282e000f0cee9d42766f6",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/b1/unit05_digitale-kommunikation_exam.pdf": {
+    "pdf_sha256": "2a2c07701602d99c620752c9f97ddb7228dd9b7f5a07ab56f6335b6632753b8e",
+    "png_sha256": "2871fd53020427ed6ad2f4076344836c7b18de5cebdfe1f759cfb4bc7ff167cc",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/b1/unit06_umwelt-und-mobilitaet_exam-teacher.pdf": {
-    "pdf_sha256": "f6dd108ac5d0a8a755c629dd91a1b057854e6ff0df0613205073a7eb37f2a4c2",
-    "png_sha256": "9f1c1bdc234dd78741b69f854bc1629fea43d2c13a9cb2d49c3764c19bc2ed1b",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "154ea632d1e6d65d0d9c53e9b318810992d3ee574db5b1ea7dfa0d530fa2b0bb",
+    "png_sha256": "113ce0308f10e62f25367b9597c3e52e08bd0b3ccc5c874e111a50f131ef35fc",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/b1/unit07_interkulturelle-begegnung_exam.pdf": {
-    "pdf_sha256": "72d27a480b2ca4756d0b0effdfb73879d824383f302f6055604f11a7c6d598b9",
-    "png_sha256": "400187e6d7b11ac95a74cf634eee75ac2dec8bf0eca0cc16d06d6b1b89525518",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/b1/unit06_umwelt-und-mobilitaet_exam.pdf": {
+    "pdf_sha256": "0f7bd147a091fdca3dec546a183aa010bd9cd6faf773abc820214441231234d3",
+    "png_sha256": "3f652260cae277cd5699eb3c259f65c4945c76c718317db52225f97b2760514b",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/b1/unit07_interkulturelle-begegnung_exam-teacher.pdf": {
-    "pdf_sha256": "16f562c6bfd1e7498c31f2442eb7d93db3f157af68d8141391056a52a64f182f",
-    "png_sha256": "659d429b6e459755dc60ff9a984693f8ed354ee2fe8a5da09d22cdcf62f1dc77",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "9a4fcf4769ffe394a336a27c30a2f2fa1c55094d3eaf3bfc4bb014b51b1857a7",
+    "png_sha256": "e119bdba38a97ab4f81ad1f3ca628337c5361bb6e44ff77249eefad8d0de054c",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/b1/unit08_stadt-und-land_exam.pdf": {
-    "pdf_sha256": "6d0f0919633a8a81c35d12a24e866dd369afcc10ef135663ee5967e94435bcc6",
-    "png_sha256": "05f8db8192d738815b508b26062578ee645ad918d534808b68bf685dfa8179ba",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/b1/unit07_interkulturelle-begegnung_exam.pdf": {
+    "pdf_sha256": "9bb738a6128f43458a912c3cf01f0f92c22c37048908779426310c0e96e96eab",
+    "png_sha256": "4520b139704a72b0791b934fe7c13e05b0651f8166af53bd9848dcfcac3940a3",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/b1/unit08_stadt-und-land_exam-teacher.pdf": {
-    "pdf_sha256": "b201b94acc963525b8c48462e59b6b3388e1550b82a70ceaea8eec35046273ac",
-    "png_sha256": "f82904f286875c10c1e0a4ad397ffd5c19fde329fd2cf3fecea2a33cfe600f9a",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "dc4016576ffcfddf4d3df39dae71e2e14b390871e43d210338ae5b477bbb6412",
+    "png_sha256": "db83c0e27f0555fc3dc1d3596aaed396fe467dee4f5c27d1166b519f5cf5b1af",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/b1/unit09_konsum-und-verbraucherschutz_exam.pdf": {
-    "pdf_sha256": "692e35152427779b9d23730b0140e1f1499d86c7987eda50c2790b6074187375",
-    "png_sha256": "742583ae43d44f07e85bc0cdfbeed6cae39bb79fe722c1d1b1f44a4036b05bd7",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/b1/unit08_stadt-und-land_exam.pdf": {
+    "pdf_sha256": "82aeb145d81efb51b7e7e5db0617be4f3c1f1854c930cdb6b92c19c34cdeea19",
+    "png_sha256": "6bc242c871c4b3ea7a8f8588d1fcb9ee7f0575666f2ec026fb535e559826f94c",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/b1/unit09_konsum-und-verbraucherschutz_exam-teacher.pdf": {
-    "pdf_sha256": "a563561591bec71de87a919b175bc0050827334b5993dccd0339f02c43154a4d",
-    "png_sha256": "713f6e8fb05469cf96de278873a1524004f26dd148480b2f917447e975f1cc1b",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "8a8c5a79c75d1784df72fb01ab7f8db24c0ebf8d22d31ab2fe62efc1929ba0bb",
+    "png_sha256": "0f59cbf8aa872ad5698809ef1fc2bf9795312462c8f6c042507554cbf1c4de4e",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/b1/unit10_politik-und-teilhabe_exam.pdf": {
-    "pdf_sha256": "acdfdfff34781084d09c61cfcde440c3eab7b4072b2d8b68a5ffd4f0813c1a71",
-    "png_sha256": "f17f64e12830be79a3e74fb0576e7b9d3537b0a933eba89c6d298a5ae9a491db",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/b1/unit09_konsum-und-verbraucherschutz_exam.pdf": {
+    "pdf_sha256": "d60229cb1f54f6aa5d9d338ee138399b40ce3771dc29f008c2473bd518ba187f",
+    "png_sha256": "0b22f8a6047c90c5d557af35a94e9c8785cdef13b5d1b79da8d0b0cd66ab001c",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/b1/unit10_politik-und-teilhabe_exam-teacher.pdf": {
-    "pdf_sha256": "2b2429bc9d54a0a43ff4d8983795006d6c88113a9d512e07109bc559e6c5f8bb",
-    "png_sha256": "75be2df2f9092adda15500643e9b7652c593cd5122b1739f94e5b1ced246caf2",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "0ad6f347c6a8c2f505dce602e4c6f6a98fc9a78401b68c4481b3a5ef92b86d59",
+    "png_sha256": "bfa8ac1eb2f8b5ca3f3d95e22db00ddfc078db62b30bacb39636b30961bfc4d6",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/b1/unit11_persoenliche-beziehungen_exam.pdf": {
-    "pdf_sha256": "bcb1037ef8006f546a91d5f0b57a1a7c4ccee1c8d90bae882c8ead42c89e1988",
-    "png_sha256": "cde4a155f85586a6d17f7301319ab1786c5bdc28761bb953e1b314e86251444f",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/b1/unit10_politik-und-teilhabe_exam.pdf": {
+    "pdf_sha256": "5d11f94d01eae81c26c1581bccf92167e51d411ea9a0e2d8d958565cf1e2e547",
+    "png_sha256": "acc0bf21accd6a2f3be2680097b02aeaa0d8a2c57779609dcebebb6ba9d57edd",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/b1/unit11_persoenliche-beziehungen_exam-teacher.pdf": {
-    "pdf_sha256": "362596fced8657e62fb29cff2a9de53b8e1f898755f00ffbe81feb8c63463566",
-    "png_sha256": "23fca15ee6fc25e88036e010c6b0f469a1aa04c24356de175afe7f6dd995737c",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "13cc61030956515fa5ff689139e827377c506e824060e85d0ad47b2ddace48af",
+    "png_sha256": "ee0a88ef37a782bd9b4e73ffcdfc776fe08a8ef68284716ea0fb2fec8cd2ebd7",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/b1/unit12_zukunftsvisionen_exam.pdf": {
-    "pdf_sha256": "52b0ad83741b6777f8643c605b05f986a33c3e1075ac32006e74844f06cbfea0",
-    "png_sha256": "bc8dbd51de61e79fd97b12ace823093768bc5c7fef5d8f942454bcae716ce353",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/b1/unit11_persoenliche-beziehungen_exam.pdf": {
+    "pdf_sha256": "bdcf99de1c3f0cd2a8a4d03d4ba3ea4cccffaad3e43d3252b26655c8207fff73",
+    "png_sha256": "173c71f669f8af8224820201b1892c96fc284767fcdee2ab9cf84f8b2fba2233",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/b1/unit12_zukunftsvisionen_exam-teacher.pdf": {
-    "pdf_sha256": "73207eb4392855d9ae75c9d248ebbd6e266798b1226a5e053780fc7227b61e6a",
-    "png_sha256": "bb6d05e742b1664cf1106e690071c25cfeecab1f4f5bf8c07cbb1fb68a17e071",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "ac8a5c895d73d9e585c052fd30d9cc2f6c205d9d549e977895960b7bf6603cce",
+    "png_sha256": "be758d0fa6bb45cdec43851c0b3a3a6544ee3d9ae24f142df3925afd8b16efda",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/b2/unit01_medienlandschaft-heute_exam.pdf": {
-    "pdf_sha256": "b220726f66ece0181fa8687247abca089c4b0dc5c4ea582822c6037a131eb167",
-    "png_sha256": "9ffbe3fda5725a12d6cbfde00e695a6dc054a302e3b6dee23ed6d309db5f1f21",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/b1/unit12_zukunftsvisionen_exam.pdf": {
+    "pdf_sha256": "ce411711599dd8376f5ae9413efcd5195a0a4b306cb2c840552b3e0191896f58",
+    "png_sha256": "c0a70d6c65226d6abee7c03f31d7b87e5cd308a659ce4dc8fe8caf238eed2deb",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/b2/unit01_medienlandschaft-heute_exam-teacher.pdf": {
-    "pdf_sha256": "2912eee1b4f9aa5fcc3139543081ceb4b09c9eb0d9065c50d63bc15c334bfba3",
-    "png_sha256": "8f697a0163d89e0382599e735f9acd07f89fa181855e6d6dda3ad2dfc6914cda",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "c9af3d017dd3a39220c994379552d9bc08f89e5745e1dcb49c2b05a93ca59c53",
+    "png_sha256": "2708f2df404f990a8529696ae9c15cc49ed4b5bfc15189b9b2dba906476f17f3",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/b2/unit02_wissenschaft-kommunizieren_exam.pdf": {
-    "pdf_sha256": "da1d489b75f1081e27b19fc4b1e17bd53e66c9b833b5b4161c0d3b711e9a3d43",
-    "png_sha256": "84b141e7620abf229666203e46645f86b6bee20ee1f2eabf55945eb6ff3e2647",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/b2/unit01_medienlandschaft-heute_exam.pdf": {
+    "pdf_sha256": "a0260f02ffade18e813932ed4c5f995a8d4be0593838f7825163083af0abe859",
+    "png_sha256": "7fbd9ab9a9ea1d998f721724c2d26d6701c923cc4dc54f6eff35a1b1e492aae4",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/b2/unit02_wissenschaft-kommunizieren_exam-teacher.pdf": {
-    "pdf_sha256": "cb0beeac2bb3343325dd30eaa6009ffd71d2cdd6d2939fba631cf39e6d0dc332",
-    "png_sha256": "70c7158bb5e441d64a29fdc2bcc96bd65accdda860ea9f2bde04b474338f5d21",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "47b39ff3a93f3c6fe99f8e3b47cf2b5e7f0ddd7689f6287bb984ea1c70b64494",
+    "png_sha256": "cf9dbc3da7523bf9de63a6e83e36021f772e8e1af302a04bffe8d6a01218925f",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/b2/unit03_gesellschaftliche-debatten_exam.pdf": {
-    "pdf_sha256": "ab1d7babff7fcba813744f81f9632116bd9a785becfa0245458433ffa765f738",
-    "png_sha256": "dcb7359502920a76c4eda08ae6bd35b915f9ff990577b06e82426bd8ff5436a3",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/b2/unit02_wissenschaft-kommunizieren_exam.pdf": {
+    "pdf_sha256": "363453579bcc32adc6683ec67ae7b89e5dd094aca36d4cf315a52c06855ef82e",
+    "png_sha256": "9a788d0c9a460cf2cc036cbb1a9b1212000ec7549aa1e6d387f858c36f2896a5",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/b2/unit03_gesellschaftliche-debatten_exam-teacher.pdf": {
-    "pdf_sha256": "2e50bc242556a725a2732cc33b7d348d6f078ef7b409ec8506635ab4b2dc7488",
-    "png_sha256": "3d1563a5eae736deaffc7d340615b25970951734320f65c24e7b7cbfaa432d27",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "3de65118c4d51b8d8346cfc2e1412a373694af92840650027ca6fe05ffcb756b",
+    "png_sha256": "46d69bfd0b91a04ddb817b862b06f7d5a7d5ea6b5ccd940a31446e09d39d0d6a",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/b2/unit04_arbeitswelt-im-wandel_exam.pdf": {
-    "pdf_sha256": "baea4d1768a26c8b06ec6422256458836e3c78fd25f516f57a45f4ddbef692f7",
-    "png_sha256": "36981c2f45e33f1f1152e57f866e58ec24868908162f1762b3f20e2056f190e0",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/b2/unit03_gesellschaftliche-debatten_exam.pdf": {
+    "pdf_sha256": "db6fd588894263a9d0135d8bc8827b12220370b9f1335c710cc1a1e6c409a17f",
+    "png_sha256": "b93eee9f047fc50f02ea6547b34c818b0e1e7b9b2de9058f2c85008434b28780",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/b2/unit04_arbeitswelt-im-wandel_exam-teacher.pdf": {
-    "pdf_sha256": "d924bb7ba978e26a0edefd6d34a8b8b3934cbc9d2a4b34fa81dc3250bf6b3a84",
-    "png_sha256": "a2aeb60f5bec612449641a71d251e3dd44bccf173a1c8882f7d16259197e2a2a",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "36d6f90e395cdca2955cdb97d4e2a08170dfc02463cc2e730c3c5397c8c59aa8",
+    "png_sha256": "e0596eb89b007f5324f32d4c1eda14746418eca33f945e6aba75ea63966be83c",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/b2/unit05_kunst-und-kultur_exam.pdf": {
-    "pdf_sha256": "fcba4d6aa37474d6af776bae9ab1b33f835fdbf1e998e59aba1e5a495cc16508",
-    "png_sha256": "8d1cffd726dfeafb9fd4bfcfcee916a205aa7f3f017a84f9111a031e90803219",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/b2/unit04_arbeitswelt-im-wandel_exam.pdf": {
+    "pdf_sha256": "e1c36bff62735cba00ec0f8a1dd201387bfaf32663a9add3ba4c296cd02d4429",
+    "png_sha256": "057b9d5569e6527b25fe9d15f9ed847ab0c7ec2ae264d5426d35fd37e9d963ff",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/b2/unit05_kunst-und-kultur_exam-teacher.pdf": {
-    "pdf_sha256": "80c740ebfad53a3202ac4eefd954ac25bde4b3544ef3669e9449ab995d7ae597",
-    "png_sha256": "0aeb0da08cf959b0bf4253a00c306b8900833a91016b7c2e3fb35739d9f29bb2",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "1b1d7d5dbf39d73ada5e8101268f08bbef1b9d767c987537323c565a7f3a8ad4",
+    "png_sha256": "0ad6dac34af1b6ae8f2f2a9a6d29c5b46d46f24d124add7e88535a77a48f003f",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/b2/unit06_migrationsdiskurs_exam.pdf": {
-    "pdf_sha256": "32fe591edd38ce7dbfe89d7bf456880fc6e74beca7f5ed69cd937b90e36b4c7c",
-    "png_sha256": "100f03e1e18c7766f25fdc03b7adc218b2293b3a444d8eee3855d5234525a4a9",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/b2/unit05_kunst-und-kultur_exam.pdf": {
+    "pdf_sha256": "204e97852cd78693f10105cc60d8c27161825239c6886a8309a79e37a2f230e1",
+    "png_sha256": "bc1b3cab77dc37c0677aae5a9b7bb4d131604491136b8e4030a25c173fbd76ac",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/b2/unit06_migrationsdiskurs_exam-teacher.pdf": {
-    "pdf_sha256": "6e10de4d6357973ec1cea9b74f81e845d1894d51ef3855d8a26062a5694e63f9",
-    "png_sha256": "a6ac43e3805abf3ef38df5dbc1d2a5d749985a4eb38212e61cb744cae2e9830d",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "1311af8f7821434ec8997fd19a9209d067cde3e553ca18134c6d7c0fecffe390",
+    "png_sha256": "85cabdbee6ba77c24b5e919b5e1fe4e62ce50f865b1ae433bd6ec0ee746bb5fa",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/b2/unit07_gesundheitspolitik_exam.pdf": {
-    "pdf_sha256": "99a40de843257739cb0d2d74857d0aaf32f6eb371fa16835f3b00d99f63a1da7",
-    "png_sha256": "d1b0b981d96ca2bdcfdbd57dcb2bfdb6267dd9d850d34092508a80d10b3f7cb9",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/b2/unit06_migrationsdiskurs_exam.pdf": {
+    "pdf_sha256": "05b8a3105c1da0ba0729dd249d8fa543db2210a82040a166aa4057151df2dfa9",
+    "png_sha256": "a82edf74d73a0808afd52f88d0639450352b1144f22805037b6b3b0200dea1e3",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/b2/unit07_gesundheitspolitik_exam-teacher.pdf": {
-    "pdf_sha256": "298871d3fb2d7e8cf754e9251209a3e2cc5b8210cf4baf3c9dde1f87565e5d96",
-    "png_sha256": "cc57396913222e56e50fbec64b93c00f06a35b158a03d203809bb7519ba40615",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "4c833965a508f628d504d3da7640307122ee270a8a23fbed4a943f358250fd96",
+    "png_sha256": "5138b226d47c06e4642d8540411f6d8c4855ca1dc09a4638ffcacb9e3f7c839a",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/b2/unit08_umweltpolitik_exam.pdf": {
-    "pdf_sha256": "398e730119533e5a2c55dac664fbe428170ab3fadfc4a3bab6b9d86ba0071953",
-    "png_sha256": "2c3b4e31d98a8c6522eb73b2dc5eb2f52510aa7c5f9f21ec1da09f7f08c1cb82",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/b2/unit07_gesundheitspolitik_exam.pdf": {
+    "pdf_sha256": "d659149e4a630fcca4753b7b799a4d0b555e04501724daeae4c9441bd945761d",
+    "png_sha256": "9e7adc0fcada2857941df11d5c45978c60f41bcfa9f8416f374efca9ca10dad8",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/b2/unit08_umweltpolitik_exam-teacher.pdf": {
-    "pdf_sha256": "96a6af513ed663de1fe6c02d5af926b40c1ee9ccc117a4eb7990017ac6e5d5c8",
-    "png_sha256": "536197300bfe0162b62d4de1751a7c88f6b3245b1bc84038ce839b4e67fcbbe2",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "32cb74ae5f0ea07a739f6e545496ea23e0df36ee703c987a5960f2c63df14a70",
+    "png_sha256": "196647318c9309d7666ba92e23318f5b69382413f5c280f871355c5d305e1ccc",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/b2/unit09_bildungsdebatten_exam.pdf": {
-    "pdf_sha256": "9b9caeeaaf15ddd8c0a7fa08c08deca6b63e6933ba14dd04815c98b2836d29ff",
-    "png_sha256": "ef42466cbe08a4a131ea0ff82fc89c0ebf62f0de763fe784a2da9eed406fa9f7",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/b2/unit08_umweltpolitik_exam.pdf": {
+    "pdf_sha256": "0ae7dd7f00edd9953cbaa14dbd607ee51446f47ba9195955b3b7c6ff59c827e2",
+    "png_sha256": "f574bd9ae011b9c65cdf790df5dda1bc634412fbb22b0d92bcea51c355afc0a6",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/b2/unit09_bildungsdebatten_exam-teacher.pdf": {
-    "pdf_sha256": "b1eed4b18f121cb3567961218fec91c82f028e2178a75e0a6b0266b6bef6b155",
-    "png_sha256": "dbba086c6512b5a07f9fb8264fb292ef9e40ccaf5233f3ae013c1e9f392c70cf",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "7ae0479c3a2a7d2e501838f309537eaa3d197363f1e1b4069a719826813c51f2",
+    "png_sha256": "f34964f552475c81a064f98d38da84c602192be8c9ed9a4da5b079cded61abc2",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/b2/unit10_ethik-digitaler-technologien_exam.pdf": {
-    "pdf_sha256": "7941b3bf09cf6a38224b864e75d91a3956db3818a57cacb084f56a7024570b44",
-    "png_sha256": "a8c540edb26a8a7c2a73d7e4be1ad06ba0cc34c0528e50bdfb7708c7c83f6630",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/b2/unit09_bildungsdebatten_exam.pdf": {
+    "pdf_sha256": "1ae5e1df8a9079340d83c1a5c98fa4e057d0035f0038e76fa6d72e6fb83c535a",
+    "png_sha256": "3819d9ef31b0fd387c830ab5209dba853791b3e1b1e3726e558024bfc4d93e7c",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/b2/unit10_ethik-digitaler-technologien_exam-teacher.pdf": {
-    "pdf_sha256": "0d3713767ad3de5b7bb78cfd455d8636542fee14524d8d3ebd8b3e7c2ae4424e",
-    "png_sha256": "42400afc5117be5616de8b0a1064569b74c2bf752cd509e5b082402d4d1317a9",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "a04ba3bf07ce4fb0bcebf244b453385e3a2e88449ad3c554ea359b8ec172c7a5",
+    "png_sha256": "b1163981552bf17d8b069e2fd1bbeec620d102b2415c259b7435e8591858199b",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/b2/unit11_oekonomie-fuer-laien_exam.pdf": {
-    "pdf_sha256": "b3c965e756b7b0b02e47346566778d7d95d6ae64140a9c9e9ff68f9a91bf198a",
-    "png_sha256": "5c243c8546de4ef8f7070afcbd017010248c3b78128e383d103582066e4ff183",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/b2/unit10_ethik-digitaler-technologien_exam.pdf": {
+    "pdf_sha256": "cca7b50dfec6192da1a893956adadb2b48608b8c0bbc6b88fe0e6584857d920a",
+    "png_sha256": "c786fa5ca9ccd26f105a42f2f80388c741bf105e33d72e31f45bf2de17108359",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/b2/unit11_oekonomie-fuer-laien_exam-teacher.pdf": {
-    "pdf_sha256": "60b0089db61310e16c642148bd50161ddb62a607633b6a8a3d4d79393e0677d5",
-    "png_sha256": "889ad5d0d9f6e7574710ee3685df68153dfa0ccded9ce343bc3ffd4a539abc8d",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "3b08c6ef0b4f2cd61447b3e8e8ad57da54e54d5b4ae85bc1bfa4052e403d864c",
+    "png_sha256": "0eb2567a5f90aa090c19c7aaac4cba0fde56d25ad8ce249c38d2542f767c2e77",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/b2/unit12_literarische-perspektiven_exam.pdf": {
-    "pdf_sha256": "dd5e28406ddc98d779bd1f5f050812c5b80d2956bff2a02fb7233fafc345b6a9",
-    "png_sha256": "0e0b71a3378fa9a112db64166f7e282bd9366431b3a462d5318562443018925d",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/b2/unit11_oekonomie-fuer-laien_exam.pdf": {
+    "pdf_sha256": "7303fbba97cb5ba9ef9f331654d19c7acac8ba58818c6dd360074c2aef79f3b2",
+    "png_sha256": "9a9d92dc1bd79c948a3f3d0feb27cea331fb766f2c1912d71803ae68a455f076",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/b2/unit12_literarische-perspektiven_exam-teacher.pdf": {
-    "pdf_sha256": "045bb9e8864d01d48a2223b2830a24f94359b0317bd3879f4d1188656c91530d",
-    "png_sha256": "cfe8f18b2d865160b962364d2644b3cf93358f8798ad4462f01bafcff4b8264d",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "821bc41c6e038a27b46bc258c8bae82b3a7fff99b45cae25c966d59219aec28f",
+    "png_sha256": "fda35ea00b838a45f01686ce66258afad0c1f528db562f931d97fedf9dc29915",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/c1/unit01_literarisches-argumentieren_exam.pdf": {
-    "pdf_sha256": "f57243ff49b4bd97616dfa9e714ebc31a699b81eaac3b881b97f5b2426ea6f62",
-    "png_sha256": "e5c55927da155cc4d9422a00943879533c65faa99ed3ed9485bf064a7438b337",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/b2/unit12_literarische-perspektiven_exam.pdf": {
+    "pdf_sha256": "b23033fe2d1f0b17364270f6b6de91770e7e1090cddb8dc35e2f152fc4a7dca3",
+    "png_sha256": "0e6672f851cc39437443c2e122e3a9122dc0d8a9b3fe3551890159d0d7a75034",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/c1/unit01_literarisches-argumentieren_exam-teacher.pdf": {
-    "pdf_sha256": "db6fa54c3e5d1a37fe56dbe6f81738d3388aa47e50ad72593a8a926e85cc0ae3",
-    "png_sha256": "f544c64bf88e59ec4890e4d0587c8d28e2268a90e5eb6782fddabc969fd16a1d",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "e6163d7b3871750f00cd4370ff6267b965b93acee18e4d78e7878377fbcabc35",
+    "png_sha256": "60036f5c52ce254b4a64d22a12a5c8fc2b89ae9f46c4597788cb581e978304f7",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/c1/unit02_politische-diskursanalyse_exam.pdf": {
-    "pdf_sha256": "bdc347f6fbe4a097a8823ecc3b08b8f28c534e5024d9c248ba72d243917c2af3",
-    "png_sha256": "ea496777a00aa3bf5737013213903fda6f02b3e3e12bda3ed456b14a3693cf5b",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/c1/unit01_literarisches-argumentieren_exam.pdf": {
+    "pdf_sha256": "fbedee6cdcb9dca17ed0c10946c2a2b7535483c4596420d3492a35928c5d386c",
+    "png_sha256": "2254f0a38d7494cf53a8865a4b1472ae1dffd4b6d9e96aaac2d6a85b945bf7e7",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/c1/unit02_politische-diskursanalyse_exam-teacher.pdf": {
-    "pdf_sha256": "d7fb18090f26768fd833afa0ece9e2fd2c8c6237397b225a99b19700b5d3cbdc",
-    "png_sha256": "fb2534aaf7badbf41a2e00f986b11326feee5bf7c6fb05b4e89ce3a8da40e1d6",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "c5ed0dd09e64a35d55ceaf20e1318de8bbc679a6d9886ac641e92ad28622b22a",
+    "png_sha256": "bb1c471a6d47e45e13f93c2c817802648e88e64798939e05509db064ca4052e7",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/c1/unit03_wissenschaftstheorie_exam.pdf": {
-    "pdf_sha256": "68e88edaa1556a546cafd1a8edba4e616b6f6e83d5edde12a7ecc87c1c357a0e",
-    "png_sha256": "e66c0304e9a9d2755e702205b3848203206cc78e69ef4532e18b791a49fd5378",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/c1/unit02_politische-diskursanalyse_exam.pdf": {
+    "pdf_sha256": "c2607c63f879d696090998063122149baa319df6f634e2a2127b8f70469bb9ea",
+    "png_sha256": "030fc80c670df3f9ba6e3b4b485c8bd6c6c36d2602471ee8829946de7360e332",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/c1/unit03_wissenschaftstheorie_exam-teacher.pdf": {
-    "pdf_sha256": "a94ac3a7a1070756c329a83255f11f5a7201d4930b92f91f3483ff8f152195ad",
-    "png_sha256": "bfc5464a6c3dbea67edeb8e562cbb95716aeb552cb34dccbf2d149dd09b75886",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "a268745ea126da6091d7eca06f5b202a6ffc4e74b50f78ca5178d94aa910d6e7",
+    "png_sha256": "cda88a9ee97685ee81923c7587bef0f2aa3895698275698964de6f376453c986",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/c1/unit04_aesthetik-und-urteil_exam.pdf": {
-    "pdf_sha256": "87577b9f5a177bc5048a6a5e6d73bbd87bab04fd23b8109a79422b5ec0da3d48",
-    "png_sha256": "9a565185c23794a2ca3a6b7c40249137e34abbeb9db9d4031096c13b53015620",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/c1/unit03_wissenschaftstheorie_exam.pdf": {
+    "pdf_sha256": "738d50efbf68cf79dec31e8edc6acfa10fc9c67b589d1288ffea2418cb3c4bde",
+    "png_sha256": "7d907ec92e995133b945aee7cdf312223d29df8edd35e43ca63487b30428faea",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/c1/unit04_aesthetik-und-urteil_exam-teacher.pdf": {
-    "pdf_sha256": "4e89e45764b28f3ce28aecc6bb7353b129009292fec136b0ccd6251781e86582",
-    "png_sha256": "8d8d7c6bf2fad0fe54415568b4704d054eace5587b27372b8a84121519835115",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "2d87db335e3906e454410b2101db44758758e6e42ed326bba817ba6ec8951569",
+    "png_sha256": "8770656145dac04c2f249e4e7822495acbd7fadd9833b2a617f0d0fe83e06041",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/c1/unit05_identitaet-und-sprache_exam.pdf": {
-    "pdf_sha256": "61e723c90f970146cc86c3bd7db3c3d7727528b50f6b80266e3329f8da6575ca",
-    "png_sha256": "1a167c4551b94178d3486762f8b262665b849acb1784068110328ad23b0b4175",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/c1/unit04_aesthetik-und-urteil_exam.pdf": {
+    "pdf_sha256": "6b25720970b42f7d92a7ff35aeb196db2c5950a8e4c57ec618dc2611e9ae118f",
+    "png_sha256": "0a807f17015214c326a6e7b94f7db8438de06639ba2317208b2a8c72c541884a",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/c1/unit05_identitaet-und-sprache_exam-teacher.pdf": {
-    "pdf_sha256": "62a7e54393d0689f4612fc65eee1ecc96428a7185922c8a766ab116bfd4d919a",
-    "png_sha256": "19e6929ad72f7f208942698e20627f8a1d56980c9e3ba334831b2e27378141ff",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "ab049eccac629ed074ca94914807be2afea71829c16d2c6dcbcf5a39bd198cd8",
+    "png_sha256": "ae83d38d51c072198847dbbecbaf84f17813fe2113b3110f9877514bbd788aa7",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/c1/unit06_postkoloniale-perspektiven_exam.pdf": {
-    "pdf_sha256": "f1739c8ebc9f13a675d88fa20474f01856a15946e5b38c8f4474ef3ea04278b6",
-    "png_sha256": "4763602facbb157e1a47d147aa4a5e5ba22c0ee298e81524c9dad12545cceccd",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/c1/unit05_identitaet-und-sprache_exam.pdf": {
+    "pdf_sha256": "daea7f8ebeacbc4e276a3ab322378523807eda1b8b8d78cbee894448b2b44bb0",
+    "png_sha256": "95464dcf486ec70542b2476ff8ac46ab13436bb23f7e7ac372eda40a3f6be421",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/c1/unit06_postkoloniale-perspektiven_exam-teacher.pdf": {
-    "pdf_sha256": "7cbbffba0a5c47fdec688210c39eb277298108c17687723ff309f39e5b47eba9",
-    "png_sha256": "6c8442ec3544efc1d9872dff65725acf0a14933f2b24501249d3dc7b7981c79f",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "427d30a454b71597089decec79a132ae2c8955798cca440fc7e0ef4eff8ad6d1",
+    "png_sha256": "c0df981042f7c8b1ad622f149c3a73425251638d2fe115529b519b8191018908",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/c1/unit07_historiografie_exam.pdf": {
-    "pdf_sha256": "7a14df846741c212c379aa5490ff63e914099731ec892a9765d8731c102c9d55",
-    "png_sha256": "a8048752abdff4ec177da70559e9661aa33f71353900e10bbfbc4f697acada0b",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/c1/unit06_postkoloniale-perspektiven_exam.pdf": {
+    "pdf_sha256": "92abe9d7e514f6322c7fb142973a9629d1b240e748f5640656a9c04cd68daca7",
+    "png_sha256": "674daad057211fe35ec3f1c9dd4136f15925bc79388b93857853ee09224befdb",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/c1/unit07_historiografie_exam-teacher.pdf": {
-    "pdf_sha256": "fc3dbb70d8946cc8e482307b6fe54e9855cc97b065368fb7e114a08916e4677f",
-    "png_sha256": "899f11c24327ffce8fe80318ee494fe76d7e2fcf036c0bc796efeb6b180b09d8",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "23c7106b0fcdcbe7f42524709ae5a22f409cd2d3833b589e6d26b47e11397333",
+    "png_sha256": "b17b47f77f783289f790e59954da4feb14d7da682097f2b86c2eecc139977473",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/c1/unit08_philosophie-fuer-informierte-laien_exam.pdf": {
-    "pdf_sha256": "b25ed3b7113d780d5ceafe4e2a93cec7a0f9d3b9daab28c0da25aa5c2d20a415",
-    "png_sha256": "2a14a13129c6ae4dd7567b21fff70640f77c66351028397665121bab12459c39",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/c1/unit07_historiografie_exam.pdf": {
+    "pdf_sha256": "5588de40a2165150cd98e276ae43533fcd3140d109cc62a83e3ea556d55ccb14",
+    "png_sha256": "8571429eb07e2ea9e984e0702d1056450aec5a43a8c86e3e94631edb79cf3d09",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/c1/unit08_philosophie-fuer-informierte-laien_exam-teacher.pdf": {
-    "pdf_sha256": "f0910df7129e3b64d9e6cf041c5399cc4e4dabde0c05beb50a467dc6cb91f503",
-    "png_sha256": "0ab9fedc62bd0b0c0b02aef24652dfddb7f62e13fa3b048d59ab626bf839c78b",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "18bfb798376eaaad49f415f9cfcffc696f49cd2da2f7573907923cd7332d4fb2",
+    "png_sha256": "bc314759a570786d61737f53d03c195df29e1f17e53a590901ca940b62810f0f",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/c1/unit09_fachsprachen-wirtschaft-medizin-recht_exam.pdf": {
-    "pdf_sha256": "a0acb7f4f4973db46eb0a21803afbb125601710b72c3dbe034c8121c92578938",
-    "png_sha256": "2130deb46aa624885e17abf8d12e2931e184aaee2ad1d2c392acfa1939f1ed32",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/c1/unit08_philosophie-fuer-informierte-laien_exam.pdf": {
+    "pdf_sha256": "3fa14a8e8182de6f53b84bcaee6edf361542c53b210e6adc2d1fa6fa69246042",
+    "png_sha256": "7cd19991e930fead1f05b4197dd74a5932e73da685f4a9ed37dbcb89ec96ded9",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/c1/unit09_fachsprachen-wirtschaft-medizin-recht_exam-teacher.pdf": {
-    "pdf_sha256": "007e31324ba5a167fdede4d84863edf65f2b17636ade3f01a036353c922d66d4",
-    "png_sha256": "8f6f2f622e813a09c33555d4f5048995c71a944ca51beaf57201729ab55d2e27",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "8feacd2a8936dd8add1f0b64de2a4ef439b19b982e087352c3a36997e97d7754",
+    "png_sha256": "262c5b7bc59e4ba722367d2ae383fead41c1f56b175dc855387f8db0d639dd8c",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/c1/unit10_stilistik-und-rhetorik_exam.pdf": {
-    "pdf_sha256": "83342c7c946827a52c7afe265859cba5856292dd6bdb4976bd5673b405e7684b",
-    "png_sha256": "265262cb0e66f853b80c2869dbe8d3de5fbc157b5f02b4c1017bc5fcdef1a264",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/c1/unit09_fachsprachen-wirtschaft-medizin-recht_exam.pdf": {
+    "pdf_sha256": "d8ddca5ddf7ae78118924fcb0bbd0fc8e0e44c4716d5e8d067ef9d55d56ef186",
+    "png_sha256": "2441735fdf10ccd7c51ca3ad77a414b119f165bf2f2fc0a7e5268bea019e629e",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/c1/unit10_stilistik-und-rhetorik_exam-teacher.pdf": {
-    "pdf_sha256": "81526e9e57e1e513135ee325f0d2ff8b8a1a6b69a8fa101ef99d36c979761850",
-    "png_sha256": "572108dd0194e6ebd8b25d2b5827a6660ab20f6652c51cd97bfc1f0578e9b015",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "4bc0e31b49042dfce922e896dbb8784c20c46c348187cab74be71dc3c75e451d",
+    "png_sha256": "53e88ef7764804af8a5ee6b3fa23f3ffd9511b72828a9d4939dedd056163f840",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/c1/unit11_literarische-moderne_exam.pdf": {
-    "pdf_sha256": "eb10113b78be9744355b97b4b79cfc913c6de6fe1e0569e0105d4f6761a70981",
-    "png_sha256": "8cf9da8039b3306c57c292cb00084a1319df085bfb3ede398e26214c0bcc3c95",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/c1/unit10_stilistik-und-rhetorik_exam.pdf": {
+    "pdf_sha256": "de7e399d6889377198bfbc4bebb6d49ea00041ed1c1e82d5e22f9925df1036cd",
+    "png_sha256": "f7d2f0bf328e31043e8387bfc8876ac4b0c395551aef76b277564ac1ea851ead",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/c1/unit11_literarische-moderne_exam-teacher.pdf": {
-    "pdf_sha256": "52896da1d56405476b23c579d0bbe627f328e8c713be2db43ce4f1669ce8d2d1",
-    "png_sha256": "03a5b2d2b5eda1f24c69856d934dfa340f7ca86a78a8334ff90ff05b7188b3d3",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "de87994d5b7944dcd15331ea7fafe3157568755504f81155bb982a4121edefb3",
+    "png_sha256": "03813a08d7f753c7e568064b14a556305496a9d2ba982b7c4c51136d252f9410",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/downloads/c1/unit12_gegenwartsliteratur_exam.pdf": {
-    "pdf_sha256": "61883013504da01e65ab46fed119224fda6b9fbeaa1090bcfb920bf7e06a4b26",
-    "png_sha256": "ae080f60d9a6a9950e5046980fb8153d535bb75d98bcd2f3b013bba8066204f0",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/c1/unit11_literarische-moderne_exam.pdf": {
+    "pdf_sha256": "03a9e3ddf501aa1db4324a26ea1729ae0874703ccfee306dcc1edbae25a91cf7",
+    "png_sha256": "dbce51bbdf4be47b6fbe89a19d05f152f148ab9b176301d614c429c040b0af16",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/downloads/c1/unit12_gegenwartsliteratur_exam-teacher.pdf": {
-    "pdf_sha256": "942d263937b80122ae6cbe50a424bb15cee96737ac656a91eba028feeb4f4d2c",
-    "png_sha256": "be69c1432c99d779312cfad788f2c18c4ed3b12b4defbde477b105d202749f32",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "a75621fb2b95f19b6652ac1fc00e0b865ea18ae8257efea5246032987015a649",
+    "png_sha256": "922708e990519363a64ed9b61f55b64623945973ecdfce09df4932df1a192a9e",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/materials/presentations/unit01_begruessung-und-name.pdf": {
-    "pdf_sha256": "56adefd2eecedcf9c5faaed0be2e91fd6d0b4d8dc83afc4579c7f6ceb7f36f98",
-    "png_sha256": "a42cc819629c8152e87ecffa7288c4db43bc09cb5e6db127929f1adb0558e230",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit01_begruessung-und-name.pdf": {
-    "pdf_sha256": "0080217327976c9376344b9b3da87bb7914ea90e5ff754eed1e98dcb60456491",
-    "png_sha256": "2109a35645342ba65b65933e7160cfd413937615f8a0bf9ea3a494ca4595bf57",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit01_begruessung-und-name-teacher.pdf": {
-    "pdf_sha256": "2e5e1172e8858337e0a3f52412f73c3a18093319b4dcf8187c5a0e36473159d6",
-    "png_sha256": "80393a832a220bd8817d25727d5118be4d0751c57622f5bcce0442e19ed993e6",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit02_meine-familie.pdf": {
-    "pdf_sha256": "34e9ecd6b1bd73d108c7ab2e33f3bd12964801720029535fde86ac7e2b53daa3",
-    "png_sha256": "07f090b67df2688483acb542d8d3b5ed61cf346463bc1a741daab512e26694d5",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit02_meine-familie.pdf": {
-    "pdf_sha256": "c67086aec65f9226e16c757c9f676dac55513e0ffe805e6faf096b52666e9b0a",
-    "png_sha256": "b7ef57453753fd4e156deeadfbd5bad9f17c79b747c31c525876b4dbe2fabe8d",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit02_meine-familie-teacher.pdf": {
-    "pdf_sha256": "13ee10108ccc2a8020e71050378bcadf86422a9f2bec049ed71da1611d643a00",
-    "png_sha256": "3544349cd33bfaa5b35382b83a9feafc96bf8d71ec4c7e290fd249f53233ca46",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit03_woher-kommst-du.pdf": {
-    "pdf_sha256": "2e6a5f717dc991acf0ce85cf39e17e88a170bc82715d736fbd72e6b1d9a8f69f",
-    "png_sha256": "715a40d0c33b7bdec1d44a920f37518da611909453311b57ab83efb771b9e218",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit03_woher-kommst-du.pdf": {
-    "pdf_sha256": "692a08b6d653cc1056211c11ee2265c5a5d8abb2c171c601bed0c99f6977f819",
-    "png_sha256": "4fdc244a0121909722e8da24fb8b81b30282fd45c3b72ab5a6d35a29c79d00d2",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit03_woher-kommst-du-teacher.pdf": {
-    "pdf_sha256": "dea1869c298d00063ff060659c8a45f65747ba5fd50fc894dfcb0f4102a928db",
-    "png_sha256": "62b4873c2f104d87d41dfe46547c83ffba5a3ea01149f22e20038a7c120bd1e6",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit04_meine-wohnung.pdf": {
-    "pdf_sha256": "f3dcca8e4029d5ece0d1c5e115448035c3a49c41f97e72b7a0aa158539965da0",
-    "png_sha256": "7fa0cab07396fce80335665737b4a6d41b4f5a1bc1034890cbd1d58b154a8b80",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit04_meine-wohnung.pdf": {
-    "pdf_sha256": "ef4c0c7cde11592ee69da9224cd9edab0f8c6574fdd2270ebb1188cfc0dcfc7a",
-    "png_sha256": "adb76a2155abdafdeb521df279fbd219e9a050d6de7d7edf17e1692cae143e00",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit04_meine-wohnung-teacher.pdf": {
-    "pdf_sha256": "453e6b8bc10cd1d6f9da66691aae23ed685d6735e05f8bf0aa16870ba7800603",
-    "png_sha256": "2e4f6371b7c06623787b908ab8da610279d361d6c5d2d5b0a38d0abd5b3b8df8",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit05_essen-und-trinken.pdf": {
-    "pdf_sha256": "1328d95614c2edc80afdf158ba3ee592f4ba45f79c8da1492ef9232307e91937",
-    "png_sha256": "ce1141c982e9c9a783cf021db3a8a937dff86ff75ddd9c0e658afb79ffb7f173",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit05_essen-und-trinken.pdf": {
-    "pdf_sha256": "eafa1d7db4d6cfbe238400ca72baff8748b032681595d8a89afde264a3d9b8e1",
-    "png_sha256": "8f512fc88547105333625ca6a7b16e05d07b035f2113c1a94f02c218ad319ba0",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit05_essen-und-trinken-teacher.pdf": {
-    "pdf_sha256": "0a8a67f9ef7e14233a7a5c8d5202ae22e76461ea4598736c28a8dc0f143b0e2b",
-    "png_sha256": "9054a8215884c7e83d9cc98ef3196863a7399d8386c4aab2264ebf7b381da77b",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit06_einkaufen-und-preise.pdf": {
-    "pdf_sha256": "ae45914de88b1df0f710c35b848dcd0af7b38bb0f91f50a63853b8d8edc59f8d",
-    "png_sha256": "97b4975812a073220bdd122bce912fe941d7ec4301bee5cbfb85a053cd53330e",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit06_einkaufen-und-preise.pdf": {
-    "pdf_sha256": "f4c1102ae19263b932dcf763e7503d54ea41b2126747867d2ed25d210fe59cf5",
-    "png_sha256": "d0003c92e4bfdcc5693aa931c487004289503ebbd0755f7bfea3beef5e1c4f74",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit06_einkaufen-und-preise-teacher.pdf": {
-    "pdf_sha256": "9172b4fcdbaf1fe98c826328ed5fc259f80ef1bdb57227a9af56c4f21b390161",
-    "png_sha256": "62d5dab1ec768046e17a0a4fdf899204fd7c7e78261f59cc75cad25a7a36cbeb",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit07_uhrzeit-und-wochenplan.pdf": {
-    "pdf_sha256": "86177766a7fff81f94104fe7faa59194c1f69c023706f21a9fb9eb2c958ab108",
-    "png_sha256": "30577329c9d2d7c736883f2cfe227de8b8a40b1674cc194a37471c2a52c9e132",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit07_uhrzeit-und-wochenplan.pdf": {
-    "pdf_sha256": "3a54b4ac9525144e0a21e6395b48704a148ae42f54fab4c66b99a33b28a0c3dd",
-    "png_sha256": "da71cb1164ba42e3391f11f682eb9ad7a83b236a4b338235cca6b48f8c790faf",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit07_uhrzeit-und-wochenplan-teacher.pdf": {
-    "pdf_sha256": "d47d290a812ffd4bf3e22d5d40388af5b59ed35e43ed95a3dea7094137bf75d9",
-    "png_sha256": "924c75f83f7c79c2582b94c94a5eca38a6ddf9dc9818f48a7c870ae7fae4d7ee",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit08_wetter-und-jahreszeiten.pdf": {
-    "pdf_sha256": "e65a9d3258dbd89fe73bcb28ff70831dced0cfdb0c0322cd5e35d8af2835d1cc",
-    "png_sha256": "95f23384a9127d3e9ab19044c8e78d6415ca7aaac2b919e548cb79bf74bd1796",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit08_wetter-und-jahreszeiten.pdf": {
-    "pdf_sha256": "c30bb78a38a34194d98bedf9f81ce2c93b5feb39ce2082c58b5b73224893b3b5",
-    "png_sha256": "1e0159b55b70577b7e92534ba57023d8a285e26e49d03d8da0171f434e440430",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit08_wetter-und-jahreszeiten-teacher.pdf": {
-    "pdf_sha256": "8bddeacc9cdd21ff24446b8227260e28cf83d7d019955305582b72f7a7640679",
-    "png_sha256": "017d60cd27ce31c1e6b7d32c05c58f9efc30f4b8ab744371cfdbf83423ed2fb7",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit09_koerper-und-gesundheit.pdf": {
-    "pdf_sha256": "4474bddf324cee6735508623096a40a7401271928bcbbfa21819c7411bdc6e38",
-    "png_sha256": "8ef542d801e41763dc72548cf2f34c1ca0738e0507f0144f6dc3f7a87e1205d1",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit09_koerper-und-gesundheit.pdf": {
-    "pdf_sha256": "2628ee21aab0637787b2a4616e7f3ec1cd0d412d3061cbed2894405742321a21",
-    "png_sha256": "e5031a67a5a9bccadf1db74cbcd0db8cc9fddb8296dc921088c7e823d7034072",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit09_koerper-und-gesundheit-teacher.pdf": {
-    "pdf_sha256": "11714d1a2b18cfd2baea3b66b79248e99769c78357cebf64c57e29d90982c251",
-    "png_sha256": "c2f1452c95a880e87b11e08ddadf624c0802c1207a914cf026073a49a95f7a58",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit10_mein-beruf.pdf": {
-    "pdf_sha256": "c8177b06dcc9cce1bfc091a7ed85bc08429e7950fcbebca6415b5277183ddb1f",
-    "png_sha256": "3026b2f20df7852a2e455b9add0099b1d345daba55e70674846b2f9bde010ffb",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit10_mein-beruf.pdf": {
-    "pdf_sha256": "52d1b8c8e368992a0d30f2f544d4ec74ea980313296bfbd7b0f09cde273c9fbd",
-    "png_sha256": "c1ef983edd4828c4da3763303da4122cd42f9f921f7f4fb6d2652bbdbda9054d",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit10_mein-beruf-teacher.pdf": {
-    "pdf_sha256": "4dc99e275e2243ffae251eef32a7c1fb1f982151d540ef295448bcad9d677474",
-    "png_sha256": "a638853afadf7265193b83e5b3cd9497a76faee699f0a4e81114584fa97fc9ad",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit11_meine-freizeit.pdf": {
-    "pdf_sha256": "0335d08acb2f91b92fba250b9604e730135730f67d41ae5da5d2df3069389407",
-    "png_sha256": "e0b29b4798714ac8f64bb15639ddfb2b4e732c93d2a38aa732a82c7aaac4a76b",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit11_meine-freizeit.pdf": {
-    "pdf_sha256": "7e4ce59e9615cc920008f90b271eacc606696419fbde762dadbd51cc497b0f16",
-    "png_sha256": "366c67e49f96394ff7f8fd81894712378629ebd8855966f7e2d991b525168ebc",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit11_meine-freizeit-teacher.pdf": {
-    "pdf_sha256": "d9a30de42c49c23c0a34b0c11ddbe55e157044b9d249a4baf5e936cfdcc465eb",
-    "png_sha256": "1fa30b83da882be0d63488539d9497aea55cef39b6b118b861ddab233fb6a2d9",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit12_reisen-und-unterwegs.pdf": {
-    "pdf_sha256": "a2fd04389a97b784aff862628fadb29de2a1f4695feef066a4f574e6cfb85ab1",
-    "png_sha256": "de7b44908964aeaaf6cf8046838dcad2cdf2a33dd238a862614853bfa0dc1d95",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit12_reisen-und-unterwegs.pdf": {
-    "pdf_sha256": "f32a5d0409bebd06e0211b8e429f195db4919a542bddb0783d6be535e311dffe",
-    "png_sha256": "f7b1b4d2d71a7fb93a9dbe61df1c3bdf29e5029fbfd1e069e2aa36ae6d3ceffa",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit12_reisen-und-unterwegs-teacher.pdf": {
-    "pdf_sha256": "b44022a187436fd1021d0aae2ed02bfbce81aa3c05a6e928ef4293dee669bb5f",
-    "png_sha256": "f9fa80f66726bf53501b42996df379015b5de35de91f8fa5cbfbc81a46329bc7",
-    "width": 1000,
-    "standard": "1000px"
+  "static/downloads/c1/unit12_gegenwartsliteratur_exam.pdf": {
+    "pdf_sha256": "361d0d22c31711bfd61e75affa720d12e3dc515cdb7842fd89c658b854a630fd",
+    "png_sha256": "4240dacdc0af615053bf8e9511ddaea4c1666ea772f7300672e010eebfec862a",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/materials/presentations/unit01_arbeitssuche-und-stellenanzeige.pdf": {
-    "pdf_sha256": "ff5183d7b76af3088c4e6a5df85a64fc0cb87342d88c296901a035ba3fa0e3e0",
-    "png_sha256": "918cc06d039c21c025c3f6e58f8451bae0e1f6ea03e3a4412222ca4f57d25507",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit01_arbeitssuche-und-stellenanzeige.pdf": {
-    "pdf_sha256": "808e10d0d358020b085ab7a5261fdc85895d31148249aa48232325a084683fbd",
-    "png_sha256": "4849bcfe80665e7717503e9eaab8b2a3c0924d911490c52cc26ae80e2abb9e14",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit01_arbeitssuche-und-stellenanzeige-teacher.pdf": {
-    "pdf_sha256": "801e492e360dd3ae5343196e88e364bdce5a8c4643ca52567d8183455b8394a8",
-    "png_sha256": "a97d98a2e3d3b678137aa7317bdc65cecb3c0155b39aab540377da926084b035",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit02_wohnung-mieten.pdf": {
-    "pdf_sha256": "ad469c9e4c82535b12c6cf4a8b37b214251356d009ba433c38ce6b193da799c3",
-    "png_sha256": "1a4c0a6962c7bd4793e36b3ffb05782e4694c62bec8bb776b892bf965619c1cc",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit02_wohnung-mieten.pdf": {
-    "pdf_sha256": "ff44cac0fdb184210605fa22e77204a356dc0958b739505899ad6e3f682fcd77",
-    "png_sha256": "4a3ab48490e9d1ddc84c53958e0fa3f120a853bceae3148148619f0e9ba99fdb",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit02_wohnung-mieten-teacher.pdf": {
-    "pdf_sha256": "5a1c9d427acc8427e4a181154916bec4b181eed5f3c11994f6c0922b9398ddc1",
-    "png_sha256": "526b7270fb63d0b80a8eaba1804ef4813f6b23aa4909d45d009db6cb078644f0",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit03_beim-arzt.pdf": {
-    "pdf_sha256": "b91c4a425be6d819a29cc1a754b1c8e998d77c64813be39a4860328639ee9ac1",
-    "png_sha256": "ae2967158f9093beffa6e4608335a2cdf74d35a77be2fb42d3ec44cf2dc4c10b",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit03_beim-arzt.pdf": {
-    "pdf_sha256": "bba78f68cd1309e06d2fd227ed898b81c1f68ad0a00ab6ab54c30440b5b4a78f",
-    "png_sha256": "6861cc16aad661a97fecb3c45360895788c7d13d1482f34513b5f0ef77791e47",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit03_beim-arzt-teacher.pdf": {
-    "pdf_sha256": "54da2b6b10889bfc5645520f4489f197bece86136b49fb5393771f101b70bb2e",
-    "png_sha256": "d0bb1df437b5ee48d50c0b00158d9978d939068f970627cc738c6376a2a9e160",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit04_im-amt.pdf": {
-    "pdf_sha256": "7eaedb384ef528deef69be9115d13719cb9b75fa89a5e764295f330664c6eee9",
-    "png_sha256": "3d10de0bcecd136ba35fc8d1134c7879c411e58763de8ce6e548a940ccd7a926",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit04_im-amt.pdf": {
-    "pdf_sha256": "673e5dbeb3da2d7fb72cac3e725be168bb45bd5b4a55851b888e95e0c403da9c",
-    "png_sha256": "0f0327879efdf1396b13b90f36ddb305bc2136a0a0b2d205e2e8fc38a9ddef2f",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit04_im-amt-teacher.pdf": {
-    "pdf_sha256": "af049ea9f936a3ba22ab3e9317ac03be829076ab2d29432b62c6a77ced9afbc3",
-    "png_sha256": "3e4dd1cfab8478edf9ed02d4627f225a1f99444069526b8f16b64a62eec8d312",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit05_reiseplanung.pdf": {
-    "pdf_sha256": "d8fa3136a48b3bf87b872f6c9520834b5940c0169b4997343cc7123caf5e1fc4",
-    "png_sha256": "967a3badfc5cbdf7c7bfd2d71446da6847a4f2030182c4f3e56c8c140d20cf74",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit05_reiseplanung.pdf": {
-    "pdf_sha256": "1f1b18d6aec9d3bd6026861fd5eb8042caa91ad5361a573514d8c322863ce05a",
-    "png_sha256": "a3446d0e51d7157e49ea285a7ac4bc44d52850aa575397fac5c44839ca4ae7b7",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit05_reiseplanung-teacher.pdf": {
-    "pdf_sha256": "d8fbe3046bf7584ae7720f2a6dde3703399073c1728a2b0dee1d73f0dc89ee48",
-    "png_sha256": "f4ee79a6f1d9705227935d16130fff45e598c09b545b6371cfbf8522ff701589",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit06_hobbys-und-vereine.pdf": {
-    "pdf_sha256": "a92687020a99561f64cc4b8719e04511c271dd733d892c35caa573bd1f891b19",
-    "png_sha256": "d8184ba47e8b2980d70a722481586c4bc63280cf960ef80b6daf916fc15ad861",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit06_hobbys-und-vereine.pdf": {
-    "pdf_sha256": "99f25144035330713f4371b09f91fcd0bfbbb73f618540d236faa4095a18a117",
-    "png_sha256": "7cac416a31002d9e4d864b0bf3365e6676b8e3a493cdcd6105b24a6c6884b665",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit06_hobbys-und-vereine-teacher.pdf": {
-    "pdf_sha256": "a9ea10e4d7ff686513b8e17cf04d40ad42409116a3193309850e2d77e8fa10c7",
-    "png_sha256": "3a30e2eb15700e542a913566dce8426d72b472a04842dc311c9f62c98a80aee6",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit07_feste-und-traditionen.pdf": {
-    "pdf_sha256": "66eba669fd874ccdcf591a2c71a6013fa11ec4a11d3985a4438858e6fd01731a",
-    "png_sha256": "ca93dd1fe04baa5ed09c230b0b89554185d529f3c7e8be55f5758fc116b76774",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit07_feste-und-traditionen.pdf": {
-    "pdf_sha256": "9188e840ccd1300c3a5f8cf8f708bda4e8f23f2562c377aa26761710d9511b32",
-    "png_sha256": "443bcbee6a8673239487d057b35ecf8193d491aa6fce59c7b0fb7f7bd8a3de7b",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit07_feste-und-traditionen-teacher.pdf": {
-    "pdf_sha256": "2fb4283ab99f8377d2035671765ec10997275d32d1819d9e2e9a07be98167fdd",
-    "png_sha256": "a51737286791c42a80ad148d39dc6cfb2afe590764df5fdc7c6ac583350de542",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit08_gestern-und-vergangenheit.pdf": {
-    "pdf_sha256": "d7457ea01f98e09018fc16c5c2a5cf86620c7c5587a8c25ec942d4b63b81c04c",
-    "png_sha256": "1c8c1f1b1520e25562bec14bcf6263e793f86880bb3a202d1e1e6d518358af68",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit08_gestern-und-vergangenheit.pdf": {
-    "pdf_sha256": "858d0ca4e61ebf6669d82c22aff406908295837e1ebf90844e65e248070da141",
-    "png_sha256": "3ebd8954eba2bc283a0109b52198f343864de9a95d5a533d123faa016c5c188c",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit08_gestern-und-vergangenheit-teacher.pdf": {
-    "pdf_sha256": "3990b014b5be715c80419c1b445852e3d203c7bd3e93617b963c02105141b2e7",
-    "png_sha256": "958fa21a8fea284170a695282742b88dacbba59c5cdc02de082b8cc8877b7d63",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit09_plaene-und-zukunft.pdf": {
-    "pdf_sha256": "5a3f75b054f3b92e75ea7df8d7138464971e618fc9f95d71275f197985cb7bc5",
-    "png_sha256": "068c642d6c7603d5ae3b095ddd665712b0e4cc973711e30a79f43a7ffb626b77",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit09_plaene-und-zukunft.pdf": {
-    "pdf_sha256": "8fa0c0def54db55c453e7bd12512b5d5eba6a9a74cdfc7baf9005fd9532dabb3",
-    "png_sha256": "e13cf0c9a9ff21892ef2d9ec69c563ecfe99ef7125eae82cab9748d61cd4dfbd",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit09_plaene-und-zukunft-teacher.pdf": {
-    "pdf_sha256": "6b9786471ed8b47654d82cb2da933c59bb8ba3f4324f14c1b47999e88f741379",
-    "png_sha256": "d9684b855d734c0a96368be7fa01b49d483046ba9230a2fe4868415bf4b3467e",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit10_medien-im-alltag.pdf": {
-    "pdf_sha256": "2cc4e8152e3e106a287913ee6bf30055b9b4adf4e64893d4643353ef6ddc8194",
-    "png_sha256": "0b03ce32832217cec7e55114114328cba9644eef994138d3507fbe53e7901509",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit10_medien-im-alltag.pdf": {
-    "pdf_sha256": "ded0b14b9585687316d831607e9a2a8e0289f834059149fd321364ea61532b8c",
-    "png_sha256": "97cfa921f746cfeb963c8df8a7118262d19e5477a6cf9c7293c52df0682249af",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit10_medien-im-alltag-teacher.pdf": {
-    "pdf_sha256": "fdfa57452bf80f3a2081b0173222c5ce132108aa0bf71ad1fe76f5c027b5f375",
-    "png_sha256": "79f07dda6253ff74687c88efe2bcc4670caadc487be2fe8d20184f75353da4cc",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit11_umwelt-und-alltag.pdf": {
-    "pdf_sha256": "d5d6d9f94f6512409081b7641c739a3274a0cd38f2dff0169f932fa44bf40fb4",
-    "png_sha256": "6a5f6c6e24370549df49f6e5a08d692cbf9e29c826d3347a6ac2335f07731ad8",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit11_umwelt-und-alltag.pdf": {
-    "pdf_sha256": "72b1fae7ebf703d8b948f4b981d74208df1ebb31891b2938fd95e2096d9f34b4",
-    "png_sha256": "b3de69da61cb844c393aa5963bda6fb2cf20aff152eede5557a34d7604b4b851",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit11_umwelt-und-alltag-teacher.pdf": {
-    "pdf_sha256": "073b20a8466f212512d07e40c3d95bfae7bb6ed5ad75c783fd292a7e9c916db7",
-    "png_sha256": "d207e78d73f69fe75bad6e1662d43e8fa4b7994b187c1b340ecd48db2c9705a9",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit12_freundschaft-und-familiengeschichte.pdf": {
-    "pdf_sha256": "7df45a8db6704a7a92809df44a61c3cecae47d517b03a01a6614179635711e46",
-    "png_sha256": "08baed80462e03bb7d0f89f8f99654ace8c030069e1c6eebc7a28e331536431d",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit12_freundschaft-und-familiengeschichte.pdf": {
-    "pdf_sha256": "e880f8cec7d7edf34facc717bd8f6edd6a934e5ac37f6258a725148bf4beb336",
-    "png_sha256": "3161429dfb51a65046e03bac14b0ec4179b0766f12e4164420734f9af0cf0c52",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit12_freundschaft-und-familiengeschichte-teacher.pdf": {
-    "pdf_sha256": "44898af395409b8f3733347ef69f2a80332f9ec8b9ea23de2e7e1fa40243b1fb",
-    "png_sha256": "4e9cf9d263f09e171d87799bb7b21b60a717a5c543a5257cda9dc99cbb5c605b",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit01_neuanfang-in-basel.pdf": {
-    "pdf_sha256": "a84006022c9014c6d7add4ca7f579eb9f9f337455dc1c9e8c39bbfe3451901f6",
-    "png_sha256": "04a73da62fb8ea47374d645e670eee7287eef1cf6e587936cf04d5dacf251a81",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit01_neuanfang-in-basel.pdf": {
-    "pdf_sha256": "6d6a6256ab99062bed034aca2efce36cc85a4c2ab63b32583608684ea2104a8f",
-    "png_sha256": "94355b9721dc44f4ea3d0216f47bab163531c3069d690de5e59a82a7deaddfbe",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit01_neuanfang-in-basel-teacher.pdf": {
-    "pdf_sha256": "446719507f291970812ea7b6903c3a21b5e134f2cebec49f6be7584a310306b3",
-    "png_sha256": "bf2d50291e54d544ad2c5f3150ebf7c5ceede61e941ed141f450b28f11463bdd",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit02_der-bewerbungsweg.pdf": {
-    "pdf_sha256": "9796e31779b0f88860510aea5fe3f04d1a9d29b32d1ae00d25d43f3d7bcfebd6",
-    "png_sha256": "0ab6377d52ef88fa2182150c7d03cf3a7a22a33595cbeddf7fe41f5224cfca4c",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit02_der-bewerbungsweg.pdf": {
-    "pdf_sha256": "eb8e0bc2eef91f5bbe08defde74d90d8e7dc6726064b5dcc2400f54f8ffecec1",
-    "png_sha256": "f5340403e8e37af183e4d4dda16fa28ca66bb672704875866c8f93d261adc99c",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit02_der-bewerbungsweg-teacher.pdf": {
-    "pdf_sha256": "9b322de546d5967c8ac3e59d2c7fce09cbb74bcd5bc8625c714fb6b7565c67bc",
-    "png_sha256": "7dc547ee83a5ef1e3f4efed82a8d119a62dee38192bf8c778f5eac347a8c64c9",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit03_weiterbildung-und-studium.pdf": {
-    "pdf_sha256": "4a690eba479f87c3c070684f83a2292cfcd4599114c3b46fbd3a824acedf4398",
-    "png_sha256": "f0c27f83c28dfcd47ff2ecbf7dbbc290a005822ddb1e6975bd84baddae94b2a7",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit03_weiterbildung-und-studium.pdf": {
-    "pdf_sha256": "d041bf83699db69e44ba3bb52b7f276ee3725e25f3fd57f36c9e67c595a82231",
-    "png_sha256": "b500268f8f56a208461b34ff08f2c3ba34a4a7220235a8859b037e1b1d4c3588",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit03_weiterbildung-und-studium-teacher.pdf": {
-    "pdf_sha256": "c9bfd0b481e345098107f4c264eee602e853e41beee6353dc0d796be7bdd61ac",
-    "png_sha256": "4f3f0c35d6bc891897c3cb8abf45e89fe2c52192ca7499d8c889dfd467f692e1",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit04_gesundheitssystem-dach.pdf": {
-    "pdf_sha256": "a987488572019f86d13c73affab393c6def330cfc35a51236658a6dd0a15a385",
-    "png_sha256": "bdc35b1855ceffa4b88be1e0a8c5c6f3c4152657e7f01e0155a602a795617891",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit04_gesundheitssystem-dach.pdf": {
-    "pdf_sha256": "e992201bec5782e1db47199dce4ffdbc5343023647f6cdf8367156c516a0e496",
-    "png_sha256": "70f9966a63ae600659fcd17ec30f478395e90ff4c441382c6da54b2f3ece6993",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit04_gesundheitssystem-dach-teacher.pdf": {
-    "pdf_sha256": "02b5163f9fb340e6dfbd0e0b3b585a6323b65c4f76d18282fd1ae97218cd712a",
-    "png_sha256": "d160566c66789124125a9bd404caaa5a4814e6d0bc473ce45ad7b5525852f7a9",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit05_digitale-kommunikation.pdf": {
-    "pdf_sha256": "08e0d2861e1cec48cad22a2ffe1a5015f3274e35f394e0c37019399f51110638",
-    "png_sha256": "52fc5badad5bbe645fa29ae67d0f1923815213b787614e34819719727afa7048",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit05_digitale-kommunikation.pdf": {
-    "pdf_sha256": "bced8db39fe9337977000dc06a74ad8ae221bda92d24c26f38c3c7e3b80de7fd",
-    "png_sha256": "c405ca14b86b28f84698914fdc565cba804b7403c34eb77921e52b16fbb272aa",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit05_digitale-kommunikation-teacher.pdf": {
-    "pdf_sha256": "757c1921325d5dde3dfd7e75b779a1885789d52511ac0c96d84cf20455c3d0a1",
-    "png_sha256": "2d8bf8f5b5bc64b13cb5753de237248742a3859e5be746cdc40b35f453819938",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit06_umwelt-und-mobilitaet.pdf": {
-    "pdf_sha256": "aa9da7afcbbeab172f27bdf9fcdf4f09eb842e5875b4383217bc95d4d0bb1879",
-    "png_sha256": "036b3bc2d92b0bbf5a2b29bff5348c9623bb9d16f6e02b1d620267b0a98d1a4d",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit06_umwelt-und-mobilitaet.pdf": {
-    "pdf_sha256": "d9adc63cf1493827a3e975b37d60af07b52fc82a981ea23d2218629983f13db3",
-    "png_sha256": "2cd5e2678683e3be3b88f3181126b5303d76826f3a49801131a25237968f75c0",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit06_umwelt-und-mobilitaet-teacher.pdf": {
-    "pdf_sha256": "5b4e0cffbbffb68b5773cc488096fd06e324d3a37f98012ae094afa5f09a2c05",
-    "png_sha256": "865990f6f9ab413a3220222648685dc674b1fb89c1650a4d547cf72f579cbc0b",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit07_interkulturelle-begegnung.pdf": {
-    "pdf_sha256": "a147d8fc88018d4f8d7660dad33803a0b974f1c018cba046ceffba2a34ebeb06",
-    "png_sha256": "dd4c79682a85c06b192e722dc0c37993f95bc8afe26915c16f1872608c849cf1",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit07_interkulturelle-begegnung.pdf": {
-    "pdf_sha256": "4e4c763bf4fe69132bff550ba54a16a6ecbe3af79959a253da30dc4ced2993a6",
-    "png_sha256": "9ec1eaeb632bf67aa4e24434a10dc84023f8a464f67266a8046911d2f1e4f3bc",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit07_interkulturelle-begegnung-teacher.pdf": {
-    "pdf_sha256": "34e284deb17b7b8cf5ca84d31d32985b0b620c8beecfa86ad4071b0c6b438f9a",
-    "png_sha256": "ae55d47e91958330222aae9065ad2720a6ac7419ccb1e4f7296fef86ebfaed8b",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit08_stadt-und-land.pdf": {
-    "pdf_sha256": "670a1a49d51b799f08056a9025087c3284b8e2c099209f156b02dc0bbeb769fe",
-    "png_sha256": "dca8a0f1e58b2210129fef78e939e6788a8b194cd0fb3e6ab2ee5ed83d135945",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit08_stadt-und-land.pdf": {
-    "pdf_sha256": "0f3d2de880bd85248e735f7169f7e36179cfbbd585ce003debfd6146247c86a1",
-    "png_sha256": "667fb381f16e8e03f4a38bbf44af49730595a7281294fef72fd0e6df5d8d7083",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit08_stadt-und-land-teacher.pdf": {
-    "pdf_sha256": "9c3fe6975e8f1b9ed8ae95eb1278953296de87093cff77eb1916f1752d035f8e",
-    "png_sha256": "8f2803e0f52c18342f656ec2894f94949b64653d35804b5ca763bfc49d399736",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit09_konsum-und-verbraucherschutz.pdf": {
-    "pdf_sha256": "a8cf03d144e11dd37617641e1391c4e0f03f25c2abadb530d4048868bffc1cda",
-    "png_sha256": "58ca0ef66d95408b2a2861f03e5c8341e6bdb3f48a1370a338d42770dfddb9b2",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit09_konsum-und-verbraucherschutz.pdf": {
-    "pdf_sha256": "f5f4f930e5232c9f7707c143a139d774ee460337cca377489a28ba4670fac7c2",
-    "png_sha256": "dbf8991c716edb98706dedbf35fabd774b38cda15a83a7a459cc62ab438c7128",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit09_konsum-und-verbraucherschutz-teacher.pdf": {
-    "pdf_sha256": "f620249b4cb15ce7807329bf939c07e23f891cf906ebd360dc88199a2b088d54",
-    "png_sha256": "5d7182a8429f3673a26771e36c4f9932c7223f2aca64ccd51d246b5f23f3cf5b",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit10_politik-und-teilhabe.pdf": {
-    "pdf_sha256": "6da2f35428a27ec0c5e175335c2bcd92f87fd88902b5797a693b1c6a990900a0",
-    "png_sha256": "d4646d3310a9e6912fac097377f76e250c33f5113045274388e61dd29a56f84a",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit10_politik-und-teilhabe.pdf": {
-    "pdf_sha256": "7637d6406786976e6fe1a8a4fb5aed159a4543e3df3046381854e0827c0c13f9",
-    "png_sha256": "67bc7a149d5576a32e212b3958f3ea093913986ecd6897f7ad233db9919bb6f5",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit10_politik-und-teilhabe-teacher.pdf": {
-    "pdf_sha256": "666f23d93cca991db187401d678ae324dcc378671d08dcddaa165c3331e7f560",
-    "png_sha256": "c56729959718e41746309b1471d1c385738a1b514f65fffc7933863464ca9c06",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit11_persoenliche-beziehungen.pdf": {
-    "pdf_sha256": "2d24f35a5f4c3aa2546485923440303344288f7ca1d3f6d96502361c50a88759",
-    "png_sha256": "e097e56b2ec28219d71ae89dad19aa74eeafdff7513d0c3aa62a9a8dc4443a67",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit11_persoenliche-beziehungen.pdf": {
-    "pdf_sha256": "59a382797ee6810069dd74ef61593a9e6c456762fc0bf2d497681a857a485ff2",
-    "png_sha256": "ad82e365bbb1d220365fdd1b8b689687349ad2666a23b894e1341cdef0f3d834",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit11_persoenliche-beziehungen-teacher.pdf": {
-    "pdf_sha256": "83cfb54d4c32fa95e0892ba6cb4fc79743e0b0a97cc2661f821df4b4fce9c115",
-    "png_sha256": "f2402ea220be3a5758afad3550212aecf902516ccfe0eef4af4944e4122d8b23",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit12_zukunftsvisionen.pdf": {
-    "pdf_sha256": "da4686bf57569aa09f72319158546ee82e1cd9c3c88212a4f717882ed98329e4",
-    "png_sha256": "8f40202cc81e508206031e0b3de9ddb6a32713d602eb0de0d786d2878e98a993",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit12_zukunftsvisionen.pdf": {
-    "pdf_sha256": "2b008a956a6f7302d76081de782e1b0ff28ad8c03cdbd5999ba44c95d95c942a",
-    "png_sha256": "44953ff9d33807a9a491a5090f6ded4324ee9909aea116df34fa602f91d78500",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit12_zukunftsvisionen-teacher.pdf": {
-    "pdf_sha256": "1461661d195b24aef6dae713195cd814c3b5ca54877f5c69a46ffff8d4c94d22",
-    "png_sha256": "7af97973ac6af4ac67d73b8f95400d6e158985513da21a1619e553f7cfd2a273",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit01_medienlandschaft-heute.pdf": {
-    "pdf_sha256": "8bf220a1631d05978950fd01c3e2ca97017d2c6eae78c5d86411f286fd98c07d",
-    "png_sha256": "e5695a7f4f60860c3c1fa180ca08eb69549273396d629b6a9ade39d2e4071c29",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit01_medienlandschaft-heute.pdf": {
-    "pdf_sha256": "54b434091df9262b15535b88d278173f0a8b4b42ba06fb1cc95344e5f6db64c1",
-    "png_sha256": "b746f0526891440e8f6362961287c3a9a314c0599fd8d25ab5658a9c43854f11",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit01_medienlandschaft-heute-teacher.pdf": {
-    "pdf_sha256": "94b624927773185ffa04a7337405cd5d983d65e27f7d80da7db5669becb5923e",
-    "png_sha256": "061fbd2f953dad52c9e9e8637951ac352d78956e03472e89dfbcf994b209ca2e",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit02_wissenschaft-kommunizieren.pdf": {
-    "pdf_sha256": "936050d2fc228a5853758f6baa3d982aadd45e4c6962d07dcb4bc9d850752580",
-    "png_sha256": "8a78ba650348b736f499730ee812fea0e877b8cf79984ef568c17a64e3cf0b1c",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit02_wissenschaft-kommunizieren.pdf": {
-    "pdf_sha256": "ec375810e1ccad440ccfb961a837be53129fc36204e2f6f21f72e288095db6a6",
-    "png_sha256": "b5655500df801f7af1b1b0bc69f89d919c435dcae3c6de13ff3b7940515220d1",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit02_wissenschaft-kommunizieren-teacher.pdf": {
-    "pdf_sha256": "c3d09e26df61b659b946edc1ea761201325a22f796414914b2b8e4f0b287411b",
-    "png_sha256": "4cac0353e1c3ce99473c187d33504f29447983774342c4b3f9969f6c9590f276",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit03_gesellschaftliche-debatten.pdf": {
-    "pdf_sha256": "f72751cc0a221cf8ffcb6e014f72294ba4ab8f6835d2d3e575e8b2d235aa2a5f",
-    "png_sha256": "0cf7ba771006641a88ee75e8c40541aa6b4b1b73103c1928da240913d5632f3a",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit03_gesellschaftliche-debatten.pdf": {
-    "pdf_sha256": "9eb5c4e7e87c69eea26a7058181e0bf3f017a09fe4b304a2c9a4c185b732d8e9",
-    "png_sha256": "1aed1162da13aae45ed66aa8ada96d87f4d08371213709edd596a16d129c6425",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit03_gesellschaftliche-debatten-teacher.pdf": {
-    "pdf_sha256": "2e2e4ac8a882f91cdbe8d0998358876e6082e78ca4eb6f665aa1559915912943",
-    "png_sha256": "f9b039335dafb824366467024a32dd8d57973b88f5a474239af23d82481e5c79",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit04_arbeitswelt-im-wandel.pdf": {
-    "pdf_sha256": "1b247549c546179894cf7e7c1f6b684fb1c97b4519fcdcee8cbd4796d3a10032",
-    "png_sha256": "984b323ede4470c5fa2516f3b88df0919702740804088cac6243487089c80dd6",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit04_arbeitswelt-im-wandel.pdf": {
-    "pdf_sha256": "c6f795cffb7dc3b42c3a864a1d2bfb69cef1e1eb85865fc9cdc083e46a0d5664",
-    "png_sha256": "d2d643b44dba902b04df38a94376cb29e69cfe83640a9b2b5be2a5fd75f7b349",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit04_arbeitswelt-im-wandel-teacher.pdf": {
-    "pdf_sha256": "0759890859514a4eea15121d3149e156ba8d648a1c2d58693b3cd7bd84d9c124",
-    "png_sha256": "d53e028bf04e2569083c75cac86ffb587c12b3c198e811272eb6d3615c038bff",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit05_kunst-und-kultur.pdf": {
-    "pdf_sha256": "9d37e919eb482b5ffd123c466b6dbda7e21c60c0396140602a8c645d9a1a75cf",
-    "png_sha256": "88c3c2dce0d226bcec7c2d8c2939d044ec4504f98856db65554c3d1028ba7222",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit05_kunst-und-kultur.pdf": {
-    "pdf_sha256": "e050f6f75a388ea4d18d021229f2301058d64bb430aea40941ac2ae534188f3b",
-    "png_sha256": "d1532380e9a73ee9246998364c5a7e6e26706d4f5bded44812696f808d6ea93b",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit05_kunst-und-kultur-teacher.pdf": {
-    "pdf_sha256": "9a7414f7a2ab0af05ae57b1d722721322f9cb174d36f273febec00a0e9cc8209",
-    "png_sha256": "8db6a4cc84945c11f30604d9fd18e62d499d9e5898a9f9fbf786a163050e030e",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit06_migrationsdiskurs.pdf": {
-    "pdf_sha256": "d2af283f8b69248004a4ce7c4ef34f796b68a48d95f8bc94f8a66da8a2f93553",
-    "png_sha256": "0f37c633a295a634875ddbddb94f8524e3e7689e1a582924d9f70e6c1e9c4ff8",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit06_migrationsdiskurs.pdf": {
-    "pdf_sha256": "348636cf8a4009d326a921f710b283a7901005cfabc3240d6c392123fa5a6e6e",
-    "png_sha256": "a23fcf885a3a42ab9a1a8aa0787166df5bf558fe9b5648052241bcdb8d05d08e",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit06_migrationsdiskurs-teacher.pdf": {
-    "pdf_sha256": "91afc127a18d189ef2ef8bdca2b216713beae48822ebeb534353fd98ad45f74e",
-    "png_sha256": "892ba807f02fb0f357ae0b600aaa1a4fdc8499887e784402aa3b9abaf7709ee8",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit07_gesundheitspolitik.pdf": {
-    "pdf_sha256": "5db93a4749c6340fba08327c6a2edc4ccb3c3f20dd92c462323408a4da054fc8",
-    "png_sha256": "897297bfa846476feb002865d198b4525e40f5c66f9b1b6411a2844eaf494250",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit07_gesundheitspolitik.pdf": {
-    "pdf_sha256": "730621ecb67e985316f2ead6e38a9f40ef5195967baf65f4c4f13f8d4048b923",
-    "png_sha256": "5d8bce91ed18bc977a441085923f2bf8c9800c3f1a5a934726dee004b673a660",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit07_gesundheitspolitik-teacher.pdf": {
-    "pdf_sha256": "46ec1d7a67d5dd4366c7568a916790fe508d91d423da333331019a020a6ff823",
-    "png_sha256": "1ede71b0ee3a9915a9fd425281d77101dcdad7b77b203b81ebf637739863eced",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit08_umweltpolitik.pdf": {
-    "pdf_sha256": "1144431a1338e46b1ba2bc4ce2138bd02eb2b188bd0832a71b7ab8cb4501a127",
-    "png_sha256": "cf31cc9625b36b8acd99ecdbce93aa7fb25cbf572ff784919971889b44cf78af",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit08_umweltpolitik.pdf": {
-    "pdf_sha256": "5d53f7437f775364b014a5d218bcfbb1ec512f2b0fd01117c313750de73eae2d",
-    "png_sha256": "64e97342e4001c4928601b1cb4912515f9a11011243e1d9da764cffb67e12847",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit08_umweltpolitik-teacher.pdf": {
-    "pdf_sha256": "d9171afb511ae0521f96d7bb44beefa8730e497e5688eeee6ecef59f6cc7a9f0",
-    "png_sha256": "b623d4c4b1985884de0cb5545a4cc0e369f695958fd1f6bc64ad8058ee2e0b38",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit09_bildungsdebatten.pdf": {
-    "pdf_sha256": "930152ac49e79e13006a56d5b840c5ceb9505b16ff8f1e90e7ec05b045f6be80",
-    "png_sha256": "1eb0cc062f8526cc0315915644d1dbd78936c19b62eccaa0b226c7738f5dd96e",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit09_bildungsdebatten.pdf": {
-    "pdf_sha256": "927059312d78b660e374d5186faa59ceefd349d29b5a2adf3f7f6508bb71c274",
-    "png_sha256": "dbd499732c146cacff8a81ef63317ce910e83daa31efff04e467aec295c93a3a",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit09_bildungsdebatten-teacher.pdf": {
-    "pdf_sha256": "f9eac53037fd50b977f48f9a0b05fa929c39f7f56fb2e0494be0f2ca010e2e5c",
-    "png_sha256": "346fbc2b9587374c6303f24dc5277923f91412cfff4ef2ce07f58b5fdb3b3f16",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit10_ethik-digitaler-technologien.pdf": {
-    "pdf_sha256": "4906f70475e485b202ea3c88f8628028a0634c6eab55380d7f9a5809745448d7",
-    "png_sha256": "75fc985342e6849d8a8929eaf4f8dfd67dcafaf0f6f70a1bd7685f975f2de2e5",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit10_ethik-digitaler-technologien.pdf": {
-    "pdf_sha256": "e43ef614013dd67940f15fb275c1b08f7828e1d9fcd0ff05801b90472af5b173",
-    "png_sha256": "6981fe0ef6c5c0f7b9a7ff879322554d51c3abf2624355eb06e926dc715bb56b",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit10_ethik-digitaler-technologien-teacher.pdf": {
-    "pdf_sha256": "236a329e5ac11cbb6e76953cedd57824e0a6f8b35dbecfaf32fe3a352a4be470",
-    "png_sha256": "fe9917175ec96a911642e13ff1b8c51219d34bd91c71b983d26eb6b0eb2f4db4",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit11_oekonomie-fuer-laien.pdf": {
-    "pdf_sha256": "2d38cbc1466ee059e424619bc59aa16a467ef0a092eb61dbdcd9ee03af05f44f",
-    "png_sha256": "ed908e3ee91e5e2b535c2f3d9d62e05ffb178c2ea1208529e1025e049d63bc43",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit11_oekonomie-fuer-laien.pdf": {
-    "pdf_sha256": "cd8d691cf45ca9524f9b7d04d9607dc0cb26a2fae22599fc583b7b4d70c3fbe7",
-    "png_sha256": "2d7d2750a6663d29fef63394dcd04ef6a1778636b743e44b463d7ba7f5fd0750",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit11_oekonomie-fuer-laien-teacher.pdf": {
-    "pdf_sha256": "1220c8b1be3df0a243c9ae4512b3eecb2cbfad924ba1c3d943567d48bf85a9c1",
-    "png_sha256": "c0867cab9d3e54d48536712cb5187a8196d909f7668fdb1f4c63e710e62e5811",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/presentations/unit12_literarische-perspektiven.pdf": {
-    "pdf_sha256": "84c84107e725418d9ad776d44b01aa4811b1d5d4d5daa9f52e84058446c48263",
-    "png_sha256": "e659a06a72ea0bd597dd3ef3cf94a35f388e6d52f44588d909c3e984c440faaa",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit12_literarische-perspektiven.pdf": {
-    "pdf_sha256": "be6318a2af64579d8fec8b26bc4d954210bc0b61daa20b7ffd57e9ffc910654d",
-    "png_sha256": "ad2244b4b576379f7c27f6b8d142b5422828450ab1536ba62be71d81642cc972",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit12_literarische-perspektiven-teacher.pdf": {
-    "pdf_sha256": "b2b167ee5763ba2dda8755da2a623cb0dbe6fcb361c4db9cbe9d4b7f2c73371a",
-    "png_sha256": "7cf86dca5031897e962dccaf0fa34fb857d6addba95a8390bf391575ffac6d62",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "16728dc49de7e6bad6acd9358bda357e51bd83cda08b08a4ed7433a93d621c4f",
+    "png_sha256": "d9edc82d6e9e48fcdf49110e4f851b4652ef4400f9289d85899cc7077f9b49c0",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/unit01_begruessung-und-name.pdf": {
+    "pdf_sha256": "adef7c89170fd01cf8cccc496d380041d8f63e4bd4de1fadf7a4670f8f6a3121",
+    "png_sha256": "0a058cbb80f78f60adcd70f610b52b2b07bd6f405f2f6c91ee26a37344fbdafe",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/materials/presentations/unit01_literarisches-argumentieren.pdf": {
-    "pdf_sha256": "dac2ef7729b760114ca0d5ef57309f413ad259222a94679d7e09fdfa362b05f6",
-    "png_sha256": "677a7154f3edf51f72b5c5add8862d3002aea9ad3f2c26047e49a0de5147f97c",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "9db1bd415ba1a1cf3b18ae8045ba7e5e3d166b41b6b10d8cacceb7e1c0a465e2",
+    "png_sha256": "e817ef210cba85d65896bb8195dad96cab0e7b3197a1e39ae668e6f7f347d4a0",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/materials/worksheets/unit01_literarisches-argumentieren.pdf": {
-    "pdf_sha256": "69580cfea75ca182483e7335a3a5ccd78e5b7d5eaf3bd727b0eb3c820e654ecf",
-    "png_sha256": "11c1ff6e44cf204dcd7eaee6b71d42536228969a57675858aafafdca631d7ec2",
-    "width": 1000,
-    "standard": "1000px"
+  "static/materials/presentations/unit01_medienlandschaft-heute.pdf": {
+    "pdf_sha256": "61c017d4757d78725b9325cec535f44957a7609dbc7ca97a36f68105c50c4da4",
+    "png_sha256": "de258e1befa394cbbe58859ed13bfaf4db49cfc396b225b6d8cbfb8135ec72a8",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/materials/worksheets/unit01_literarisches-argumentieren-teacher.pdf": {
-    "pdf_sha256": "eca250cffb297a1f82079d7fd74a2c5e4ade5c82df7668910e30dbe4066eaf9b",
-    "png_sha256": "4fd95d6123da4a185a8172cfa0e2ed7149a36bc89e1b4b7c5de13b01f95d0b9d",
-    "width": 1000,
-    "standard": "1000px"
+  "static/materials/presentations/unit01_neuanfang-in-basel.pdf": {
+    "pdf_sha256": "944a876875b7dc166e60decec7b869a7fa39ea459e3a01da9e70a54f4949eb70",
+    "png_sha256": "fbea1f75ee0afe2914e896c0951ef53d5904cb5bc4d20da6204a5b3ca6c45733",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/unit02_der-bewerbungsweg.pdf": {
+    "pdf_sha256": "26e83252f6618f5c8ebe4293db311f35b2f346ff9faf1ffa826047e0737fbd5a",
+    "png_sha256": "bfb5504cfb8218973518975bde94ebe5cff7597110152628af33ce0ef27fced4",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/unit02_meine-familie.pdf": {
+    "pdf_sha256": "130adb3b64128acd43263c08b07aa92f8b378afc430a9f9f0e9651cc9bdfe5a7",
+    "png_sha256": "6365f5b87d6add05113dec8239bca2b01f944990bac699656092edd0f0050d58",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/materials/presentations/unit02_politische-diskursanalyse.pdf": {
-    "pdf_sha256": "46356e90bc8e024ab354fb13b8a207c34137bb6bdb2ae866382226cf8606e425",
-    "png_sha256": "a4f639a09c837fede6c5bc6c156cab2f77fb997f7c5b5d18f4fe067845917655",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "13fc36c9a8c7651d9f880b4ea9743e69e06710fb581ad091c37e4980bc455c75",
+    "png_sha256": "d5f0ae5fdc708e66fa0cee19e1e8a249b38d0f88d9d2fb031ad3ab9532446df2",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/materials/worksheets/unit02_politische-diskursanalyse.pdf": {
-    "pdf_sha256": "0cc87760183b668d90aa0cf783492fe90820092c5b2e79d9f28383c05c7c7743",
-    "png_sha256": "9fe66cb567d1a3e954e93cbe43046425ea71205ca118aabe47003717dbb455b7",
-    "width": 1000,
-    "standard": "1000px"
+  "static/materials/presentations/unit02_wissenschaft-kommunizieren.pdf": {
+    "pdf_sha256": "d306652a21ff50935028bc58db34265ef0ea7cb4646bba678a33b1724ae492eb",
+    "png_sha256": "9165e4ed4576cb0260c883773a0cce48db88ad9eeb1e7e57bfe4c72de342d046",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/materials/worksheets/unit02_politische-diskursanalyse-teacher.pdf": {
-    "pdf_sha256": "f87306689d4f4fc51e76dbef6a0d00b8630d593af0db5b05f3f34e0bd1d8d9ab",
-    "png_sha256": "65606eb90ae7088acca351e06fc71ea648e59e3778fe9cb41357fa1037560b0b",
-    "width": 1000,
-    "standard": "1000px"
+  "static/materials/presentations/unit02_wohnung-mieten.pdf": {
+    "pdf_sha256": "f4788bb7e8a6fd49a377c79977f244c81ca4f7c83651f63743a4782ccb2622bf",
+    "png_sha256": "a9efdb082f26aa432fd1254e3c7f8b4ae492b1fe6b09bf5de23429fe314f64b4",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/unit03_beim-arzt.pdf": {
+    "pdf_sha256": "61e1145a276b136ce6fc7559ba794f1ab88718185b61c7655258f0188c70a6a2",
+    "png_sha256": "50e97b4f80ef81679d3e8a90c3ca4598c46187f19d3a49608a2d11f7d879b633",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/unit03_gesellschaftliche-debatten.pdf": {
+    "pdf_sha256": "b567e9cada9d1edaf7c507df2a137e6fc8d11b966f6a9baf13f76483860c5681",
+    "png_sha256": "ba8d309058040bb7dace9c7a78e16c839d22cc2e7ef5e629ba334219eb0c389c",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/unit03_weiterbildung-und-studium.pdf": {
+    "pdf_sha256": "389f2846ee187177d47bc12bee0c2193b740288af8ec337dfbc93288c9cc29d0",
+    "png_sha256": "e926cb9dddfea97439767ae02a354f7bd32135e8d2d4223ae2e33993de572b71",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/materials/presentations/unit03_wissenschaftstheorie.pdf": {
-    "pdf_sha256": "4c67f9839a5f45e1bd04ea1a21fe3ee694a6c4b563f8b03a97a40f493729f85f",
-    "png_sha256": "cb4adb219387412f21a5949ff972f8066732f823fb997e6eeebb6abc1f40ab8c",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "55ad86efc85884126041db653e797fbcef1acfc954755187777adada987c272a",
+    "png_sha256": "272e180a43dae42468307f75f9377a74ec787b90bc49695d90ee20e93f2bae54",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/materials/worksheets/unit03_wissenschaftstheorie.pdf": {
-    "pdf_sha256": "da2049924f64e87205093f6b20dafc93d993f4520d69cb0e9eebfedb2a71f905",
-    "png_sha256": "b9b323cf621e32edb4e1fdd7f2ba5bc9383ad908ad5cd0a25a638deba32f8fb7",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit03_wissenschaftstheorie-teacher.pdf": {
-    "pdf_sha256": "d037da4befa73b1581e527b184a6bef9ef8d44789033987f3b746cbb6fbba3f2",
-    "png_sha256": "59d1cb416dad08c53759b0c070e5db54a2ba8bf4cf3c7a1bd9cdd30e9c97aca6",
-    "width": 1000,
-    "standard": "1000px"
+  "static/materials/presentations/unit03_woher-kommst-du.pdf": {
+    "pdf_sha256": "89469bda3bff534f213cf4095ea2daead961f340ef933cceac8921b30e56505e",
+    "png_sha256": "d737a196b8b824342a6229532ee8a31d0f0600b3a60f7434815921db73eea6d2",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/materials/presentations/unit04_aesthetik-und-urteil.pdf": {
-    "pdf_sha256": "8a68f61eb717b86e51ff5730dfb96ce43f2f71ab44ee5e3ec54a53f5f22aee3c",
-    "png_sha256": "f47b1fe5e3646bb5fe228721f43fa4d421e2147c60379a5b55bb665bcada4c00",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "e01c0fcf545c353c1f6f76d89fba3f5ce4e4a4852a8dcdeb65fbc0d5dd47df45",
+    "png_sha256": "151f066b12ff5436f06cb265fed91a38c81cea45d840e19394a63863242506ef",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/materials/worksheets/unit04_aesthetik-und-urteil.pdf": {
-    "pdf_sha256": "c262ba33324e704a5952b4b8110679af12f948c8d6366ccaa4adbcee3a178f2a",
-    "png_sha256": "b3b3a58b0d175babcb0173322a237c62bd606cacf9facdbb0a1d2668c7bdeb1c",
-    "width": 1000,
-    "standard": "1000px"
+  "static/materials/presentations/unit04_arbeitswelt-im-wandel.pdf": {
+    "pdf_sha256": "985a9f5ba9f26600b7988b5521d98d1521e3089a373f5a315f166fa7b5a2153e",
+    "png_sha256": "2a3206e116fe8417bb7e01fbaa80b93b286a584fdb9dc7f4db629540318683a1",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/materials/worksheets/unit04_aesthetik-und-urteil-teacher.pdf": {
-    "pdf_sha256": "fbe218244a2f4a30cacd8a660f112130b80c7018841e1eba11f2343e62e28d06",
-    "png_sha256": "6deedacf511e9a00be65cf10f5f419cfea122d1cacfc460fc0a477bd6be344d6",
-    "width": 1000,
-    "standard": "1000px"
+  "static/materials/presentations/unit04_gesundheitssystem-dach.pdf": {
+    "pdf_sha256": "d58f7dd13738bd1cf07b288f4f1b9e8bbe1f8cf38ae5cc1ae1f00de47a48c950",
+    "png_sha256": "1c93a1f7dbe2de78d823aab38f020f167472805d8263f4284bbf6f97259c9076",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/unit04_im-amt.pdf": {
+    "pdf_sha256": "a5489bbf78c8b10dcd00b0fabcb4fc543d03383cf2eb307d224ea0bf79540447",
+    "png_sha256": "b455943fb00de9cfa68084b3afc0c64461b376493b269424c47860eb031aaac7",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/unit04_meine-wohnung.pdf": {
+    "pdf_sha256": "3feeff7fd2d1d75c3329c55d02d34cf1e5b718ddb05cff930aa293b65c597376",
+    "png_sha256": "b8f9ec9e15f37e45b2716cb9ed21ffea2dc3b8c481db8311cdaae82712ad4fa1",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/unit05_digitale-kommunikation.pdf": {
+    "pdf_sha256": "ea114688240b94a177c103fe514b1322cf73cd79ac965e6ecefe74143be625ad",
+    "png_sha256": "bc1a4768f9572faa29b204d2c2fb704f29b970e0ba5b33af2cb63adee2f7b5d4",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/unit05_essen-und-trinken.pdf": {
+    "pdf_sha256": "f35f752d35bb49fbf3fdfcb098b095878c00d965f4c5f5037e3734b186c0c235",
+    "png_sha256": "b0cd8dc253a8c791f2dbc645b0d451fc4721bb8251566a71e3aae9ee71702267",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/materials/presentations/unit05_identitaet-und-sprache.pdf": {
-    "pdf_sha256": "1d7c062ad78e12b7990c1ed51939dd31acdef6ea326939cd594cd64c6a3c72e1",
-    "png_sha256": "7edbf667de7b9f290d35ef9ab9dcb4ae39109e1168564dd9e2f7f6f16c6c9003",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "5e0b045970281ad1413b16c414918b4d546c532701015fad86d28b5318b7d115",
+    "png_sha256": "de931d951423e7b7cdcfbe008268ed9fd347e0e131af120923a142cc70482889",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/materials/worksheets/unit05_identitaet-und-sprache.pdf": {
-    "pdf_sha256": "93a01c88967d9cfb956c08777a97b0b3134911bcb96af4e6dbb88b6eb21c9395",
-    "png_sha256": "1b1e4c33543c49cbc84ac62c31d57e38f434a7552a5ea32fb20ed3007f8525e0",
-    "width": 1000,
-    "standard": "1000px"
+  "static/materials/presentations/unit05_kunst-und-kultur.pdf": {
+    "pdf_sha256": "2681d716ecd1d3bd014e22cb613afcc8e65be71dc66f98e8b16d91545d3a109c",
+    "png_sha256": "c3ef26d3ce738c0dbfd9d48833bf57c542d0878e8d1d3bd7e1282bb3afc7fade",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/materials/worksheets/unit05_identitaet-und-sprache-teacher.pdf": {
-    "pdf_sha256": "35504b009edefd402460a176d6ba597e036fa809b3961c52943c817a2485fbf5",
-    "png_sha256": "d4887e83a65cb8de9e55e7c63fd227b321ed57a573c6e2c747d79bc2bbebe630",
-    "width": 1000,
-    "standard": "1000px"
+  "static/materials/presentations/unit05_reiseplanung.pdf": {
+    "pdf_sha256": "3ea6012c8bd2423a02541c0f27efd3f279284af46e47285d5408fce4e0dbbfe4",
+    "png_sha256": "4ddd60bb2eca534d0f9d09f9904c0c125365b8a8c189f9344970ab055fb1de26",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/unit06_einkaufen-und-preise.pdf": {
+    "pdf_sha256": "9701700165e133025e9a941e9cc0246bed5349cb5075aaa81304c6911e507f75",
+    "png_sha256": "f988396a817dd105498708c98764f58183d65a173794537836dfc932c0fc0d4a",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/unit06_hobbys-und-vereine.pdf": {
+    "pdf_sha256": "04a5bcbf7a42a570b5f3d63d9c06e019e2cca2b7a8c7a5eb27b7101fa94e135c",
+    "png_sha256": "eea425f4f9b626c34ccf367657b37b0783969fea0d977aba80d484a53fa275ce",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/unit06_migrationsdiskurs.pdf": {
+    "pdf_sha256": "905b1c47893c77403e5603abbb31d1f624d8bedefff810377d5cb4b409728624",
+    "png_sha256": "cb172dacabb9fa11f35121c0966ec70c1b86f4a0a846a139bcdfbe6979c75d0f",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/materials/presentations/unit06_postkoloniale-perspektiven.pdf": {
-    "pdf_sha256": "706f0977203e7ff67e7d090215d1920aa4b3f63978b77922a63924d21bb13eae",
-    "png_sha256": "0dccf3545ccf8f1ae08f59449c68ef23cd9897730a528e461ff0e49aecda1817",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "bb5eda6f23daa234f14c5ed4a7f55df2ddb2529cbf1645e9dcc505a591922d45",
+    "png_sha256": "05114822c30e302aef954eef9a73577ef25c3e5f022530410d66b42d12f85435",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/materials/worksheets/unit06_postkoloniale-perspektiven.pdf": {
-    "pdf_sha256": "f7b1296865e88b09e77899a288abafb8a76d139ff3ae8e1f1076a971e09d0ffb",
-    "png_sha256": "4d735c99f94d657ca85936558660459f7a3c073a3ba3ab2cb3239086b0c8a195",
-    "width": 1000,
-    "standard": "1000px"
+  "static/materials/presentations/unit06_umwelt-und-mobilitaet.pdf": {
+    "pdf_sha256": "96ddd740cdbd84c7d1f4194de2a3f1a864d495f2c9cd4fe054ac84267205625b",
+    "png_sha256": "5d291633146b5755ffbbfaa47e5d1891a1323168cd26e4df887720bc3dddfadf",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/materials/worksheets/unit06_postkoloniale-perspektiven-teacher.pdf": {
-    "pdf_sha256": "07c354f3f64a48d3909aea12475fa74ec8f189740967e05917df1893ae990d4b",
-    "png_sha256": "ac66c191b301300417550107aca78a1ca47e923a196dde769b9b36c336d5ef36",
-    "width": 1000,
-    "standard": "1000px"
+  "static/materials/presentations/unit07_feste-und-traditionen.pdf": {
+    "pdf_sha256": "4d8f273ffc7a83f7b3a9b47d562e952ed55e67d90decd4f5180384dd1cce6586",
+    "png_sha256": "755c2169c7f662022c76b135405277fe3e4e7ef9a9cfddafc6cff1083a0db577",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/unit07_gesundheitspolitik.pdf": {
+    "pdf_sha256": "39d245bde474eb217b41b97ae5650b994b401d6377f6dcdbf6bff788feabd9cf",
+    "png_sha256": "7e99484394638e2e0f0bb65b1a244eb794ad0e5a931c35576aae861949e29202",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/materials/presentations/unit07_historiografie.pdf": {
-    "pdf_sha256": "8944ecc623014b36e5a5c0b5e79a9d50bd2076c54b2104c803ff1b400ec5e0cc",
-    "png_sha256": "45e3ff07d5b2ab57c1a8087081dd969b74216e825c440dd3eb23da9856427701",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "2c670c07d36da2fa820dab14c32392838c7011b417787ce89658daaa84302e52",
+    "png_sha256": "dafebccb1b5a3711b86d6ad5d57fcff974dd7c866ab4609548b0b6209ea7b3f6",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/materials/worksheets/unit07_historiografie.pdf": {
-    "pdf_sha256": "3e79de138913f8e4e3de617575213b69fbfef4c9ba0aa193da76b0a4bbfa7ba7",
-    "png_sha256": "fa5c9ae149e8097085af3a72c3420ebad1be64ede19e5f28029e1829a28952ed",
-    "width": 1000,
-    "standard": "1000px"
+  "static/materials/presentations/unit07_interkulturelle-begegnung.pdf": {
+    "pdf_sha256": "4ff9cd22687af683a7de4f27f39223726095f8450bf38d12d984e37734fb8b68",
+    "png_sha256": "603afc7d0c1c04f63fd379046caec74d6a3c32a3619d5e00d5637d3d63f415c2",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/materials/worksheets/unit07_historiografie-teacher.pdf": {
-    "pdf_sha256": "e296bba13d1996a6de17c5432b2297bed256955d8496586cf0b04af3067815a8",
-    "png_sha256": "c1e821da062b4d5be2295d2fec69b3af9f995baf2025879155705924ddcddf0e",
-    "width": 1000,
-    "standard": "1000px"
+  "static/materials/presentations/unit07_uhrzeit-und-wochenplan.pdf": {
+    "pdf_sha256": "91e2f9f56cfe4e6d159e7917a9d282f1628fb4c8a7c97350621c5c998d75f994",
+    "png_sha256": "7e53a504b30cf68f21c40fb3d852f67deba4b505253a8598153c0717a605db1c",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/unit08_gestern-und-vergangenheit.pdf": {
+    "pdf_sha256": "3bb15138a4c397660479d3b567129a777e48c42e7bddb9b143cdec07e36931a3",
+    "png_sha256": "667bc15fef4ae2f1e88ac5bcd18f2728b6771ed4b9b6b5c5f3752151e660a117",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/materials/presentations/unit08_philosophie-fuer-informierte-laien.pdf": {
-    "pdf_sha256": "688dce9ed6ba5270f994a1b6b1d17c4e4a103f10a062a6c5098696d8c804c1f2",
-    "png_sha256": "82bb92f54b20da564b559393f543e7aac1a62d4bb7352d31360146d0c9c0ad9d",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "7dceb47c0b49ade5520c96eaa6c428b64c3e697d3c39c5872e1857f89a665b92",
+    "png_sha256": "979c439542fc549a95c778bbab61e1677408d45a72b2ed335919ecf856c32ab0",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/materials/worksheets/unit08_philosophie-fuer-informierte-laien.pdf": {
-    "pdf_sha256": "760f420715433d1f7745896c06dc373f9d2c465a0e193162638c91e656b43e3e",
-    "png_sha256": "c71a262790da2d933b435f7dda99321967f61817ad7875f5e10aca7d27ccfd7e",
-    "width": 1000,
-    "standard": "1000px"
+  "static/materials/presentations/unit08_stadt-und-land.pdf": {
+    "pdf_sha256": "4dabe72974d219a5d1d05c2c73d8607fa540650dd0417761a891b48a96c207eb",
+    "png_sha256": "2f04971ce5283c76c0476276302114935339f2d259fb017db939c8792b952ef9",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/materials/worksheets/unit08_philosophie-fuer-informierte-laien-teacher.pdf": {
-    "pdf_sha256": "9eccff093eef641cb2013e3be29677d0feec845c49ce2c5af992014b37705112",
-    "png_sha256": "a3087a4d608adf25c80a286fdd7483dec8214c3f2257fe113fb5b5f9161ab57c",
-    "width": 1000,
-    "standard": "1000px"
+  "static/materials/presentations/unit08_umweltpolitik.pdf": {
+    "pdf_sha256": "69df98bfd7bdf8867584275fece4a26b7cb334c3a527da84826d9c7f039787de",
+    "png_sha256": "34b8ae21b94e782e802d26cdd3b336b1443e7979f89b17aea6d33dd66b0a3aca",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/unit08_wetter-und-jahreszeiten.pdf": {
+    "pdf_sha256": "f7dcc398d941cbd11ce631500ba7babe957cf6a832487cada5672e860e55b360",
+    "png_sha256": "ff4a87e3c981519fe341d95bf647405f649eb74f2aee2f83977f306e8134ec81",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/unit09_bildungsdebatten.pdf": {
+    "pdf_sha256": "815590147c6faae9b14f022ce34ecb1dd7c408bf65bd4fa4e5ad8eb3a3a8cd14",
+    "png_sha256": "72b2e6c883a7fffc9db923b2a5968ddbb60a81dbff0029a3a7b657556f58b04f",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/materials/presentations/unit09_fachsprachen-wirtschaft-medizin-recht.pdf": {
-    "pdf_sha256": "27ad7c76d4d5ac6ea2decc141537af41f6dc54fb6cab222d80af55b5afb0f496",
-    "png_sha256": "8c4791f8efb8cae3a91fe046edfe253174636884575d6a8668160b2903fb68bf",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "0a460da646549c4c9cb0b10c37f03d9590fe55c335b14add7af6eddf8e57f092",
+    "png_sha256": "80f2eec827fb07afe73d006bc6da9742da6ef02375770d2ca20d2017ce7ba9d7",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/materials/worksheets/unit09_fachsprachen-wirtschaft-medizin-recht.pdf": {
-    "pdf_sha256": "751ca11776b1cb5370477552dd21230a7f0b9270bb6600060ad805008b8c5566",
-    "png_sha256": "1357b63f9f0c07b9da602b86b328ffa7cbdd9a4a5a97f7fc9673718a7ca0b01b",
-    "width": 1000,
-    "standard": "1000px"
+  "static/materials/presentations/unit09_koerper-und-gesundheit.pdf": {
+    "pdf_sha256": "846cb8f6f30ce30b4aa6493bddf6516bcd400d2b514e311971eaf568e5920404",
+    "png_sha256": "5f837534052b74d481a50b2019d6051ffbebf2cf7cdd5b76aed15c2bf5a81bb4",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/materials/worksheets/unit09_fachsprachen-wirtschaft-medizin-recht-teacher.pdf": {
-    "pdf_sha256": "321f7a0d825842a9a0b4ca20bfd9aa5f198e0ea5f8bbf2d72ba0020a207035a8",
-    "png_sha256": "0077f57a286b6e91d0996c13edd465d645f5ca10d8fc9536a619e30e7eebe8a0",
-    "width": 1000,
-    "standard": "1000px"
+  "static/materials/presentations/unit09_konsum-und-verbraucherschutz.pdf": {
+    "pdf_sha256": "f071ccd11d1c7045f43c5f555f2cc849b6cadf33dd65a3e158ca84cb04104b2f",
+    "png_sha256": "9cc341956b59838e115580aac2b602c6225b1f3a20d7f4fc7b5342ff40eb309d",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/unit09_plaene-und-zukunft.pdf": {
+    "pdf_sha256": "e0e2700ea568b6167e69bbc2057034ac82a9439154b93b74b4c15405e0b71c22",
+    "png_sha256": "af50f271306ae2e0dd602896627c854169dfe6baea8164cbbf3638d8692f160c",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/unit10_ethik-digitaler-technologien.pdf": {
+    "pdf_sha256": "b755a545fc051d16021525d4de7546c404aa06dd6f0cfba45b900389e16a5a9f",
+    "png_sha256": "882e465150723fbc4ad124f717fd903f269c4c0043e826c85b46fe9977e641d5",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/unit10_medien-im-alltag.pdf": {
+    "pdf_sha256": "e6ff966bd2fa06b7745627cfe10db1c743b822cbaf3988ac2fade78dc82fcbc0",
+    "png_sha256": "7ce1a354ab0b43264e85e54fb879bb8f4d75d0f76caca463615c0fe0f1d3c071",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/unit10_mein-beruf.pdf": {
+    "pdf_sha256": "9710d096cbd21e7ec8270915d0f9b090088d707e4af66db5cd66f35d001bbcec",
+    "png_sha256": "d35e6d370ab4e409d7294c7a8844c0ba9ec93d1ec360b4c919a2902a2817100e",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/unit10_politik-und-teilhabe.pdf": {
+    "pdf_sha256": "d78c0c75ac0b5e9104be8ca0eeca6d007350c0271c10ec7907cd69510c7d1411",
+    "png_sha256": "8351625dfc9b88ba983d3f76c141025e2797e166c8fcb108ed75ac4fe79e98fd",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/materials/presentations/unit10_stilistik-und-rhetorik.pdf": {
-    "pdf_sha256": "f9c88e15c113e8cd4c90d9f25a9c6476c5adeeff76fa24a13cffb69d982d9d0f",
-    "png_sha256": "daa1e963e11c73b3fdfc89994f18c7311f23c9a660dcb71bd2ff3d5317ba2b82",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit10_stilistik-und-rhetorik.pdf": {
-    "pdf_sha256": "6498bd48af3005247b92cd7a6e54b3dd78c966c9d92faa627517de1264d0caf3",
-    "png_sha256": "4581124e0bfa15a7d6463fdb7c01acffbe028f83cf034f32c1cf21b6dc7ea7fb",
-    "width": 1000,
-    "standard": "1000px"
-  },
-  "static/materials/worksheets/unit10_stilistik-und-rhetorik-teacher.pdf": {
-    "pdf_sha256": "1fa3b9bee2cd58cf3f5df297b6fcf8166d0aef4b0fd7508c1be1723b5c33af20",
-    "png_sha256": "b743773327956d7af0130d577ac8fb41f57010d0b8738ccd46b5b2df2005ec23",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "31e37209819c517a7c009319b38d78c45ce97de308cadb244508f1ac94a09d84",
+    "png_sha256": "24dbbaae3a8562a71e6db7301690d83745716802e472922eef57e3244767c5f6",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/materials/presentations/unit11_literarische-moderne.pdf": {
-    "pdf_sha256": "07050c711a0c5db37a08f8202c0e02639c780b48c2e95881d2a548032cbf3da3",
-    "png_sha256": "17b0dbaaaf8e4fde470c869a35ce847da02f3c760090fd0e855f2840775cd22b",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "60d04bad661378670afa1fde330949c8fbf70469147b768afa39aecabf6af26b",
+    "png_sha256": "c6827bb2f4fbc2cdf429b8620eca58e1d2da3496e0984298f7ac11b2fdfb146c",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/materials/worksheets/unit11_literarische-moderne.pdf": {
-    "pdf_sha256": "d12f02b768036c63d99b7df4ca8c061d1bdd4936baf9feeec03c4e566042d4de",
-    "png_sha256": "cb37b17fdca4a20c5f73d7ffa7342d7763aa945cc26a996eabc4be4903d66d46",
-    "width": 1000,
-    "standard": "1000px"
+  "static/materials/presentations/unit11_meine-freizeit.pdf": {
+    "pdf_sha256": "e8186d161045d8ffbf7898f29d3ce7e708c98d4070ece10a2ab889eb6cdd540e",
+    "png_sha256": "c8c3834eaa985dee09ce9d714d697c7ed0d42447f6161a2b9d27ca110b4e80a5",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/materials/worksheets/unit11_literarische-moderne-teacher.pdf": {
-    "pdf_sha256": "a59615555ce1f84086a5c390b1a6e9b50ac413764b05da57143761f6395e91d0",
-    "png_sha256": "dd96acfc6eba9282023a9a5444ef84f32449826778a9e7907770c0d29db920f7",
-    "width": 1000,
-    "standard": "1000px"
+  "static/materials/presentations/unit11_oekonomie-fuer-laien.pdf": {
+    "pdf_sha256": "4e6ef9db069b21af70739cce89648e163ff0d2ce5bcf474a79c2d440356df9a3",
+    "png_sha256": "323a08dcb5a99c7c30622bf1987d07a58957f0e8d63e709d00dc0f4dc533f9f7",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/unit11_persoenliche-beziehungen.pdf": {
+    "pdf_sha256": "70a2c9cdb63eb7ef814dae95ec590b43fa7cc2da75d7b6decab5d9a2f38ff6db",
+    "png_sha256": "f467862de68695f171707a979a36361f8c9abdb7d1ae7e2aabd0ef69b1d3fd1e",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/unit11_umwelt-und-alltag.pdf": {
+    "pdf_sha256": "f27933b186f8b7668f1acac8d12ba13fd02184b0a27136f837cd081ec73718c7",
+    "png_sha256": "940521fb1eb8ea695e73313b549edbac9b5d982f249a22d563cb250e9e22874f",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/unit12_freundschaft-und-familiengeschichte.pdf": {
+    "pdf_sha256": "febafc02d262a619ff97a5c4ef48d00602c08b37aa2e357cec69a73bb25177a5",
+    "png_sha256": "8ea63d2bcfa86dbc9e7e53807339fde2b980300da6abbf34667d9d8f2abd0442",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/materials/presentations/unit12_gegenwartsliteratur.pdf": {
-    "pdf_sha256": "64005e36d7074c97f3ffce2fbd12c85bec4e746e54a243cebd3a2d08b78c42da",
-    "png_sha256": "62607a2588ead724e8f102816aece7c3a7113396d4eec7128a99ccd13b928751",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "2b8b9b9389e2baa48a3da1ae8b4dc0cce1f7eed636bb774f35f07b25656af57d",
+    "png_sha256": "263f07740aba3f5ebd6ea82fb5e60b6a7fcfc711520359d98018478b26c588de",
+    "standard": "1000px",
+    "width": 1000
   },
-  "static/materials/worksheets/unit12_gegenwartsliteratur.pdf": {
-    "pdf_sha256": "6c2c580a69433995b8ef03821cf8033fb3f65ae03149e54005ed7efd4048e12a",
-    "png_sha256": "4d0daa1715ad5fd8302abf15f51b23fbe016c6aee138862a5903f759157427e6",
-    "width": 1000,
-    "standard": "1000px"
+  "static/materials/presentations/unit12_literarische-perspektiven.pdf": {
+    "pdf_sha256": "9bef5078f4914c23612ff16f733b045ffbe6640ba61e253dfb01865cf22025ad",
+    "png_sha256": "c4e0ef84d9caf2db4902206023860b8e5fb4c317032d9955f0b5f8fa6fa84d87",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/unit12_reisen-und-unterwegs.pdf": {
+    "pdf_sha256": "e592f23eb80ad365bff6da724b36fd9fd35707a5889db8cce760fde873c97e7b",
+    "png_sha256": "355eaad5d2cdd08bc3cb572fb1411f04595a2f51adfe2feca528c4cd0e10dd1c",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/unit12_zukunftsvisionen.pdf": {
+    "pdf_sha256": "4cd5f18d553eac6c9a77f207213c0d4557b95b8060e2af834653268b6d5ca7a9",
+    "png_sha256": "a9fedaedc13adcb1eefc095372f857d0e94fa1194b9c65bb24cd1d8e727cf7d0",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit01_arbeitssuche-und-stellenanzeige-teacher.pdf": {
+    "pdf_sha256": "d7832d5a88f6142b1612c9271a0dd9b4d6653efbdf0997517beefa4911e04bd1",
+    "png_sha256": "017a0e9f642b2f252895440097178252c6844b94b2db8d50e37fd71439ca6533",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit01_arbeitssuche-und-stellenanzeige.pdf": {
+    "pdf_sha256": "c5a7865f56b27c56381269987496997d1c3badd3a1365e97f0b9af4e63019142",
+    "png_sha256": "087b61e249318cdbc4604313977683a1e05ced57a1ba02eeb75878c92ed4e201",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit01_begruessung-und-name-teacher.pdf": {
+    "pdf_sha256": "bfe9a507115067551ef3f0f1a0628590d878e50a0e4ca220fffae4e2a8079249",
+    "png_sha256": "5ec5ac2425d39579308875990741c4cb9cc8039403158e14b646dcad2c02ea73",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit01_begruessung-und-name.pdf": {
+    "pdf_sha256": "a688642f27a53f55078f7891afa32b0fc47a128fd2cbb5892c90341a9de4ef38",
+    "png_sha256": "88ebe2b86b23788aa320031e226d927ad7f60d08eee52b4c06a3ec71dc5d564a",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit01_literarisches-argumentieren-teacher.pdf": {
+    "pdf_sha256": "f5421c6ab6ebbc384e969165b332e1d21e7aa66a6855cfb9c9833e38fea27644",
+    "png_sha256": "b6f5cdb2cc86ffeb4386d3face7b8e06863393c66c484b89c46addeefad18488",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit01_literarisches-argumentieren.pdf": {
+    "pdf_sha256": "a1ee03872528268e6e2a5350894d55984cdf5d48b8e1a36aa138311897454715",
+    "png_sha256": "9355077a11866df6558527ba5aef202aba958720c8b5dcc0cea644c329228248",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit01_medienlandschaft-heute-teacher.pdf": {
+    "pdf_sha256": "0a1887fa12bfc6ab5dc42247f77d83993b6e8d507d1a964ec6a84ec468281601",
+    "png_sha256": "a5d858ad8760665ea3ef836150a6162b4f5bfd454f2dda74e4fd091f10454217",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit01_medienlandschaft-heute.pdf": {
+    "pdf_sha256": "78cebe5904c0eecf006b3065385ca31e73d92a68b02112c4c04751d7cc1f2b06",
+    "png_sha256": "62079683c27c1e9b7d1540e5128a4e258e162133f29f498a338c92f508149257",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit01_neuanfang-in-basel-teacher.pdf": {
+    "pdf_sha256": "948b64efcc7b2f3080f6ed071519285880e3aeb33cf6d13403efc288997a1d57",
+    "png_sha256": "e5ebe03df354e304b74d45147432fd52375dca6baa2f669a7ce1394a4ea950fa",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit01_neuanfang-in-basel.pdf": {
+    "pdf_sha256": "b32bd4b7da1f37090c9192ff161df1927842cd66a4d92a28756915ce6c32dfcd",
+    "png_sha256": "7241731d8208575daefffa7f7b5ada6f4d23ee55f03f4c0bee27a1979086ccf8",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit02_der-bewerbungsweg-teacher.pdf": {
+    "pdf_sha256": "d53db26b61d9c9a2082fd6746a34705e1565feff9f83b58b00afd4e5610b7ac9",
+    "png_sha256": "23e4bf600966947cdc9467776b49101c66c6142e78414a9731282c6a730aad38",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit02_der-bewerbungsweg.pdf": {
+    "pdf_sha256": "8a07333531f16d0e1d9c9d5f6fe3f2ed76ad31c0c75cec9281030b95b1729ea4",
+    "png_sha256": "01fd3bb7cabda0c02a28c821c15372f77bec029ce6d5b95096bb2db11c9531f2",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit02_meine-familie-teacher.pdf": {
+    "pdf_sha256": "24c527b16a65b34aea6b13976380c7d9305a5790c014d89aab779c0ee236db6f",
+    "png_sha256": "228e1ad3767debab365dedbe5693348eb0437f6c92a928d5aeeb50f3159796fd",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit02_meine-familie.pdf": {
+    "pdf_sha256": "6fddecf0d8cc1e9f73922c0bc3d95033d8710847f43b6ca67bd8a169d9c0881f",
+    "png_sha256": "6f88f4dfa45e620237e5984531d5a8a2ac99fb8178fbe661828988891ed514b0",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit02_politische-diskursanalyse-teacher.pdf": {
+    "pdf_sha256": "3f6c77c258fd2c5bacd8eac3ce17f0b0c50d238f0878fa5ca989315c094faca9",
+    "png_sha256": "fc0f766baf70e4869f2cdb581c32cba1a285d43ccd07d1fb7ae8ae9907cdf2b5",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit02_politische-diskursanalyse.pdf": {
+    "pdf_sha256": "a65a1bbb81e78d59eac38bb9ce1d864b821f7f1ae58f87fac7f7e1e5a7312d07",
+    "png_sha256": "98a31b19d0ebc04ab9ad350eb5b3f8e7b377c0d737ca99ac559ef17d1658ca02",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit02_wissenschaft-kommunizieren-teacher.pdf": {
+    "pdf_sha256": "f58a5080fe5615ee4984512a25eeb0325df836ad61b7ca3de0b502143acf7837",
+    "png_sha256": "8a6eaa44b45c5a4f133bcafdee4a843242a9593c19039d6dbcfb26c18056c1b9",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit02_wissenschaft-kommunizieren.pdf": {
+    "pdf_sha256": "bfe38692aa6794b4a240e3e6480b393532aadf4a24c4fd36f3ddd26c412cf6f7",
+    "png_sha256": "f9e425a97c3897e7d4127b4559537e8df4bf2cb144711e76295878b5f7b5f089",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit02_wohnung-mieten-teacher.pdf": {
+    "pdf_sha256": "cc78d80a5eca84b4e25bf38332b4245af5b7534823e4de85915f83e140aee2e3",
+    "png_sha256": "857328d756c5d5ed550c25dd744a3728baa787b8eb6460383fcb4562b2efc481",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit02_wohnung-mieten.pdf": {
+    "pdf_sha256": "c0cce20b4f164084602c4491e607777b4c2e6c10140e764f75c7b64ad8a4e16c",
+    "png_sha256": "a8bcd2b75b50994ee5c9433a342ba3cdceb58fd5d96d7c411808d6f0fc265d42",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit03_beim-arzt-teacher.pdf": {
+    "pdf_sha256": "92864fb427b6dd6c91dd306da8476ea9599f329099e19602a5810cb1d49e3036",
+    "png_sha256": "ad2e6b2f3766a1d2013b11ee4075315f286e07994ebc88c844f921d170a7f78c",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit03_beim-arzt.pdf": {
+    "pdf_sha256": "fc0a904e38b7aecd2b44d9f43690984c3fcfe6ab816ac8462459d3effded3053",
+    "png_sha256": "7890aa335aada971374e08a6b4d23d794d843d8f80279b7d6ed6dc03ed8a5213",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit03_gesellschaftliche-debatten-teacher.pdf": {
+    "pdf_sha256": "7175b2a878ed2b1738682dde5290cfa573902c417cbb7706ac8eea910a38a9fe",
+    "png_sha256": "bc7e38b4f098491562d5193b91c2f0cb7d08ba269c2ccca6942079adb49a45ad",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit03_gesellschaftliche-debatten.pdf": {
+    "pdf_sha256": "f88d0f3d051bfb2e2aed48dc8c5914a1105659fdf8b915424acce3001c33ee01",
+    "png_sha256": "83b2a706d757f36b193f731739ceffff2ff273d6bd3f3d62955875198832994d",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit03_weiterbildung-und-studium-teacher.pdf": {
+    "pdf_sha256": "c9235d4b8d71b68fa61289eaacfe4ad065a23f074c9e5b5103985222f03fbde9",
+    "png_sha256": "f49184a9af2e28b69bfc4bcf0e4f6b2583316dae77d080da5c52c5df5bee7362",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit03_weiterbildung-und-studium.pdf": {
+    "pdf_sha256": "d06695cf07037f4c3dfccc6a732f05d5cdfb1a50b98d5f9f4eb21674972b70e9",
+    "png_sha256": "07d46c80e2b2881a594dd07b4ab7b40942e1c65afe58cba641bff574170770be",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit03_wissenschaftstheorie-teacher.pdf": {
+    "pdf_sha256": "cc23c578a130258b1a71500e3656c5be4a3d36e8011391bb7c6d72992b4dd6f4",
+    "png_sha256": "33f501833d6ec2ede54c370077572c2fdaafd88c446aac08ad8e32ee8b69165d",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit03_wissenschaftstheorie.pdf": {
+    "pdf_sha256": "28ff5e58f84275c0af8215583d966885fc37263c1e9ab2f5140f43d4301eea84",
+    "png_sha256": "8b9117707358370c2dd7cf880385d749bf3ba80307d4d7151e96770545fcad64",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit03_woher-kommst-du-teacher.pdf": {
+    "pdf_sha256": "efba3539676f875835c3c5142a53eccf376964a9384b638add0813b4e73375ad",
+    "png_sha256": "2d1f91e8b8093791512a3de4ef964d6b37e0efbdb1af39b1a905be6b9d7c266a",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit03_woher-kommst-du.pdf": {
+    "pdf_sha256": "28e54d380bea3a24312946820d6f7e539b83f37449ffc35aa9f09a77f69042da",
+    "png_sha256": "c3984ea2f9588966add1701078f9e0d4e894d1e453d06ede2f99b3e95ea09cca",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit04_aesthetik-und-urteil-teacher.pdf": {
+    "pdf_sha256": "97e9e3d9d42a3de61f07c0f90a860a31e0a2938e95c5a6813f92f5884b95630c",
+    "png_sha256": "73fd6fc34856605cbb87f09a2100fb5bd169dce5c1dbd4c262b92464672c0a9b",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit04_aesthetik-und-urteil.pdf": {
+    "pdf_sha256": "cc1f9dcaf7bf18d7f08dacf51dc6e5bb3425d498059531329510eb4b55a94adb",
+    "png_sha256": "d292d1c5746b9b1b1c169c482c514f2083ca9d3ccc76385d1159f3a04992c8c1",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit04_arbeitswelt-im-wandel-teacher.pdf": {
+    "pdf_sha256": "eff70391e521d53f4f114cde4fee23192c3a1ba05809f06272b3d4044e7b8834",
+    "png_sha256": "f92dc5dc5a6f585bbea1b39151d7b368a2f3ea46e0a5b6c04fcb248d053b5514",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit04_arbeitswelt-im-wandel.pdf": {
+    "pdf_sha256": "52e13798be9b93fd76061627cd8bf2b9ea278af8e5f04e6734a5165e0c4be6e1",
+    "png_sha256": "5765c9b60f96feed1b01f20df879679cbb9a908be3b8d5df64a0cdb6c6a41b2f",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit04_gesundheitssystem-dach-teacher.pdf": {
+    "pdf_sha256": "bd296a415ca3e744ccaed8c47e115d793bce2ba3a44d06e831195e917a2175c6",
+    "png_sha256": "639a8239294e16ff53ffaf6e2b66e8dc411c6c8434541398816bd681fcd353b7",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit04_gesundheitssystem-dach.pdf": {
+    "pdf_sha256": "5d5e80f3aee6683a1794a7b35ba69e86932d8e440cc31f167f0a9cdde7b94a31",
+    "png_sha256": "8f7250ae4170b48dc44847ab5529d53262b060541b460e3da4de92ebd71f7ec4",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit04_im-amt-teacher.pdf": {
+    "pdf_sha256": "ff62d230db6354a01c16ad3b1421f40d0c87b2cb99e6fa0fd09033638425224b",
+    "png_sha256": "a03c71e95b622e7d5add9cac1c30843dbae15d94c649b587c88641b94c9103f0",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit04_im-amt.pdf": {
+    "pdf_sha256": "91db91c3cc7d4be4be4ccaa864a4c1a70c6626d84f3cea920ce69d905de4f725",
+    "png_sha256": "7c0782afa24fc0daf185937ba956da39e47dad2ee063d74851e64d857ec3b845",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit04_meine-wohnung-teacher.pdf": {
+    "pdf_sha256": "81128698716c1428df7a6a50c58ee709b98ef8099408a8d7e704b46a1171a484",
+    "png_sha256": "ed5786fc24fc279881e0b58d97fb47b2a045a33de3c5bb3d15963750788302f1",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit04_meine-wohnung.pdf": {
+    "pdf_sha256": "b5b22f8935895df6cda9ad817fdd2f747ea72ee72cb55e60b8723b3b3377d28d",
+    "png_sha256": "2e8b0068f72c1fd2d17b4d639c20bc1a098a9b31a94e0e682fd07eab9fa5a01a",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit05_digitale-kommunikation-teacher.pdf": {
+    "pdf_sha256": "ce9f0a94fe1ce34bd4891325c5e75cba0f1916dc2061abc9679b9839c33de8da",
+    "png_sha256": "06633126a3f4b162908dc858fdc4fcd81e724cda4078d3f8e670ef4897f9f652",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit05_digitale-kommunikation.pdf": {
+    "pdf_sha256": "95d2260bbcc3869896de57076c98ab0785fcfe85ba38b6d0d24a78b7a3004b56",
+    "png_sha256": "e62b9561c62d9d16fb823c1edbd98318dbc03f741a99e49c12cc1d49ad105218",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit05_essen-und-trinken-teacher.pdf": {
+    "pdf_sha256": "43741058749d427c6b97538bdb9f87c9ea21c02ef4b745f3d366bd284f2056f5",
+    "png_sha256": "c2b8f21e88ca5fc67a28c565f3f658eb7ad3134c717af8ddd480732a91589843",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit05_essen-und-trinken.pdf": {
+    "pdf_sha256": "e4ae4dcede800f88a4aab2da373b9287a36ad88bc26bd76059b144ff17385eba",
+    "png_sha256": "f518c4ad32d8673dc1bddf467438cddc987bfab3747239ee794c0f1df3ede8fc",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit05_identitaet-und-sprache-teacher.pdf": {
+    "pdf_sha256": "638361f62e8270c0d94549a4d99c5688ef64e0dbc6b9ec90f40a40f01fa3c9e2",
+    "png_sha256": "b689966f3246ae0a08db58726fde6e612bd2cdad49b1cf255534e0721980d5a7",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit05_identitaet-und-sprache.pdf": {
+    "pdf_sha256": "759f9efd65fa8bfcb6d61a21c9dd14ad344d05172a6009444fc375b2e2e436f9",
+    "png_sha256": "15b00f15d1e8def1fe7ad1f8c0be08e99c1b89f7033d171fa1ee2f58027b06ed",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit05_kunst-und-kultur-teacher.pdf": {
+    "pdf_sha256": "95ebb411ae96e787655bb448be77e61aa5686a199217a1a7a23a522ba10d0c63",
+    "png_sha256": "41309d0403bd5bb8a4cca2913aaa6a5ec75b03cfc560f65f6f76fa698c3adda0",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit05_kunst-und-kultur.pdf": {
+    "pdf_sha256": "0f2ff25b26fcc7eaa9c14872a21f873343c552cceddac63e5994533d84e0aaca",
+    "png_sha256": "bfb3117e7ae3bdb41ed68160c517e74e40b84deae3c939a5d5fee763398e6ef7",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit05_reiseplanung-teacher.pdf": {
+    "pdf_sha256": "868cb3a8c909374337b0859219dcd2d1cdc493548ad9b31ac9f861bbfaff5b8d",
+    "png_sha256": "de5bcaeb21af996a4cb0d9ff5615e75ea341c25f62eb4b3545da8f350e974a8f",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit05_reiseplanung.pdf": {
+    "pdf_sha256": "f5344ba9545a471c8556f0996f7b0c3d7156e565aa1c141f898e9fd42e5ae0f8",
+    "png_sha256": "ba1b4eebc7b874fef97214a585d37184eafda132443199874e2acdab2fd3f85d",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit06_einkaufen-und-preise-teacher.pdf": {
+    "pdf_sha256": "bd0260083371619d47092e0edcf16ebbcc666d9f692d85ccbad6e1e7352c077d",
+    "png_sha256": "1d1c9778fd2be8d3243f5a309d64b7528547184b5f2085ea637ddacd9954e975",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit06_einkaufen-und-preise.pdf": {
+    "pdf_sha256": "3529cb7488d52cc492c9113c1f55884abcd5af620d506fb23635b17465e9ce5f",
+    "png_sha256": "f2796ef3660efc760684eb0d09e35edcab0423edaf5a5bb5b14b798849c72ef2",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit06_hobbys-und-vereine-teacher.pdf": {
+    "pdf_sha256": "02e3fed76a3d9d605de839a3d96ef03976214c6d4376fc80700439fbcf8fc0e7",
+    "png_sha256": "aba5fb6ebfe03eb67d7863766f46da725454807f700e2f4592520359866bac59",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit06_hobbys-und-vereine.pdf": {
+    "pdf_sha256": "a1808571b66f68b5c19f843adab98ca81265d563fb21c77523c7f585220370df",
+    "png_sha256": "d34080eac82793e5b3d4c178debaf41d3955fa259cf63af7a26e5395f8ac5f60",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit06_migrationsdiskurs-teacher.pdf": {
+    "pdf_sha256": "ece9627661a87103c83a50a55d6f6d6e719a62c4ca9c2f32c3dfc5d399ac46a1",
+    "png_sha256": "48e36e7162e42238a43b25e31768d9b3caf69086b6a731ba51ea153b77b19830",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit06_migrationsdiskurs.pdf": {
+    "pdf_sha256": "81d6f9e8636215b1df09c468db6d4f742c74e33dfd600ff6296546cf383ed805",
+    "png_sha256": "eea7eed6eaf86b77df8b2a8f09d1aa405a54bc28d62880b51b9930feda2701e7",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit06_postkoloniale-perspektiven-teacher.pdf": {
+    "pdf_sha256": "4cb9317044b2154c471bf175807483b0a44b3d0ee6afd6b38c4fdca71700eb2d",
+    "png_sha256": "a10a79105ee83121f7b0693e8438f3c128b49178b3d1affb311ce2035d61970d",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit06_postkoloniale-perspektiven.pdf": {
+    "pdf_sha256": "015f4052bf06ebe2f7475edc5cb0a1981900c77718cf14b0809a12f513a4cce4",
+    "png_sha256": "0ba58d6f9496633c7b5bbfcda42001071cb1e078a91c06d481eccdd759377633",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit06_umwelt-und-mobilitaet-teacher.pdf": {
+    "pdf_sha256": "bec8b6ab1c099c7b85ce1e79d986b1dd4f33d9ea52d531b1e16ba1f0552350b6",
+    "png_sha256": "22285e7c8d45fbe6dc065edf3d84169c5bfa2d969b084c24d66a2282a48a2946",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit06_umwelt-und-mobilitaet.pdf": {
+    "pdf_sha256": "f393b7197d407a288ec2851bd3c0518f373a98f75fea622ed182662fc79dc9d1",
+    "png_sha256": "bc5aa53da7676a3ee68be98c4805485134d1cad9605a8bdc2547a61209f94902",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit07_feste-und-traditionen-teacher.pdf": {
+    "pdf_sha256": "729b623e83c4151f7bf6eb1a0f29290ae5321e88cf6d199b1c28b23ae8b88c83",
+    "png_sha256": "1788a6bac5ab777b73f91845b554dc813316d249a1881727a4fa829b5f4bb8e5",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit07_feste-und-traditionen.pdf": {
+    "pdf_sha256": "2c51f1fef5ba8b57b0081b05ceb256d29ad406c7338726231c4676bfbb324bb4",
+    "png_sha256": "51f4c1c874d67f872b9dbf264c29e369d85a6c16f97a5ce9f55c32bea27575ed",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit07_gesundheitspolitik-teacher.pdf": {
+    "pdf_sha256": "de720e935be4207a51dc263ed8618697d31ba63faa8354ea4cefff28bd1bdb24",
+    "png_sha256": "00b6ca0bc71b56567d1a1b0a24af93a80acd6ffaff76ada3b742788dff36e658",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit07_gesundheitspolitik.pdf": {
+    "pdf_sha256": "9b2713ec66b13c858172fb616dd4d002fb6dbeac52f372535841bf604c180b55",
+    "png_sha256": "65a9f326f5f362c9d0462c2c6f0ef59c089d1f3d7f8eff40723c38d4fb53eefb",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit07_historiografie-teacher.pdf": {
+    "pdf_sha256": "117608ef6ae6ee9e05c8861a8234677df59a647c4214945c2b6ce3b1edc7b44e",
+    "png_sha256": "f891418e708eb65b9dbd83f9a238b5e0a482846d3f66680a34020a753329f2dd",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit07_historiografie.pdf": {
+    "pdf_sha256": "8fd5662dab7148ca9d65249c73ffb489af49df1c4e45327005ec8ae8886137ce",
+    "png_sha256": "851f777efacdefeddecfdb504a2b08aa084cb08f32f242a1cd188e1ef1542eda",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit07_interkulturelle-begegnung-teacher.pdf": {
+    "pdf_sha256": "8bf94cdf0c873834687c901b867367eed67c80996f395e4381582d8ae855c957",
+    "png_sha256": "77902739c92a190ff868312cbb3355533a735aca833e45bd8cc0361c44e10302",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit07_interkulturelle-begegnung.pdf": {
+    "pdf_sha256": "fc5bc16a0131487c8e487c8533483f5f762b9ddc8e21c70680d5e29a2f1986e7",
+    "png_sha256": "488821fcb60fc90c662acd097f763cf878be8e659e78388ea4756caa1b3b3879",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit07_uhrzeit-und-wochenplan-teacher.pdf": {
+    "pdf_sha256": "09ab216d70dea2a1d0da1912c00c3fea95e68fc2f86d2d7dc91d1ba9962cceb8",
+    "png_sha256": "7c9f81e756a5661221d8ccc0b07d502015426256fc59ef3c936a08a8e52299b1",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit07_uhrzeit-und-wochenplan.pdf": {
+    "pdf_sha256": "0499a9ebcac1c57e9de762d2da4f73973bdc8c5a41b6ea968c0a55b5722242e2",
+    "png_sha256": "45e81d6bcab33729979e376ecba510e955cd42c2189396455ea21765550e6789",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit08_gestern-und-vergangenheit-teacher.pdf": {
+    "pdf_sha256": "432a32753ab4836bd260a7493d083b49ba0ec02ae258e4d0ed7ff9785b883f12",
+    "png_sha256": "e5e0d1c187211bde1f91bbf50e743ce86515f8e90c6b9c4f140d2a394f461b1e",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit08_gestern-und-vergangenheit.pdf": {
+    "pdf_sha256": "f2d267780b0109927178d0e5536141c591c7bc1e77057c2e3999bfa1bc0056bd",
+    "png_sha256": "fe0b3ed82e9b56034e9cf8bdc92f370d26ca435716a034b5d66c78d6625c6ace",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit08_philosophie-fuer-informierte-laien-teacher.pdf": {
+    "pdf_sha256": "a3d08880cbf5741482bd3fcb4dad3a402dca17280d9e7be20246c111f8d3216a",
+    "png_sha256": "18daebed4ac23fbda6a4fb448789e1a239c243d6bea129f9457f068d60260687",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit08_philosophie-fuer-informierte-laien.pdf": {
+    "pdf_sha256": "f43f0fb87f1a01b275f5fee9614352c1dc1786c003f7fd2ff1b524b12b9f159d",
+    "png_sha256": "a440d1d53bfffc229e97ccbbdb96c5ecae01b76d039f1212470f841c5634a34c",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit08_stadt-und-land-teacher.pdf": {
+    "pdf_sha256": "42621c0680624fcc9ea3fee2a33953320bcafd8606a19f14f0e28e4706932510",
+    "png_sha256": "cf166d250a480d2aa645b711d6a1ad791803f70bfed0c785bca9e95fb4162645",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit08_stadt-und-land.pdf": {
+    "pdf_sha256": "1398e0901be840249c1efad5e86bea389625ecd4c654abb7b0689fe8e3afdd48",
+    "png_sha256": "742b56f0cbfff36b0c47d95b42029dc1d8d3850417338dbb7d11d1e74cd5390f",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit08_umweltpolitik-teacher.pdf": {
+    "pdf_sha256": "145928fe04110ea2cf7e3802adf385609ba9b56be6111ca1d0f063f5a1105f49",
+    "png_sha256": "c25449e8c7a4a24cb9bfd4ad0d11144638390eda2786bb403954392562c4515f",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit08_umweltpolitik.pdf": {
+    "pdf_sha256": "081f32808306d274cb6f54cf38019f2fe57bd77cfbb165d4eed67c6454b8ba7d",
+    "png_sha256": "92ca393801652e25fa57c9886a93a45eababa0e0dd99952859d79349f6f793c7",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit08_wetter-und-jahreszeiten-teacher.pdf": {
+    "pdf_sha256": "136093c09f60ffc716798c379f8d8fc24b69a45984cda1382040cdab880c89d3",
+    "png_sha256": "213cda635d10193cf6d06ab65ea0ca8c8ac6d896528ad044723f898a54c37102",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit08_wetter-und-jahreszeiten.pdf": {
+    "pdf_sha256": "5c739009824fccb8612b246bb7f128fb8755ef450a3ce9c6099e959d87f721cc",
+    "png_sha256": "571fc6ada897291e31b106f2e536a2c8af50841f24ac7e42724f888fc3329456",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit09_bildungsdebatten-teacher.pdf": {
+    "pdf_sha256": "a65f7024c5d23f31ac808afec7fbda24d2da45efd5432b8bf8cb36ecd00fa5de",
+    "png_sha256": "832c27128c3ad8aa64e9d840c9d2e1fb55afbf0eb46380eb4856724373d14b5c",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit09_bildungsdebatten.pdf": {
+    "pdf_sha256": "f25449db8099acd19d02270c807fa9d10f8020c0f5afb9c9c0cc170bc5c9a225",
+    "png_sha256": "2cd6a2a29a54fe84df12233da5302949f079227a62b67ff0dcae0680d7ecc984",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit09_fachsprachen-wirtschaft-medizin-recht-teacher.pdf": {
+    "pdf_sha256": "c55b5295cb20fb6dbd5e1c1b69fafec1c34526eb875ebabed473b7b2557c6c5e",
+    "png_sha256": "649b1fc233c7674e154ab4644475afa465bdd50b119e91e4fc00e7dd00dedd20",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit09_fachsprachen-wirtschaft-medizin-recht.pdf": {
+    "pdf_sha256": "fc703df6e1964fc0f88e983c95e34cc5d91c9a47e1bb44d53eb4c4106bef9e2d",
+    "png_sha256": "fa1096c6ca79db5e2df279a38e3ccff01891bb8a88fa093d9bc104b8f4cb1730",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit09_koerper-und-gesundheit-teacher.pdf": {
+    "pdf_sha256": "d15368e26a48389b95e9a8944d50baf58155b641cc4efbfdee92aee27c51ae8e",
+    "png_sha256": "6009d6b758883632df0e0704f9230caf271f16a399665a83a9d13d4f9186477b",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit09_koerper-und-gesundheit.pdf": {
+    "pdf_sha256": "69358ac425da4bdfe71d61dd604b2d12f62a029832f833daa8572c1f5c5cf5f8",
+    "png_sha256": "3342b6609edac9a3209f7eb754c44b34cd9de4101ac83b80a1ca9fcf3735d34f",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit09_konsum-und-verbraucherschutz-teacher.pdf": {
+    "pdf_sha256": "a02c10cbbf8a8a732b27228f7e21db3e420221863f511183389fab7aaba68f2a",
+    "png_sha256": "c591e6dc4aea5c5825e9e439425b26ba60c07907f3b8cbc91e30022015a45157",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit09_konsum-und-verbraucherschutz.pdf": {
+    "pdf_sha256": "33fd24fb6de135aaffcf611ad5f9cec911e8b430ea79c6d2b3d59790b4fe7fc9",
+    "png_sha256": "c9349d1033fd19f78a4c2d2cf73a596df04c31073a956dea9d15b66f9c64cc76",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit09_plaene-und-zukunft-teacher.pdf": {
+    "pdf_sha256": "4323c1d5a989c8360a26b9fa9681227156f36cd03290697232d6fd378e045150",
+    "png_sha256": "f5ba714846854b7a8936a6e70267a2dc0f36a52e6f8dfc2edff1599a35db4f1a",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit09_plaene-und-zukunft.pdf": {
+    "pdf_sha256": "271814e7c180f1a19f2112a65a8b2825ce2643f75f02f8911e229389bed4a05f",
+    "png_sha256": "a9230dbfc34b796537670e231803c478ce48b151abdd0771df06aa73798f2bf5",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit10_ethik-digitaler-technologien-teacher.pdf": {
+    "pdf_sha256": "435ccce7bd1d47e5a95ad300c27503d0308275a982201547ac4db115282f2c1f",
+    "png_sha256": "b868c35c4948e62ffceaa5be6ce217bf97bb2fb71d82a1950ff5220ebc544021",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit10_ethik-digitaler-technologien.pdf": {
+    "pdf_sha256": "b1d72b241eb4c4936c7c4e4e16e949a087b4df46eb24d246fed3b05ca75ef168",
+    "png_sha256": "3e080c18d270a2b5ace16dde04c39cf91160ea7bbebe411ae609bd05b6326541",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit10_medien-im-alltag-teacher.pdf": {
+    "pdf_sha256": "61770dd3265d6e08c9e7bf5c1e0c26fd787db30fd425dfdfbc7131f844d0d7f8",
+    "png_sha256": "d387e90ae8417749826b6b26b5f4de9789098fa5e66b3fcb78bde52954297fa9",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit10_medien-im-alltag.pdf": {
+    "pdf_sha256": "473cc350ad836ffb3604c41af6d837ed7dcf5164f74a68e9dff1e8027ecd72a4",
+    "png_sha256": "5cd97bd469db4a23330d7e5822077e6f35db2c60c129629cdd63a32d5fa2b879",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit10_mein-beruf-teacher.pdf": {
+    "pdf_sha256": "899769c1a44e58852ab4ec0b455e0a90e99f13038a16dbd0203f996eb11f9e35",
+    "png_sha256": "0c2ff45cc2b7eb609b90866ea01c557e0d14a35111cc57bbf16f958caa9eba5c",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit10_mein-beruf.pdf": {
+    "pdf_sha256": "7360a935f28cdc48bfbd16af6f06eac36877e342bf7cac1d9e474495d68f3a79",
+    "png_sha256": "9b556f635368b4c695780b98738f6ab78d1054ba352485beb6e7d4cd291b8228",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit10_politik-und-teilhabe-teacher.pdf": {
+    "pdf_sha256": "0dec68898c8218c463bcf953f4df818aed4e2cd49cbaf406ee237b73fe70d522",
+    "png_sha256": "d7f1e0fd9dfa4bca913108e81157ac403be2a9f4b40be6353409e1193809cea1",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit10_politik-und-teilhabe.pdf": {
+    "pdf_sha256": "246e33ebbd08403e27e056a26fdf897bb89c5edcdb70aa3cf7d23272670fb04a",
+    "png_sha256": "36b6a81a919b66f792ac2aa914c7664147a2f44574188bb9fc33428946f2e651",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit10_stilistik-und-rhetorik-teacher.pdf": {
+    "pdf_sha256": "58857f0f4f9744e9658f3f139e7048a977ea33008cddcb3d4bc205181f0d96d7",
+    "png_sha256": "c0326eab704bd7991c6ca4a909893a3afc9d8fa854b0e3f983e7cbb1f14a7371",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit10_stilistik-und-rhetorik.pdf": {
+    "pdf_sha256": "a30fb4273a0e76b9f91f5636249b90facd909cf1c2bb21336d0e98ab3547a9bb",
+    "png_sha256": "7e616127815874a973cd3d3066b88e80925f9459993754863d35dd1ca0d7799d",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit11_literarische-moderne-teacher.pdf": {
+    "pdf_sha256": "138d2535042930dd05cfa496bd7b82f3f40bb1aba666cf64f6a63e20184886a2",
+    "png_sha256": "c6cffbd7bf07000412538e924fc768edf7cf64a2d43b9a8b2c93bd57ce0150a0",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit11_literarische-moderne.pdf": {
+    "pdf_sha256": "d5b015b07e715bb5f48e177135b16e1675aa728559e9ae002323c056117b4d25",
+    "png_sha256": "4770d3cde36e68daae43928bd169aa7425fedeb9e1f2522a5cabf560084a33ee",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit11_meine-freizeit-teacher.pdf": {
+    "pdf_sha256": "51558a15fc084b308dcf1a1838bc31172f852919c59b8c65d359bdb45f9cff34",
+    "png_sha256": "f248101e7922335de9b08507a605ea49b5981c75ac08e157d0e488a1e0b9ff1f",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit11_meine-freizeit.pdf": {
+    "pdf_sha256": "6ee4c470c34fc5b93e39ebff7b17c3614eeec32bfdf31f9f60310fdd95d4b2ab",
+    "png_sha256": "c0594b436f68d8f90848de7d5481e741b975b98b7949fa4dc6432dc7c01688a0",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit11_oekonomie-fuer-laien-teacher.pdf": {
+    "pdf_sha256": "838dc78e651fe8365d3b5de52e50750c993515102b66e17aaa996be87920d942",
+    "png_sha256": "e1a7416efc42f4f3d863f8ada5f7f376375c94b126acf00b824d61f524e5c99a",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit11_oekonomie-fuer-laien.pdf": {
+    "pdf_sha256": "4e2d0f6a85d687a9a192630c3d51e19254d6346eee21c529f3ff1b76bd375e45",
+    "png_sha256": "ff14d9cf8ef4902c0c20f34a9f5d7a89bd3579ac0a45525e8c896926aeb24c4d",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit11_persoenliche-beziehungen-teacher.pdf": {
+    "pdf_sha256": "4d2c300e6dbb04fdca3c4882a8fb1655c53a4cbbb9de81f47cf69dd6e49b495e",
+    "png_sha256": "d9001aa95ce0aea684c8a2cd7401c9c549c5a93a96214dd317d01f2eb896ba08",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit11_persoenliche-beziehungen.pdf": {
+    "pdf_sha256": "8014c534ee12b23df96cf002188f082a7b13f77e6a4216e953f1cc3a1eb292f5",
+    "png_sha256": "eb051801ade5c66228cce43fdf074a37d2a7fe4ea32b58b6f50de92a1fecb985",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit11_umwelt-und-alltag-teacher.pdf": {
+    "pdf_sha256": "62ab80dcd90c35aed5b29ef4ee77e52fcfc963086b63d44c0a77936feb9df5cd",
+    "png_sha256": "8ba10be2dc896192ad9de0041f66f79315c0e412905e37673aab3105eea933e7",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit11_umwelt-und-alltag.pdf": {
+    "pdf_sha256": "9909167aab613d7ee62e77ec4d1b51836580d97a83e670dac08a6109a947f694",
+    "png_sha256": "bc08a8be43418f025471bdc52c83aadfdc1edee8214421b67d810dc5dae7ce7a",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit12_freundschaft-und-familiengeschichte-teacher.pdf": {
+    "pdf_sha256": "6452934a892a5d8d35f239ef6e97fe7d2cad80b801932b009b8f7afbc338ca54",
+    "png_sha256": "2f03be08fc62be039af29cb3d8a657ba03bdc2d6b0771a194ef49770c9b9965f",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit12_freundschaft-und-familiengeschichte.pdf": {
+    "pdf_sha256": "66089ecb88051627fa26c1aa8eb6d9722d0a25d1bbfee06388e5979a20b6f724",
+    "png_sha256": "5bce35e74416359a63bf445e2ec080eeb9f1e3e35a221d99abacc33378f73bae",
+    "standard": "1000px",
+    "width": 1000
   },
   "static/materials/worksheets/unit12_gegenwartsliteratur-teacher.pdf": {
-    "pdf_sha256": "6e62c99eb3a6f9483be692f9bef50dff24cae3ff1a2a83c5e99d3b4cfc7dc21a",
-    "png_sha256": "ee9943e09624f0835af7760bb6f0b3469542510b6f843038b42efa25f6f53f24",
-    "width": 1000,
-    "standard": "1000px"
+    "pdf_sha256": "831618f4f2fbdc8ecbacc276907aae65666d0e57ae28ce0bb1f56d765cded28a",
+    "png_sha256": "9d3b6333212b02261faa3c54c3f5ada53cc8b6803462ba9575eb169dfb70f6fb",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit12_gegenwartsliteratur.pdf": {
+    "pdf_sha256": "906305b20c266ea9fd6faf5001c92c78bc36646ca6b5111416a00f610f729002",
+    "png_sha256": "94f52dc590c9bfc0641311386e9c521b8886a735e3c53d95e64b6eea2d16d4ef",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit12_literarische-perspektiven-teacher.pdf": {
+    "pdf_sha256": "9d14c4abf74eab1041734f910d5634e98821b6285d64d5b13fc91f1b75f6de5a",
+    "png_sha256": "0462568facdf96f5c002da2352630f76186be766c9e9632a4526d6162f6bc696",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit12_literarische-perspektiven.pdf": {
+    "pdf_sha256": "315ecae53cecceefec2c99c492836fb7ff51609afbb866bf79a2cb315f35a55c",
+    "png_sha256": "e2db44e7ab8ad3ab8c8517fdb8ae929e02834d35d7beabcae6cb33767b342100",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit12_reisen-und-unterwegs-teacher.pdf": {
+    "pdf_sha256": "aa82f61a0f04e545478b8d556f9bd6db2a9b3f860cf01649c94ab81eedae86a1",
+    "png_sha256": "8ee040c59ee11b686fcf268f12ca7b06a8364ce69fb81b16d9e15e507d339889",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit12_reisen-und-unterwegs.pdf": {
+    "pdf_sha256": "f8691572420fdff2fb45c6ea9d23cce97cd66a271b0648fc6cc726c6bbca263f",
+    "png_sha256": "397e8c7797d90caa1f161cf254c3f985ad120b091d8580ee20f427c84a87e146",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit12_zukunftsvisionen-teacher.pdf": {
+    "pdf_sha256": "e63477c9292e54cf5fbc53343032d3a34138c8f1aaa81cafd5f2942f7b8e4b7c",
+    "png_sha256": "37dadef6ba9eeb8e3b66e11cd83d376afdd4edfbd924444200d1d04aec4b6376",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/unit12_zukunftsvisionen.pdf": {
+    "pdf_sha256": "7946f442d22a91b0129aa73d822f52ff29728740dfbc5bc91fc2ee6a75cbafdc",
+    "png_sha256": "7bff2bbc0c87e169cedd7e9f3c94823fc9b4514910af09977b9f3aefc26c0c7e",
+    "standard": "1000px",
+    "width": 1000
   }
 }
