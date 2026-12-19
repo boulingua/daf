@@ -2,7 +2,7 @@
 // the lesson markup, answer logic, links and form values intact.
 (() => {
   "use strict";
-  const config = {"source": "de", "course": "de", "version": "b7835583df", "reference": true, "mixed": false};
+  const config = {"source": "de", "course": "de", "version": "e4400fd638", "reference": true, "mixed": false};
   const root = new URL("../", document.currentScript.src);
   const preference = "boulingua.explanations.v1";
   const label = {
@@ -98,7 +98,14 @@
       record.set(key, item);
     }
     const token = normalize(item.original);
-    const value = dictionary && Object.hasOwn(dictionary, token) ? dictionary[token] : null;
+    let value = dictionary && Object.hasOwn(dictionary, token) ? dictionary[token] : null;
+    // In a split learning objective the examples stay in German.
+    if (!key && token === "Ich kann" && node.parentElement.matches("li") &&
+        node.nextElementSibling?.matches("em")) {
+      if (active === "en") value = "I can use";
+      if (active === "fr") value = "Je peux employer";
+    }
+    if (!key && node.parentElement.closest("article") && /_{3}/.test(token)) return;
     const result = value ? item.original.replace(/\S(?:[\s\S]*\S)?/u, () => value) : item.original;
     if (result !== text) {
       if (key) node.setAttribute(key, result);
