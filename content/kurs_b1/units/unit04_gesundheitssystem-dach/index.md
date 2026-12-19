@@ -366,7 +366,7 @@ nicht als tagesaktuelle Beratung.
 
 ## Quellen
 
-- [GKV-Spitzenverband — Grundprinzipien der GKV](https://www.gkv-spitzenverband.de/krankenversicherung/kv_grundprinzipien/selbstverwaltung_gkv/gkv_selbstverwaltung_1.jsp): rund 90 Prozent der Bevölkerung gesetzlich versichert.
+- [GKV-Spitzenverband — Selbstverwaltung, Solidarität und Sachleistung](https://www.gkv-spitzenverband.de/krankenversicherung/gkv-selbstverwaltung-36843.html): rund 90 Prozent der Bevölkerung gesetzlich versichert.
 - [Bundesgesundheitsministerium — Finanzierung der GKV](https://www.bundesgesundheitsministerium.de/finanzierung-gkv): Beiträge, Bundeszuschuss und hälftige Finanzierung für Beschäftigte.
 - [Österreichische Sozialversicherung — Sozialversicherung NEU](https://www.sozialversicherung.gv.at/cdscontent/?contentid=10007.853102): neun Gebietskrankenkassen seit 1.1.2020 in der ÖGK.
 - [ÖGK — Ihr Beitrag](https://www.sozialversicherung.gv.at/cdscontent/?contentid=10007.870462&portal=oegkportal): regulärer Krankenversicherungsbeitrag für Dienstnehmer 7,65 Prozent, aufgeteilt in 3,87 und 3,78 Prozent (Stand 2026).
