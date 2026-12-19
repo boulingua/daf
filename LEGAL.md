@@ -30,7 +30,7 @@ einer Seite `vgwort_pixel: "<token>"` gesetzt ist.
 
 ### Workflow pro zählpflichtige Seite
 
-1. **Token besorgen**: in [VG Wort T.O.M.](https://tom.vgwort.de/)
+1. **Token besorgen**: in [VG WORT – Urheber und Verlage](https://vgwort.de/portale)
    neue Zählmarke ziehen. Eine Marke ist **single-use**:
    genau ein Werk, nicht wiederverwenden.
 2. **Mindestlänge prüfen**: das Werk muss mindestens

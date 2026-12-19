@@ -373,8 +373,8 @@ geschlossenem Buch und beantworten danach Aufgabe 1.
   <https://www.bibb.de/en/147679.php>,
   öffentlich zugängliche Behördeninformation *(zur Bestätigung der
   Zahl anerkannter Ausbildungsberufe).*
-- **Weiterführend, nicht zitiert:** DAAD — Studieren in
-  Deutschland, <https://www.daad.de/de/> · OeAD — Studieren in
+- **Weiterführend, nicht zitiert:** Bundesagentur für Arbeit — Studium
+  in Deutschland, <https://www.arbeitsagentur.de/bildung/studium> · OeAD — Studieren in
   Österreich, <https://oead.at/>.
 
 *Hinweis: Alle Lese- und Beispieltexte in dieser Einheit sind

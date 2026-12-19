@@ -13,12 +13,10 @@ DAF · BEWERTUNGSRASTER · A1–C1
 
 </div>
 
-Die offiziellen Bewertungsraster für **Schreiben** und
-**Sprechen** auf den fünf Stufen — in einer einheitlichen
-Tabellenform. Vollständig ausformulierte Skalen liegen in den
-fünf YAML-Dateien unter
-[`_resources/`](https://github.com/boulingua/daf/tree/main/_resources):
-`format_a1.yml` bis `format_c1.yml`.
+Hier finden Sie die Bewertungskriterien für **Schreiben** und
+**Sprechen** von A1 bis C1. Die Tabellen helfen Ihnen, Ihre
+Übungsleistungen einzuschätzen und sich auf die nächste Aufgabe
+vorzubereiten.
 
 ## Pass-Schwellen kompakt
 
@@ -95,18 +93,11 @@ vertieft. Über alle 60 Einheiten ergibt das:
 
 → siehe [Übersicht](/uebersicht/) für die genaue Zuordnung.
 
-## Pflicht-Lektüre
+## Offizielle Prüfungen
 
-Diese Tabelle ist eine Kompaktfassung. Für Prüfungsdurchführung
-und offizielle Bewertung ist immer die jeweilige
-*„Prüfungsziele, Testbeschreibung“* bzw. *„Modellsatz“*-Publikation
-des Prüfungsanbieters maßgeblich. Direktverweise:
-
-- [`_resources/format_a1.yml`](https://github.com/boulingua/daf/blob/main/_resources/format_a1.yml)
-- [`_resources/format_a2.yml`](https://github.com/boulingua/daf/blob/main/_resources/format_a2.yml)
-- [`_resources/format_b1.yml`](https://github.com/boulingua/daf/blob/main/_resources/format_b1.yml)
-- [`_resources/format_b2.yml`](https://github.com/boulingua/daf/blob/main/_resources/format_b2.yml)
-- [`_resources/format_c1.yml`](https://github.com/boulingua/daf/blob/main/_resources/format_c1.yml)
+Für eine Prüfung gelten die aktuellen Vorgaben des jeweiligen
+Anbieters. Die [Literaturübersicht](/literatur/) nennt die
+Prüfungswerke und Modellsätze, an denen sich die Übungen orientieren.
 
 ## Siehe auch
 

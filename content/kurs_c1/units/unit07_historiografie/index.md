@@ -392,7 +392,7 @@ vorlesen (Sprecher-für-Sprecher).
 - *Erinnerungskultur* — de.wikipedia.org (Version 2026), <https://de.wikipedia.org/wiki/Erinnerungskultur>, Lizenz: CC-BY-SA 4.0.
 - *Kulturelles Gedächtnis* — de.wikipedia.org (Version 2026), <https://de.wikipedia.org/wiki/Kulturelles_Ged%C3%A4chtnis>, Lizenz: CC-BY-SA 4.0.
 - *Geschichten der romanischen und germanischen Völker 1494–1514*, Vorrede („wie es eigentlich gewesen“) — Leopold von Ranke (1824), gemeinfrei (Autor gest. 1886); Digitalisat: <https://www.deutschestextarchiv.de/ranke_geschichten_1824>, Lizenz: Public Domain.
-- *Vom Nutzen und Nachtheil der Historie für das Leben* — Friedrich Nietzsche (1874), gemeinfrei (Autor gest. 1900); Text: <https://www.projekt-gutenberg.org/nietzsch/hist/hist.html>, Lizenz: Public Domain.
+- *Vom Nutzen und Nachtheil der Historie für das Leben* — Friedrich Nietzsche (1874), gemeinfrei (Autor gest. 1900); Text: <https://projekt-gutenberg.org/authors/friedrich-wilhelm-nietzsche/books/unzeitgemaesse-betrachtungen/chapter/3/>, Lizenz: Public Domain.
 - *Erinnerungskulturen* (Fachbegriff-Kontext) — Christoph Cornelißen, Docupedia-Zeitgeschichte, <https://docupedia.de/zg/Erinnerungskulturen>, Lizenz: CC-BY-NC-ND 3.0 DE (nur referiert/paraphrasiert, nicht zitiert).
 
 > *Hinweis: Alle Fließtexte (Einstieg, Hörtext, Beispielsätze) sind

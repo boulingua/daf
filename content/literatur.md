@@ -28,7 +28,7 @@ denen sich die Arbeit orientiert.
   Langenscheidt (2001). ISBN 3-468-49469-6.
 - *Gemeinsamer europäischer Referenzrahmen für Sprachen:
   Begleitband* (2020).
-  <https://www.europaeischer-referenzrahmen.de/>
+  <https://www.klett-sprachen.de/gemeinsamer-europaeischer-referenzrahmen-fuer-sprachen/t-1479/9783126769990>
 
 Die Formulierungen unter `cefr_can_do:` im Front Matter einer
 Einheit sind eigene, am GER-Begleitband 2020 orientierte

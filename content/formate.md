@@ -39,8 +39,6 @@ In [G+M](/track_gm/) und [E](/track_e/) arbeiten Sie mit zwei kurzen Texten. Fü
 - **Punkte:** 100 gesamt, je Modul 25, Bestehen bei 60 %.
 - **Prüfungsform Sprechen:** Gruppenprüfung (max. 4
   Teilnehmende, 2 Prüfende), 15 Minuten, keine Vorbereitungszeit.
-- **Format-Spezifikation:**
-  [`_resources/format_a1.yml`](https://github.com/boulingua/daf/blob/main/_resources/format_a1.yml).
 
 ### A2 <span class="cefr-badge a2">A2</span>
 
@@ -49,8 +47,6 @@ In [G+M](/track_gm/) und [E](/track_e/) arbeiten Sie mit zwei kurzen Texten. Fü
   Schreiben + 15 Min Sprechen (Paarprüfung).
 - **Punkte:** 100 gesamt, je Modul 25, Bestehen bei 60 %.
   Rohpunkte in Lesen/Hören/Schreiben werden mit 1,25 multipliziert.
-- **Format-Spezifikation:**
-  [`_resources/format_a2.yml`](https://github.com/boulingua/daf/blob/main/_resources/format_a2.yml).
 
 ### B1 (modular) <span class="cefr-badge b1">B1</span>
 
@@ -60,8 +56,6 @@ In [G+M](/track_gm/) und [E](/track_e/) arbeiten Sie mit zwei kurzen Texten. Fü
 - **Punkte:** **je Modul 100**, Bestehen bei 60 %.
 - **Sprechen-Teile:** Planung (4 Leitpunkte) · Präsentation (5 Folien)
   · Feedback und Rückfragen.
-- **Format-Spezifikation:**
-  [`_resources/format_b1.yml`](https://github.com/boulingua/daf/blob/main/_resources/format_b1.yml).
 
 ### B2 (modular) <span class="cefr-badge b2">B2</span>
 
@@ -72,8 +66,6 @@ In [G+M](/track_gm/) und [E](/track_e/) arbeiten Sie mit zwei kurzen Texten. Fü
   Satzeinsetzung in Sachtext, Meinungszuordnung, Regeln/Instruktionen.
 - **Sprechen:** Vortrag (ca. 4 Min pro Person) + Diskussion
   (pro/kontra, ca. 5 Min).
-- **Format-Spezifikation:**
-  [`_resources/format_b2.yml`](https://github.com/boulingua/daf/blob/main/_resources/format_b2.yml).
 
 ### C1 (modular) <span class="cefr-badge c1">C1</span>
 
@@ -83,29 +75,20 @@ In [G+M](/track_gm/) und [E](/track_e/) arbeiten Sie mit zwei kurzen Texten. Fü
 - **Anspruch:** Populärwissenschaft, Fachinterview,
   Dreier-Diskussion, Kontroversdebatte. Schreiben: Forumsbeitrag
   ~230 Wörter + E-Mail ~120 Wörter, je mit vier Sprachfunktionen.
-- **Format-Spezifikation:**
-  [`_resources/format_c1.yml`](https://github.com/boulingua/daf/blob/main/_resources/format_c1.yml).
 
 ## Wie diese Seite die Formate verwendet
 
-1. **Format-YAMLs als interne Referenz.** Die fünf YAML-Dateien
-   unter `_resources/` legen pro Stufe alle strukturellen
-   Parameter fest: Anzahl Teile, Aufgabentypen, Itemzahl, Zeiten,
-   Punkteverteilung, Bewertungsschemata.
-2. **Pro Einheit ein vertiefter Modulfokus.** Jede Einheit eines
-   Kurses vertieft eines der vier Module (Lesen / Hören /
-   Schreiben / Sprechen). Über 12 Einheiten ergibt das mindestens
-   zwei Einheiten pro Modul.
-3. **Original-Aufgaben-Impulse („Stimuli“), formal an den GER-Stufen orientiert.** Das
-   Prüfungsbeispiel einer Einheit hat Anzahl und Typ der Aufgaben
-   so, wie die YAML-Datei es vorsieht — die Texte sind aber
-   original und frei lizenziert. Die Formate orientieren sich an
-   den im [Literaturverzeichnis](/literatur/) genannten
-   Prüfungswerken, ohne deckungsgleich zu sein.
-4. **Bewertungsraster aus der YAML.** Die YAMLs tragen die
-   A-bis-E-Skalen für Schreiben und Sprechen jeder Stufe. Die
-   Einheiten übernehmen die Bewertungskriterien („Rubriks“) in ihren
-   Bewertungsraster-mit-Musterantworten-Callouts („Erwartungshorizont“).
+1. **Aufbau und Zeiten.** Die Übersicht oben zeigt für jede Stufe die
+   Aufgabentypen, die Dauer und die Punkteverteilung.
+2. **Übungsschwerpunkte.** Jede Einheit vertieft eines der vier Module
+   Lesen, Hören, Schreiben oder Sprechen. In jedem der fünf Kurse
+   umfasst der Lernweg zwölf Einheiten.
+3. **Prüfungsbeispiele.** Die Aufgaben verwenden eigene Texte und
+   orientieren sich an den im [Literaturverzeichnis](/literatur/)
+   genannten Prüfungswerken. Sie bilden keine offizielle Prüfung nach.
+4. **Bewertung.** Die [Bewertungsraster](/anhaenge/bewertungsraster/)
+   zeigen, worauf es beim Schreiben und Sprechen ankommt. Zu den
+   Aufgaben finden Sie in den Einheiten passende Musterantworten.
 
 ## Weiterführend
 
