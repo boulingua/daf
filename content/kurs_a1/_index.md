@@ -127,62 +127,45 @@ Modul: Lesen. Fahrplan, Schilder, Postkarte.
 
 ## Prüfungsziel
 
-**GER-Prüfung A1: GER-Prüfung A1** — eine schriftliche
+**Übungsformat A1** — eine schriftliche
 Prüfung (Hören + Lesen + Schreiben, je 25 P.) plus mündliche
 Gruppenprüfung Sprechen (25 P.). Gesamtdauer ca. 80 Min,
 Bestehensgrenze 60 P. (60 %).
 
 Details: [Prüfungsformate](/formate/) ·
-Rohdaten in
-[`_resources/format_a1.yml`](https://github.com/boulingua/daf/blob/main/_resources/format_a1.yml).
+[Bewertungsraster für Schreiben und Sprechen](/anhaenge/bewertungsraster/).
 
 ## Modul-Abdeckung
 
 | Modul     | Einheiten |
 |-----------|-----------|
-| Lesen     | 2, 5, 12  |
-| Hören     | 3, 6, 8   |
-| Schreiben | 4, 7, 10  |
-| Sprechen  | 1, 9, 11  |
+| Lesen | 2, 5, 12 |
+| Hören | 3, 6, 8 |
+| Schreiben | 4, 7, 10 |
+| Sprechen | 1, 9, 11 |
+
+## Wochenplan
+
+Für einen Kurs über zwölf Wochen bearbeiten Sie jede Woche eine Einheit.
+Wählen Sie ein Thema, um direkt zu den Aufgaben zu gelangen.
+
+| Woche | Thema und Aufgaben | Schwerpunkt | Prüfungsmodul |
+|------:|:------------------|:------------|:--------------|
+| 1 | [Begrüßung und Name](/kurs_a1/units/unit01_begruessung-und-name/) | Sprechen | Sprechen |
+| 2 | [Meine Familie](/kurs_a1/units/unit02_meine-familie/) | Lesen, Sprechen | Lesen |
+| 3 | [Woher kommst du?](/kurs_a1/units/unit03_woher-kommst-du/) | Hören, Sprechen | Hören |
+| 4 | [Meine Wohnung](/kurs_a1/units/unit04_meine-wohnung/) | Lesen, Schreiben | Schreiben |
+| 5 | [Essen und trinken](/kurs_a1/units/unit05_essen-und-trinken/) | Lesen, Sprechen | Lesen |
+| 6 | [Einkaufen und Preise](/kurs_a1/units/unit06_einkaufen-und-preise/) | Hören, Sprechen | Hören |
+| 7 | [Uhrzeit und Wochenplan](/kurs_a1/units/unit07_uhrzeit-und-wochenplan/) | Lesen, Schreiben | Schreiben |
+| 8 | [Wetter und Jahreszeiten](/kurs_a1/units/unit08_wetter-und-jahreszeiten/) | Hören, Sprechen | Hören |
+| 9 | [Körper und Gesundheit](/kurs_a1/units/unit09_koerper-und-gesundheit/) | Lesen, Sprechen | Sprechen |
+| 10 | [Mein Beruf](/kurs_a1/units/unit10_mein-beruf/) | Sprechen, Schreiben | Schreiben |
+| 11 | [Meine Freizeit und Hobbys](/kurs_a1/units/unit11_meine-freizeit/) | Hören, Sprechen | Sprechen |
+| 12 | [Reisen und unterwegs](/kurs_a1/units/unit12_reisen-und-unterwegs/) | Lesen, Schreiben | Lesen |
 
 ## Weiter
 
-- [Wochenplan des Kurses](/kurs_a1/)
-- [Übersicht aller 60 Einheiten](/uebersicht/)
+- [Alle Kurse und Einheiten](/uebersicht/)
 - [Prüfungsformate](/formate/)
 - [Zurück zur Startseite](/)
-
-<div class="hero-kicker">
-
-KURS A1 · WOCHENPLAN
-
-</div>
-
-# Kurs A1 — Die zwölf Einheiten
-
-{{< callout type="note" >}}
-**Stand des gestützten Lernens („Scaffold“).** Dieser Wochenplan wird in Phase 2 aus dem
-Themenplan `_resources/curriculum_outline.yml` generiert. Derzeit
-sind nur die Einheit-Plätze reserviert.
-
-{{< /callout >}}
-
-| Woche | Einheit | Thema | Skill-Fokus | Prüfungsmodul |
-|------:|:-------:|:------|:------------|:-------------|
-|  1    | Einheit 1  | _TBD_ | _TBD_ | _TBD_ |
-|  2    | Einheit 2  | _TBD_ | _TBD_ | _TBD_ |
-|  3    | Einheit 3  | _TBD_ | _TBD_ | _TBD_ |
-|  4    | Einheit 4  | _TBD_ | _TBD_ | _TBD_ |
-|  5    | Einheit 5  | _TBD_ | _TBD_ | _TBD_ |
-|  6    | Einheit 6  | _TBD_ | _TBD_ | _TBD_ |
-|  7    | Einheit 7  | _TBD_ | _TBD_ | _TBD_ |
-|  8    | Einheit 8  | _TBD_ | _TBD_ | _TBD_ |
-|  9    | Einheit 9  | _TBD_ | _TBD_ | _TBD_ |
-| 10    | Einheit 10 | _TBD_ | _TBD_ | _TBD_ |
-| 11    | Einheit 11 | _TBD_ | _TBD_ | _TBD_ |
-| 12    | Einheit 12 | _TBD_ | _TBD_ | _TBD_ |
-
-## Siehe auch
-
-- [Kurs A1 — Startseite](/kurs_a1/)
-- [Prüfungsformate](/formate/)

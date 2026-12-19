@@ -134,54 +134,39 @@ Schreiben 75 Min · Sprechen ca. 20 Min Paarprüfung. Je Modul
 100 Punkte, Bestehen bei 60.
 
 Details: [Prüfungsformate](/formate/) ·
-[`_resources/format_c1.yml`](https://github.com/boulingua/daf/blob/main/_resources/format_c1.yml).
+[Bewertungsraster für Schreiben und Sprechen](/anhaenge/bewertungsraster/).
 
 ## Modul-Abdeckung
 
 | Modul     | Einheiten   |
 |-----------|-------------|
-| Lesen     | 1, 6, 9     |
-| Hören     | 3, 7, 12    |
-| Schreiben | 2, 5, 8     |
-| Sprechen  | 4, 10, 11   |
+| Lesen | 1, 6, 9 |
+| Hören | 3, 7, 12 |
+| Schreiben | 2, 5, 8 |
+| Sprechen | 4, 10, 11 |
+
+## Wochenplan
+
+Für einen Kurs über zwölf Wochen bearbeiten Sie jede Woche eine Einheit.
+Wählen Sie ein Thema, um direkt zu den Aufgaben zu gelangen.
+
+| Woche | Thema und Aufgaben | Schwerpunkt | Prüfungsmodul |
+|------:|:------------------|:------------|:--------------|
+| 1 | [Literarisches Argumentieren: Was kann ein Text beweisen?](/kurs_c1/units/unit01_literarisches-argumentieren/) | Lesen, Sprechen | Lesen |
+| 2 | [Politische Diskursanalyse](/kurs_c1/units/unit02_politische-diskursanalyse/) | Lesen, Schreiben | Schreiben |
+| 3 | [Wissenschaftstheorie: Was ist Erkenntnis?](/kurs_c1/units/unit03_wissenschaftstheorie/) | Hören, Sprechen | Hören |
+| 4 | [Ästhetik und Urteil](/kurs_c1/units/unit04_aesthetik-und-urteil/) | Lesen, Sprechen | Sprechen |
+| 5 | [Identität und Sprache: Mehrsprachigkeit als Ressource](/kurs_c1/units/unit05_identitaet-und-sprache/) | Lesen, Schreiben | Schreiben |
+| 6 | [Postkoloniale Perspektiven im deutschsprachigen Raum](/kurs_c1/units/unit06_postkoloniale-perspektiven/) | Lesen, Sprechen | Lesen |
+| 7 | [Historiografie: Wem gehört das Narrativ?](/kurs_c1/units/unit07_historiografie/) | Hören, Sprechen | Hören |
+| 8 | [Philosophie für informierte Laien](/kurs_c1/units/unit08_philosophie-fuer-informierte-laien/) | Lesen, Schreiben | Schreiben |
+| 9 | [Fachsprachen: Wirtschaft, Medizin, Recht im Vergleich](/kurs_c1/units/unit09_fachsprachen-wirtschaft-medizin-recht/) | Sprachmittlung, Lesen | Lesen |
+| 10 | [Stilistik und Rhetorik](/kurs_c1/units/unit10_stilistik-und-rhetorik/) | Sprechen, Schreiben | Sprechen |
+| 11 | [Literarische Moderne: Kafka, Mann, Musil — und warum sie heute lesen?](/kurs_c1/units/unit11_literarische-moderne/) | Lesen, Sprechen | Sprechen |
+| 12 | [Gegenwartsliteratur: Stimmen der letzten zehn Jahre](/kurs_c1/units/unit12_gegenwartsliteratur/) | Hören, Schreiben | Hören |
 
 ## Weiter
 
-- [Wochenplan des Kurses](/kurs_c1/)
-- [Übersicht aller 60 Einheiten](/uebersicht/)
-- [Zurück zur Startseite](/)
-
-<div class="hero-kicker">
-
-KURS C1 · WOCHENPLAN
-
-</div>
-
-# Kurs C1 — Die zwölf Einheiten
-
-{{< callout type="note" >}}
-**Stand des gestützten Lernens („Scaffold“).** Dieser Wochenplan wird in Phase 2 aus dem
-Themenplan `_resources/curriculum_outline.yml` generiert. Derzeit
-sind nur die Einheit-Plätze reserviert.
-
-{{< /callout >}}
-
-| Woche | Einheit | Thema | Skill-Fokus | Prüfungsmodul |
-|------:|:-------:|:------|:------------|:-------------|
-|  1    | Einheit 1  | _TBD_ | _TBD_ | _TBD_ |
-|  2    | Einheit 2  | _TBD_ | _TBD_ | _TBD_ |
-|  3    | Einheit 3  | _TBD_ | _TBD_ | _TBD_ |
-|  4    | Einheit 4  | _TBD_ | _TBD_ | _TBD_ |
-|  5    | Einheit 5  | _TBD_ | _TBD_ | _TBD_ |
-|  6    | Einheit 6  | _TBD_ | _TBD_ | _TBD_ |
-|  7    | Einheit 7  | _TBD_ | _TBD_ | _TBD_ |
-|  8    | Einheit 8  | _TBD_ | _TBD_ | _TBD_ |
-|  9    | Einheit 9  | _TBD_ | _TBD_ | _TBD_ |
-| 10    | Einheit 10 | _TBD_ | _TBD_ | _TBD_ |
-| 11    | Einheit 11 | _TBD_ | _TBD_ | _TBD_ |
-| 12    | Einheit 12 | _TBD_ | _TBD_ | _TBD_ |
-
-## Siehe auch
-
-- [Kurs C1 — Startseite](/kurs_c1/)
+- [Alle Kurse und Einheiten](/uebersicht/)
 - [Prüfungsformate](/formate/)
+- [Zurück zur Startseite](/)

@@ -132,54 +132,39 @@ Modul: Sprechen. Erzählperspektiven, Buchpräsentation.
 100 Punkte, Bestehen bei 60.
 
 Details: [Prüfungsformate](/formate/) ·
-[`_resources/format_b2.yml`](https://github.com/boulingua/daf/blob/main/_resources/format_b2.yml).
+[Bewertungsraster für Schreiben und Sprechen](/anhaenge/bewertungsraster/).
 
 ## Modul-Abdeckung
 
 | Modul     | Einheiten |
 |-----------|-----------|
-| Lesen     | 1, 6, 9   |
-| Hören     | 2, 5, 11  |
-| Schreiben | 3, 8, 10  |
-| Sprechen  | 4, 7, 12  |
+| Lesen | 1, 6, 9 |
+| Hören | 2, 5, 11 |
+| Schreiben | 3, 8, 10 |
+| Sprechen | 4, 7, 12 |
+
+## Wochenplan
+
+Für einen Kurs über zwölf Wochen bearbeiten Sie jede Woche eine Einheit.
+Wählen Sie ein Thema, um direkt zu den Aufgaben zu gelangen.
+
+| Woche | Thema und Aufgaben | Schwerpunkt | Prüfungsmodul |
+|------:|:------------------|:------------|:--------------|
+| 1 | [Medienlandschaft heute](/kurs_b2/units/unit01_medienlandschaft-heute/) | Lesen, Sprechen | Lesen |
+| 2 | [Wissenschaft kommunizieren](/kurs_b2/units/unit02_wissenschaft-kommunizieren/) | Hören, Schreiben | Hören |
+| 3 | [Gesellschaftliche Debatten: Generationengerechtigkeit](/kurs_b2/units/unit03_gesellschaftliche-debatten/) | Sprechen, Schreiben | Schreiben |
+| 4 | [Arbeitswelt im Wandel: KI und Beruf](/kurs_b2/units/unit04_arbeitswelt-im-wandel/) | Lesen, Sprechen | Sprechen |
+| 5 | [Kunst und Kultur: Ausstellung besprechen](/kurs_b2/units/unit05_kunst-und-kultur/) | Hören, Schreiben | Hören |
+| 6 | [Migrationsdiskurs und Zugehörigkeit](/kurs_b2/units/unit06_migrationsdiskurs/) | Lesen, Sprechen | Lesen |
+| 7 | [Gesundheitspolitik: Pflegenotstand und Solidarität](/kurs_b2/units/unit07_gesundheitspolitik/) | Hören, Sprechen | Sprechen |
+| 8 | [Umweltpolitik: CO₂-Preis und Verteilungsfragen](/kurs_b2/units/unit08_umweltpolitik/) | Lesen, Schreiben | Schreiben |
+| 9 | [Bildungsdebatten: Leistungsdruck und Chancengleichheit](/kurs_b2/units/unit09_bildungsdebatten/) | Lesen, Schreiben | Lesen |
+| 10 | [Ethik digitaler Technologien](/kurs_b2/units/unit10_ethik-digitaler-technologien/) | Sprechen, Schreiben | Schreiben |
+| 11 | [Ökonomie für Laien: Inflation und Geldwert](/kurs_b2/units/unit11_oekonomie-fuer-laien/) | Hören, Sprachmittlung | Hören |
+| 12 | [Literarische Perspektiven: Erzählstimmen der Gegenwart](/kurs_b2/units/unit12_literarische-perspektiven/) | Lesen, Sprechen | Sprechen |
 
 ## Weiter
 
-- [Wochenplan des Kurses](/kurs_b2/)
-- [Übersicht aller 60 Einheiten](/uebersicht/)
-- [Zurück zur Startseite](/)
-
-<div class="hero-kicker">
-
-KURS B2 · WOCHENPLAN
-
-</div>
-
-# Kurs B2 — Die zwölf Einheiten
-
-{{< callout type="note" >}}
-**Stand des gestützten Lernens („Scaffold“).** Dieser Wochenplan wird in Phase 2 aus dem
-Themenplan `_resources/curriculum_outline.yml` generiert. Derzeit
-sind nur die Einheit-Plätze reserviert.
-
-{{< /callout >}}
-
-| Woche | Einheit | Thema | Skill-Fokus | Prüfungsmodul |
-|------:|:-------:|:------|:------------|:-------------|
-|  1    | Einheit 1  | _TBD_ | _TBD_ | _TBD_ |
-|  2    | Einheit 2  | _TBD_ | _TBD_ | _TBD_ |
-|  3    | Einheit 3  | _TBD_ | _TBD_ | _TBD_ |
-|  4    | Einheit 4  | _TBD_ | _TBD_ | _TBD_ |
-|  5    | Einheit 5  | _TBD_ | _TBD_ | _TBD_ |
-|  6    | Einheit 6  | _TBD_ | _TBD_ | _TBD_ |
-|  7    | Einheit 7  | _TBD_ | _TBD_ | _TBD_ |
-|  8    | Einheit 8  | _TBD_ | _TBD_ | _TBD_ |
-|  9    | Einheit 9  | _TBD_ | _TBD_ | _TBD_ |
-| 10    | Einheit 10 | _TBD_ | _TBD_ | _TBD_ |
-| 11    | Einheit 11 | _TBD_ | _TBD_ | _TBD_ |
-| 12    | Einheit 12 | _TBD_ | _TBD_ | _TBD_ |
-
-## Siehe auch
-
-- [Kurs B2 — Startseite](/kurs_b2/)
+- [Alle Kurse und Einheiten](/uebersicht/)
 - [Prüfungsformate](/formate/)
+- [Zurück zur Startseite](/)

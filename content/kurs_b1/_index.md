@@ -160,59 +160,42 @@ Sprechen 15 Min in Paarprüfung) einzeln prüfbar, je 100 Punkte,
 Bestehen bei 60.
 
 Details: [Prüfungsformate](/formate/) ·
-Rohdaten in
-[`_resources/format_b1.yml`](https://github.com/boulingua/daf/blob/main/_resources/format_b1.yml).
+[Bewertungsraster für Schreiben und Sprechen](/anhaenge/bewertungsraster/).
 
 ## Abdeckung der vier Module
 
 | Modul     | Einheiten |
 |-----------|-----------|
-| Lesen     | 3, 8, 11  |
-| Hören     | 4, 6, 12  |
-| Schreiben | 2, 5, 9   |
-| Sprechen  | 1, 7, 10  |
+| Lesen | 3, 8, 11 |
+| Hören | 4, 6, 12 |
+| Schreiben | 2, 5, 9 |
+| Sprechen | 1, 7, 10 |
 
 Jedes Modul wird dreimal vertieft, damit über den Kurs hinweg
 ein ausgewogenes Üben möglich wird.
 
+## Wochenplan
+
+Für einen Kurs über zwölf Wochen bearbeiten Sie jede Woche eine Einheit.
+Wählen Sie ein Thema, um direkt zu den Aufgaben zu gelangen.
+
+| Woche | Thema und Aufgaben | Schwerpunkt | Prüfungsmodul |
+|------:|:------------------|:------------|:--------------|
+| 1 | [Neuanfang in Basel](/kurs_b1/units/unit01_neuanfang-in-basel/) | Lesen, Sprechen | Sprechen |
+| 2 | [Der Bewerbungsweg](/kurs_b1/units/unit02_der-bewerbungsweg/) | Sprechen, Schreiben | Schreiben |
+| 3 | [Weiterbildung und Studium](/kurs_b1/units/unit03_weiterbildung-und-studium/) | Hören, Lesen | Lesen |
+| 4 | [Gesundheitssystem im DACH-Raum](/kurs_b1/units/unit04_gesundheitssystem-dach/) | Hören, Sprachmittlung | Hören |
+| 5 | [Digitale Kommunikation: Chat, E-Mail, Forum](/kurs_b1/units/unit05_digitale-kommunikation/) | Lesen, Schreiben | Schreiben |
+| 6 | [Umwelt und Mobilität](/kurs_b1/units/unit06_umwelt-und-mobilitaet/) | Hören, Sprechen | Hören |
+| 7 | [Interkulturelle Begegnung: Missverständnisse und Lösungen](/kurs_b1/units/unit07_interkulturelle-begegnung/) | Sprachbewusstsein, Sprechen | Sprechen |
+| 8 | [Stadt und Land](/kurs_b1/units/unit08_stadt-und-land/) | Lesen, Schreiben | Lesen |
+| 9 | [Konsum und Verbraucherschutz](/kurs_b1/units/unit09_konsum-und-verbraucherschutz/) | Lesen, Schreiben | Schreiben |
+| 10 | [Politik und Teilhabe](/kurs_b1/units/unit10_politik-und-teilhabe/) | Hören, Sprechen | Sprechen |
+| 11 | [Persönliche Beziehungen und Konflikte](/kurs_b1/units/unit11_persoenliche-beziehungen/) | Lesen, Schreiben | Lesen |
+| 12 | [Zukunftsvisionen: Was wird 2040 anders sein?](/kurs_b1/units/unit12_zukunftsvisionen/) | Hören, Sprechen | Hören |
+
 ## Weiter
 
-- [Wochenplan des Kurses](/kurs_b1/)
-- [Übersicht aller 60 Einheiten](/uebersicht/)
+- [Alle Kurse und Einheiten](/uebersicht/)
 - [Prüfungsformate](/formate/)
 - [Zurück zur Startseite](/)
-
-<div class="hero-kicker">
-
-KURS B1 · WOCHENPLAN
-
-</div>
-
-# Kurs B1 — Die zwölf Einheiten
-
-{{< callout type="note" >}}
-**Stand des gestützten Lernens („Scaffold“).** Dieser Wochenplan wird in Phase 2 aus dem
-Themenplan `_resources/curriculum_outline.yml` generiert. Derzeit
-sind nur die Einheit-Plätze reserviert.
-
-{{< /callout >}}
-
-| Woche | Einheit | Thema | Skill-Fokus | Prüfungsmodul |
-|------:|:-------:|:------|:------------|:-------------|
-|  1    | Einheit 1  | _TBD_ | _TBD_ | _TBD_ |
-|  2    | Einheit 2  | _TBD_ | _TBD_ | _TBD_ |
-|  3    | Einheit 3  | _TBD_ | _TBD_ | _TBD_ |
-|  4    | Einheit 4  | _TBD_ | _TBD_ | _TBD_ |
-|  5    | Einheit 5  | _TBD_ | _TBD_ | _TBD_ |
-|  6    | Einheit 6  | _TBD_ | _TBD_ | _TBD_ |
-|  7    | Einheit 7  | _TBD_ | _TBD_ | _TBD_ |
-|  8    | Einheit 8  | _TBD_ | _TBD_ | _TBD_ |
-|  9    | Einheit 9  | _TBD_ | _TBD_ | _TBD_ |
-| 10    | Einheit 10 | _TBD_ | _TBD_ | _TBD_ |
-| 11    | Einheit 11 | _TBD_ | _TBD_ | _TBD_ |
-| 12    | Einheit 12 | _TBD_ | _TBD_ | _TBD_ |
-
-## Siehe auch
-
-- [Kurs B1 — Startseite](/kurs_b1/)
-- [Prüfungsformate](/formate/)

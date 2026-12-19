@@ -132,54 +132,39 @@ Je Modul 25 Punkte, Gesamt 100, Bestehen bei 60 %.
 Rohpunkte in Lesen/Hören/Schreiben ×1.25 auf Zertifikatspunkte.
 
 Details: [Prüfungsformate](/formate/) ·
-[`_resources/format_a2.yml`](https://github.com/boulingua/daf/blob/main/_resources/format_a2.yml).
+[Bewertungsraster für Schreiben und Sprechen](/anhaenge/bewertungsraster/).
 
 ## Modul-Abdeckung
 
 | Modul     | Einheiten |
 |-----------|-----------|
-| Lesen     | 1, 5, 7   |
-| Hören     | 3, 10, 11 |
-| Schreiben | 4, 8, 12  |
-| Sprechen  | 2, 6, 9   |
+| Lesen | 1, 5, 7 |
+| Hören | 3, 10, 11 |
+| Schreiben | 4, 8, 12 |
+| Sprechen | 2, 6, 9 |
+
+## Wochenplan
+
+Für einen Kurs über zwölf Wochen bearbeiten Sie jede Woche eine Einheit.
+Wählen Sie ein Thema, um direkt zu den Aufgaben zu gelangen.
+
+| Woche | Thema und Aufgaben | Schwerpunkt | Prüfungsmodul |
+|------:|:------------------|:------------|:--------------|
+| 1 | [Arbeitssuche und Stellenanzeige](/kurs_a2/units/unit01_arbeitssuche-und-stellenanzeige/) | Lesen, Schreiben | Lesen |
+| 2 | [Wohnung mieten](/kurs_a2/units/unit02_wohnung-mieten/) | Lesen, Sprechen | Sprechen |
+| 3 | [Beim Arzt und in der Apotheke](/kurs_a2/units/unit03_beim-arzt/) | Hören, Sprechen | Hören |
+| 4 | [Im Amt: Formulare und Termine](/kurs_a2/units/unit04_im-amt/) | Lesen, Schreiben | Schreiben |
+| 5 | [Reiseplanung mit Budget](/kurs_a2/units/unit05_reiseplanung/) | Lesen, Schreiben | Lesen |
+| 6 | [Hobbys und Vereine](/kurs_a2/units/unit06_hobbys-und-vereine/) | Hören, Sprechen | Sprechen |
+| 7 | [Feste und Traditionen im DACH-Raum](/kurs_a2/units/unit07_feste-und-traditionen/) | Lesen, Sprechen | Lesen |
+| 8 | [Gestern — Ereignisse erzählen](/kurs_a2/units/unit08_gestern-und-vergangenheit/) | Sprechen, Schreiben | Schreiben |
+| 9 | [Pläne und Zukunft](/kurs_a2/units/unit09_plaene-und-zukunft/) | Sprechen, Schreiben | Sprechen |
+| 10 | [Medien im Alltag](/kurs_a2/units/unit10_medien-im-alltag/) | Hören, Lesen | Hören |
+| 11 | [Umwelt im Alltag: Müll trennen, sparen](/kurs_a2/units/unit11_umwelt-und-alltag/) | Hören, Sprechen | Hören |
+| 12 | [Freundschaft und Familiengeschichte](/kurs_a2/units/unit12_freundschaft-und-familiengeschichte/) | Sprechen, Schreiben | Schreiben |
 
 ## Weiter
 
-- [Wochenplan des Kurses](/kurs_a2/)
-- [Übersicht aller 60 Einheiten](/uebersicht/)
-- [Zurück zur Startseite](/)
-
-<div class="hero-kicker">
-
-KURS A2 · WOCHENPLAN
-
-</div>
-
-# Kurs A2 — Die zwölf Einheiten
-
-{{< callout type="note" >}}
-**Stand des gestützten Lernens („Scaffold“).** Dieser Wochenplan wird in Phase 2 aus dem
-Themenplan `_resources/curriculum_outline.yml` generiert. Derzeit
-sind nur die Einheit-Plätze reserviert.
-
-{{< /callout >}}
-
-| Woche | Einheit | Thema | Skill-Fokus | Prüfungsmodul |
-|------:|:-------:|:------|:------------|:-------------|
-|  1    | Einheit 1  | _TBD_ | _TBD_ | _TBD_ |
-|  2    | Einheit 2  | _TBD_ | _TBD_ | _TBD_ |
-|  3    | Einheit 3  | _TBD_ | _TBD_ | _TBD_ |
-|  4    | Einheit 4  | _TBD_ | _TBD_ | _TBD_ |
-|  5    | Einheit 5  | _TBD_ | _TBD_ | _TBD_ |
-|  6    | Einheit 6  | _TBD_ | _TBD_ | _TBD_ |
-|  7    | Einheit 7  | _TBD_ | _TBD_ | _TBD_ |
-|  8    | Einheit 8  | _TBD_ | _TBD_ | _TBD_ |
-|  9    | Einheit 9  | _TBD_ | _TBD_ | _TBD_ |
-| 10    | Einheit 10 | _TBD_ | _TBD_ | _TBD_ |
-| 11    | Einheit 11 | _TBD_ | _TBD_ | _TBD_ |
-| 12    | Einheit 12 | _TBD_ | _TBD_ | _TBD_ |
-
-## Siehe auch
-
-- [Kurs A2 — Startseite](/kurs_a2/)
+- [Alle Kurse und Einheiten](/uebersicht/)
 - [Prüfungsformate](/formate/)
+- [Zurück zur Startseite](/)
