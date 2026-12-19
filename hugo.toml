@@ -19,6 +19,7 @@ enableRobotsTXT = true
   endLevel = 4
 
 [params]
+  customJS = ["js/explanations.js"]
   # The registry key. boulingua.yml says `code: daf` and asserts it "must match
   # [params].code" — and [params].code did not exist, so the kit's accent
   # injection resolved to the neutral template grey. The claim was true and
@@ -39,7 +40,7 @@ enableRobotsTXT = true
   # coder.js via #dark-mode-toggle; disable the theme's floating
   # duplicate so there is exactly one toggle element on the page.
   hideColorSchemeToggle = true
-  customCSS = ["css/tokens.css", "css/custom.css", "css/worksheets.css"]
+  customCSS = ["css/tokens.css", "css/custom.css", "css/worksheets.css", "css/explanations.css"]
 
   # IMPORTANT — sub-tables under [params] must come AFTER all bare
   # [params] keys, because TOML scopes everything that follows a header
