@@ -269,7 +269,7 @@ Bauen Sie ein:
 
 ## Quellen
 
-- *ETS2: buildings, road transport and additional sectors* — Europäische Kommission, Directorate-General for Climate Action (2024). <https://climate.ec.europa.eu/eu-action/carbon-markets/ets2-buildings-road-transport-and-additional-sectors_en> — © Europäische Union; Wiederverwendung gemäß Kommissions-Beschluss 2011/833/EU (freie Weiterverwendung mit Quellenangabe).
+- *ETS2: buildings, road transport and additional sectors* — Europäische Kommission, Directorate-General for Climate Action (2024). <https://climate.ec.europa.eu/areas-action/carbon-markets/ets2-buildings-road-transport-and-additional-sectors_en> — © Europäische Union; Wiederverwendung gemäß Kommissions-Beschluss 2011/833/EU (freie Weiterverwendung mit Quellenangabe).
 - *CO₂-Bepreisung sozialverträglich gestalten* — Umweltbundesamt (2024/2025). <https://www.umweltbundesamt.de/themen/nachhaltigkeit-strategien-internationales/soziale-aspekte-des-umweltschutzesoekologische/co2-bepreisung-sozialvertraeglich-gestalten> — Umweltbundesamt; Angaben paraphrasiert, nichtkommerzielle Bildungsnutzung mit Quellenangabe.
 - *CO₂-Bepreisung: Klimaprämie zügig einführen, bei höheren Einkommen abschmelzen* — DIW Berlin, Wochenbericht 42/2024. <https://www.diw.de/de/diw_01.c.917856.de/publikationen/wochenberichte/2024_42_1/co2-bepreisung__klimapraemie_zuegig_einfuehren__bei_hoeheren_einkommen_abschmelzen.html> — DIW Berlin; Zahlen und Befunde paraphrasiert.
 - *Emissionshandel* — Wikipedia, Die freie Enzyklopädie. <https://de.wikipedia.org/wiki/Emissionshandel> — Lizenz: CC BY-SA 4.0 (für die Begriffsklärungen im Wortschatz herangezogen).
