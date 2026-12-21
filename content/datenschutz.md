@@ -213,6 +213,27 @@ erforderlich sind.
 Weitere Informationen:
 <https://plausible.io/data-policy>
 
+### Technische Prüfung der Zählbilder
+
+Um Ladeprobleme zu erkennen, führen wir auf analytics.hellebo.de eine
+eigene Statistik. Ihr Browser meldet, ob das vorhandene VG-WORT-Zählbild
+geladen wurde, ein Fehler auftrat, der Ladevorgang noch offen war oder
+die Seite kein Zählbild enthielt. Die Prüfung löst keinen weiteren Abruf
+bei VG WORT aus. Ob VG WORT einen Zugriff anerkennt, bleibt dabei offen.
+
+Wir speichern für 400 Tage zusammengefasste Zahlen je Seitenkennung und
+Kalendertag nach Berliner Zeit. Wir unterscheiden erkennbare automatische
+Abrufe, ausdrücklich als KI-Dienste gekennzeichnete Abrufe und sonstige
+Browseraufrufe. Ein möglicher Verweis von einem KI-Dienst wird gesondert
+erfasst. Die Einordnung kann ungenau sein.
+
+Für die Übertragung werden IP-Adresse und Browserkennung technisch
+verarbeitet. Der Zähler speichert beides nicht und verwendet weder Cookies
+noch Nutzerkennungen. Die Meldung enthält keine URL-Suchparameter, keine
+vollständige Verweisadresse und keinen Zählmarkencode. Bei aktiviertem
+Do Not Track, Global Privacy Control oder dem lokalen Ausschluss über
+`plausible_ignore` unterbleibt diese Meldung.
+
 ### VG Wort Zählpixel (Standard)
 
 Bei einzelnen Texten lädt Ihr Browser beim Öffnen der Seite automatisch
